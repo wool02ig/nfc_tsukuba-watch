@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T11:46:32.979443+00:00",
+  "updatedAt": "2026-11-28T22:09:11.029684+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -21,7 +21,7 @@
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 2
+      "count": 4
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -36,7 +36,7 @@
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 4
+      "count": 2
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
@@ -45,6 +45,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "96f720ba3e42aed003fb",
+      "title": "本日の「堀幸太とつくばの幸せを語る会」 - 選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBENWUwa0VKazBEQVE5SWoxWXlodGI3TC1GUDZGNEVaTld4MTJfeVNMWl9FT1hkZ3ZGR0UtN05UUkdjdkxzUTBiRUE5QWItV0Q2dkZXMDJLVXpjaWFNb080?oc=5",
+      "summary": "本日の「堀幸太とつくばの幸せを語る会」 選挙ドットコム",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "選挙ドットコム",
+      "sourceType": "news",
+      "publishedAt": "2026-11-28T13:58:14+00:00",
+      "firstSeenAt": "2026-11-28T22:09:11.029684+00:00"
+    },
+    {
+      "id": "80a2500f098e27776c4b",
+      "title": "老後に住みたい「茨城県の自治体」ランキング！ 2位は「つくば市」、1位は？【2026年調査】 - TRILL",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2Wl9sTEJzZUhFSEVlT3RiSEwzWXBxTlJHSmFjbVctcUR3bl80ZVg2bWM5Z2xoV09NY1psdUtFUmVpU2ZzZWVUNXFwdFVMYWs?oc=5",
+      "summary": "老後に住みたい「茨城県の自治体」ランキング！ 2位は「つくば市」、1位は？【2026年調査】 TRILL",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "TRILL",
+      "sourceType": "news",
+      "publishedAt": "2026-11-28T13:50:00+00:00",
+      "firstSeenAt": "2026-11-28T22:09:11.029684+00:00"
+    },
     {
       "id": "1333c99427331f20f0f3",
       "title": "12/8つくばで「ロブスタコーヒー×熟成日本酒」ペアリングセミナー開催 飲み比べて“味わいを言葉にする”2時間 - チャリティニュース",
@@ -80,6 +104,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-27T22:46:29+00:00",
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
+    },
+    {
+      "id": "3f88384cd83657b7f1a4",
+      "title": "生活保護過払いで職員2人を戒告処分 つくば市 監査に虚偽報告も 「組織的な要因が背景」と判断 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15NXBMNHZVOUFhYlZEUEJSS3JqNzVlS0pqejZmazQxanQ3VnBRLVR1M0pNV2FuNTkyQ3NzZnRLTmlwSVRBbnl1RjdOdjdIM1prYWlCMDlsY1dZTVRMU2d4cWFOMURBcUNjVDd5UDd3ZzVhR0HSAXhBVV95cUxNcTBFbS1ENTdyTVotYlhwMDdhc0o3d0xtVlVMY3J2cWFsZ1lxam5xZEdYZGwxeTNUa3pUdHI2UEsxXzl6bzVlZld4MHBVU0thOEEybUhnOFNRWnhDSDdWT0VWTjdHR1BrQ3F4T0RjYXRPc19wZW5yalM?oc=5",
+      "summary": "生活保護過払いで職員2人を戒告処分 つくば市 監査に虚偽報告も 「組織的な要因が背景」と判断 ｄメニューニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "ｄメニューニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-27T22:46:00+00:00",
+      "firstSeenAt": "2026-11-28T22:09:11.029684+00:00"
     },
     {
       "id": "ce049ef8669b5a0053bf",
@@ -372,6 +408,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-27T05:52:10+00:00",
       "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
+    },
+    {
+      "id": "fb872e01272900cce8b4",
+      "title": "BMXレーシング体験会をイーアスつくばで12月19日（土）に開催！ - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RYzRGeE43UnNzT3JpUHdTT2hHSDA2c2FQVlFSWFVPYmxZd3RCOUpEaXptM1lyc2xQT3c5dTNhWDdLRlphaE04cGkzODNpd1V6V3J5WVZRMUFadURLTTBEbmRuV2kxUXJCRTJXNGJOTWZPa01wLWdCZzUwbw?oc=5",
+      "summary": "BMXレーシング体験会をイーアスつくばで12月19日（土）に開催！ 産経ニュース",
+      "category": "イベント",
+      "areas": [],
+      "source": "産経ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-27T05:50:27+00:00",
+      "firstSeenAt": "2026-11-28T22:09:11.029684+00:00"
     },
     {
       "id": "ad1900c0e032aaf95550",
@@ -6095,54 +6143,6 @@
       "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-10-14T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "2f087fb0117c4dd53c34",
-      "title": "動物の交通事故死、ネコが４割 つくば市、飼育管理に課題｜全国のニュース｜Web東奥 - 東奥日報社",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kWWtIeExodFkxSnpQZ25CLUhMU2gwWkh5NE1oVW43VHQ2QXk2enNkVHdydVRQYmtzSVBmS3B6cWk3RXRPTmI0UWRlSGtfcFRSbGlzTmJuVVo?oc=5",
-      "summary": "動物の交通事故死、ネコが４割 つくば市、飼育管理に課題｜全国のニュース｜Web東奥 東奥日報社",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "東奥日報社",
-      "sourceType": "news",
-      "publishedAt": "2026-10-14T06:34:02+00:00",
-      "firstSeenAt": "2026-11-02T21:52:12.798709+00:00"
-    },
-    {
-      "id": "3fd9c5173a83a88fe800",
-      "title": "《連載:医療の未来 筑波大病院50年》(5) 赤字でも高度医療提供 (茨城新聞クロスアイ) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2tOa1JUaG16djBYc1dCMlNFdXl6NXhXMjV5QmZ0Q2hhRG1wZktWYTl6b3I0SU9jYWN2NDVDdkJya1RYZnRJOEwwc2VlNm9KWER2enFtUHhMcTJYS2pILTk0aEJZQ2FvdVFOcjcxLTVVeFMyeFBFdUxGUjNjOXlhQjBTbXg4TVpCZnlOUC1B?oc=5",
-      "summary": "《連載:医療の未来 筑波大病院50年》(5) 赤字でも高度医療提供 (茨城新聞クロスアイ) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-10T02:25:27+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "7587893b66194aabc954",
-      "title": "「道路版つくばエクスプレス」の“ボトルネック”解消は近い？ ガラガラだった有料橋も着実に利用増 さらにつながる「都市軸道路」 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0c4YmpLdXlabVdVeUE1Z084eGZneFhKcXhXSGppVGpTTjQ4M1BJc0dHR3RKeFpYOW9jb3haRkZJU0Z0dkVxUVNBYXZoZkxUQmJkT1RZWlkzeWxxeXlvMU5pQlhyY3ExUGpWVllFM3VKMkxXcDBkZl9xWWxFTHEwcjN3b2YxOW9Genpz0gGHAUFVX3lxTFBfVHloVmFWM2Q3bHUyVGRDQ3dmYUozN3lNR3RyMnE4dXR4SDI5eDFqMElpSXQ2d0NhOXljVjYxVmNKb214Y1pIWUNvakRrRkc2cnJKOEg4bnlhWDlXa1FuRHhXNjZ4YUs2LWotaVVhNUZBUHdYdldIcUlvZUQzRFhqc0c1OVhjNA?oc=5",
-      "summary": "「道路版つくばエクスプレス」の“ボトルネック”解消は近い？ ガラガラだった有料橋も着実に利用増 さらにつながる「都市軸道路」 ｄメニューニュース",
-      "category": "交通・生活",
-      "areas": [],
-      "source": "ｄメニューニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-09T08:09:37+00:00",
-      "firstSeenAt": "2026-10-29T09:59:44.516379+00:00"
-    },
-    {
-      "id": "20ef5d308c0a98775c69",
-      "title": "つくばデータセンター 説明会求め地元住民ら抗議 趣旨採択受け 茨城（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WVlFYejVEVDRxTUoxYjRJUnJaWklOQ2lYcHpBaXJPNFZwaHRCM1VtbFdDaG0tOXFnV1BmN2VjcTF6UHJRZUZLTnhCS0cyaTEyZ0RXd3AzOWVJWGtDa1Z2amYwa0h6U1NYaGRHT0ZfQXFJWU9RNUdWc3VKbUVTVkE?oc=5",
-      "summary": "つくばデータセンター 説明会求め地元住民ら抗議 趣旨採択受け 茨城（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-09T07:00:00+00:00",
       "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
     }
   ]
