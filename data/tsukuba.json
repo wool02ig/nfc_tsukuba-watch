@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:09:58.519678+00:00",
+  "updatedAt": "2026-11-30T13:42:41.792160+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,17 +11,17 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 56
+      "count": 88
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 8
+      "count": 12
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 2
+      "count": 4
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -31,12 +31,12 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 4
+      "count": 0
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
@@ -45,6 +45,130 @@
     }
   ],
   "articles": [
+    {
+      "id": "8ab9203c9328acba7779",
+      "title": "市、事業者、住民の3者協議会立ち上げへ 大穂のデータセンター問題でつくば市（NEWSつくば） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EMFcyMGdmOGc0bDMwSEp6N3MwNmsxM29nQnYxZ2l5OFdZOWs3OUNjV2ZTa1htNlduaS04bW1SdHBGWFEwQUltMlo5SlBXT3lLVHo0bENoc0pNRWk5SlQzSm4ySEY1VEdVdE5VTFliNGZHNHktQkdzSGtHb0llM28?oc=5",
+      "summary": "市、事業者、住民の3者協議会立ち上げへ 大穂のデータセンター問題でつくば市（NEWSつくば） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [
+        "大穂・豊里"
+      ],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T13:19:04+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "b33357b21da974b0ed15",
+      "title": "つくば市のデータセンター建設 市民団体が工事の一時中止求め要求書 | 政・経 | ニュース一覧 - LuckyFM茨城放送",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ocFFRN1VmbjQtU2pJQ3drWkhLVXJfdWhDTkUtR3JLdFhxQ2gzV2FpRjY1RDVBempwTWdPTHM1Z0JpV2FDNFltbTlLd1g5WENEVjFSTm5R?oc=5",
+      "summary": "つくば市のデータセンター建設 市民団体が工事の一時中止求め要求書 | 政・経 | ニュース一覧 LuckyFM茨城放送",
+      "category": "開発・建設",
+      "areas": [],
+      "source": "LuckyFM茨城放送",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T08:27:37+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "88156970f2b67330812b",
+      "title": "オートバイと衝突 軽トラック助手席の女性死亡 つくば - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ucWE3RDFqRUc1TktxMjZTdG15UzIwUnhCMGx2dDI4OGVyZnRoUXR0SG1SX3FRcmVJek1oWklnQl9GaDcydFhrOXBfWXF1SllUUXBqT0xGM2VUSDlWSjI4?oc=5",
+      "summary": "オートバイと衝突 軽トラック助手席の女性死亡 つくば NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T07:29:10+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "88a6473be0d36433a0bc",
+      "title": "つくば市からAI活用で地方の人手不足と女性のキャリア中断の解消に挑む。AIキャリアスクール開講 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wajhCRTVoQWdyUFNNOHNVa1B2Tms0TnpZOHFacWU4T09rTmtVcGJ3REV5R1VqM3dkTnRPV1p4MHhDTVI1blFzcGtwNWZwcXBNUThHN0FoaG9KRnRxREJpMGRkM3VyVUFhQUE?oc=5",
+      "summary": "つくば市からAI活用で地方の人手不足と女性のキャリア中断の解消に挑む。AIキャリアスクール開講 PR TIMES",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "PR TIMES",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T07:12:13+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "50e0227f01538e212827",
+      "title": "つくば市 生活保護の不適切事務 2500万円の損害 職員ら処分 | 政・経 | ニュース一覧 - LuckyFM茨城放送",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54VlhyQmx2LVVOYUhxSm4ycjdONGY0TkgxRDFra291V2Z0WWdRangyOXRERWNCQmVJOGJkSHpvSlZpazB3OWFBUGNrZ21Hd2lmQkUzOW1R?oc=5",
+      "summary": "つくば市 生活保護の不適切事務 2500万円の損害 職員ら処分 | 政・経 | ニュース一覧 LuckyFM茨城放送",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "LuckyFM茨城放送",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T07:07:30+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "01e84765478e13a2a98c",
+      "title": "【茨城県議選2026 つくば市】候補予定者一覧と、つくば市との共通の課題｜水梨のぶあき - 選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBreUk1NUc4dWtmbDhrYjA2bXloRHZObnNHbG9SSi11OThuX2VuaUhvNldTV3QzU2ZtZlh6WkJzMXhHb0x4ZEhyM0ZsUlJuTURsSzlJQ2NlRzF2a25JbXBr?oc=5",
+      "summary": "【茨城県議選2026 つくば市】候補予定者一覧と、つくば市との共通の課題｜水梨のぶあき 選挙ドットコム",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "選挙ドットコム",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T03:33:17+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "2564a85a813f01318794",
+      "title": "筑波山の歴史・神話・文化を巡る新コースが登場！「筑波山スタンプラリー」12月1日スタート - 山と溪谷オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GbGtlLVc4Yzg1MlRobjZhbTJIcW1SQWg5a1R0Rk1KQVVNcjdSWDRwRjhjRktEZmVta2JTTGJnUHR5Y0MyOEJlb3V6VHBCajVfMnRFTmlhZV9hdUo2dm0tUmx5RnVQU2R2?oc=5",
+      "summary": "筑波山の歴史・神話・文化を巡る新コースが登場！「筑波山スタンプラリー」12月1日スタート 山と溪谷オンライン",
+      "category": "地域ニュース",
+      "areas": [
+        "筑波山"
+      ],
+      "source": "山と溪谷オンライン",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T03:00:00+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "1650b36153a0c1a01fd3",
+      "title": "巨大ＤＣより暮らし/茨城県議選 山中予定候補 つくば市内駆ける | しんぶん赤旗 - 日本共産党",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RSko3X0dROE1FUkl2SnRlT0dFOUh2U3dsUUJNZFVEenZ5TTRwaHhoVHdibks4R0tERmFQdzZsVXllSzdKRHE1OE54NWZEN2ZZc3R2dVcxX0dMTmU3a29QTGtUZE1wR0lHWWdEaE5NaXdFZzJZ?oc=5",
+      "summary": "巨大ＤＣより暮らし/茨城県議選 山中予定候補 つくば市内駆ける | しんぶん赤旗 日本共産党",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "日本共産党",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T00:58:30+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "563be464e40674f6ea8f",
+      "title": "【つくば市】11/30 最低0℃、冷え込み、晴天が続く予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qNW9PSEVqWGZKLXRXaFhNY19pM0E1X3g5bGpEVEpOU0RCanNRaV9LZGkzN0Z4cm04eVBwa3hTNUZWQTB5Vkh6eTVRSS1ER1FuRDhEMmFzSnBDanFhUmVGUTRYN3JUUnA2cFN2bElWS0FIUHE1MTNpcWJvamswSG8?oc=5",
+      "summary": "【つくば市】11/30 最低0℃、冷え込み、晴天が続く予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-29T21:11:39+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
+      "id": "63908604b5c5744a1776",
+      "title": "【つくば市】11/30 最低0℃、冷え込み、晴天が続く予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckoxNzdzZUZ2bjVJcjhPUGE3UUVhbXBJZHZiUFhyUmxZdU5iai1HU3VmbjlTZ01VWGVfR01KOHF5YjBUY0puSnpnbGVFU1lGOE9uZjJ2NEhXUmZEUXI2cTlEYm8zVFF5NzlsUjhIYnNwc1c3RUh4SF9fTVlqMjdzREpndk9ndjhTWFl4Znh3?oc=5",
+      "summary": "【つくば市】11/30 最低0℃、冷え込み、晴天が続く予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-29T20:41:51+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
     {
       "id": "8126e6bdf253a6078c67",
       "title": "久しぶりのつくば駅改札前での駅立ち❗️ 配っていい時間の17時 - 選挙ドットコム",
@@ -86,6 +210,18 @@
       "firstSeenAt": "2026-11-29T11:57:40.066137+00:00"
     },
     {
+      "id": "b2037022a9f5e91c6bcd",
+      "title": "科学や工作でワクワク体験 茨城・つくばで科学フェスティバル（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHVVhONkQ1UnVaUWNhNk5Kd0x0R3ZNbUF5dEhJNW5OS3JET09jZER0S3JULTl3eTNENHdCcEUxZlVmTGp1OUZaeklhdUFmcnVjQUJxRHN1T092WFk3dnFUcjdEZFo4amo4QVpacUpLeXZkYS1uN0IzMVIxMjh4RVE?oc=5",
+      "summary": "科学や工作でワクワク体験 茨城・つくばで科学フェスティバル（朝日新聞） Yahoo!ニュース",
+      "category": "イベント",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-29T02:15:00+00:00",
+      "firstSeenAt": "2026-11-29T11:57:40.066137+00:00"
+    },
+    {
       "id": "8b8606082a125b29cac7",
       "title": "科学や工作でワクワク体験 茨城・つくばで科学フェスティバル [茨城県] - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uZGlwNTZROEVIZE1QLTNqUDNVZTF0LWZZeHI2b2FzOF9oTlprT3lxLTJuWjg3dWprWFJNYmVadFMydmRQejVpWXlEWjJQZEVMMzZYV2ZPa1lVVVhsUXNIb2s2T3RBQzA?oc=5",
@@ -108,18 +244,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-29T02:15:00+00:00",
       "firstSeenAt": "2026-11-29T22:09:58.519678+00:00"
-    },
-    {
-      "id": "b2037022a9f5e91c6bcd",
-      "title": "科学や工作でワクワク体験 茨城・つくばで科学フェスティバル（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHVVhONkQ1UnVaUWNhNk5Kd0x0R3ZNbUF5dEhJNW5OS3JET09jZER0S3JULTl3eTNENHdCcEUxZlVmTGp1OUZaeklhdUFmcnVjQUJxRHN1T092WFk3dnFUcjdEZFo4amo4QVpacUpLeXZkYS1uN0IzMVIxMjh4RVE?oc=5",
-      "summary": "科学や工作でワクワク体験 茨城・つくばで科学フェスティバル（朝日新聞） Yahoo!ニュース",
-      "category": "イベント",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-29T02:15:00+00:00",
-      "firstSeenAt": "2026-11-29T11:57:40.066137+00:00"
     },
     {
       "id": "4c816b1f058c5c927745",
@@ -292,18 +416,6 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
-      "id": "e831502e185b3fae3b1e",
-      "title": "茨城：《Focus現場から》教育旅行先につくば注目 探究学習に強み 県、旅行会社が誘致に力 ：地域ニュース - 読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OQlJVQW1IWS1XZlNtYUdUUDg0VzljVFEyQkNETXZHcHZ2SHFhUi05ZGE1Nl9PaHI4MnFCSzZ1bGpRRHdNR2VMRi1GUTRkRmFLaVgwaWdyVndwb1k3MllrU3drdUhQT1daTFZPNXQ0dFcxUF9GNFVR?oc=5",
-      "summary": "茨城：《Focus現場から》教育旅行先につくば注目 探究学習に強み 県、旅行会社が誘致に力 ：地域ニュース 読売新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "読売新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-27T20:00:00+00:00",
-      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
-    },
-    {
       "id": "42a4bf7c6411261a6291",
       "title": "つくば市 不適切事務処理で最終報告書 計9件、損害2500万円超（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13c2VudEJDc3NBNkJYN1FTc2pXTlRyYU9ub2hlREp0NUdMRW5hR3pUSlhNUDNXMWFDaDJQZVZLWUV0SnB5ckVfRU5pck15UkhBWW1iX0g3X1VZckNCWHZOZnF6bEhUbG5PR1g3QnNwaXplZkR0bGlLNmRabjRjSlU?oc=5",
@@ -314,6 +426,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-27T20:00:00+00:00",
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
+    },
+    {
+      "id": "e831502e185b3fae3b1e",
+      "title": "茨城：《Focus現場から》教育旅行先につくば注目 探究学習に強み 県、旅行会社が誘致に力 ：地域ニュース - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OQlJVQW1IWS1XZlNtYUdUUDg0VzljVFEyQkNETXZHcHZ2SHFhUi05ZGE1Nl9PaHI4MnFCSzZ1bGpRRHdNR2VMRi1GUTRkRmFLaVgwaWdyVndwb1k3MllrU3drdUhQT1daTFZPNXQ0dFcxUF9GNFVR?oc=5",
+      "summary": "茨城：《Focus現場から》教育旅行先につくば注目 探究学習に強み 県、旅行会社が誘致に力 ：地域ニュース 読売新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "読売新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-27T20:00:00+00:00",
+      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
     },
     {
       "id": "8ad29841a86839f4ac81",
@@ -389,9 +513,9 @@
     },
     {
       "id": "6a80309a2a0453ed14ba",
-      "title": "圏央道でトラックなど4台絡む追突事故…男性死亡 トラック運転の男を現行犯逮捕 茨城・つくば市（2026年11月27日掲載） - 日テレNEWS NNN",
+      "title": "圏央道でトラックなど4台絡む追突事故…男性死亡 トラック運転の男を現行犯逮捕 茨城・つくば市 - 日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JdEU3aTZ5bGFXb3ZjYTROeGtscFdkZ0pLOEFqX0RGbFlXVFU4TnV0WkdFc3lMNnpraXNBZTIxcUYyOHA3TGVvNmllbDNURy1SMFRNWFRGVnk0ekl5OHJGOWU2b3NrVmhCdC1UU2NvMGlZU0NKbXZCWHppOFQ?oc=5",
-      "summary": "圏央道でトラックなど4台絡む追突事故…男性死亡 トラック運転の男を現行犯逮捕 茨城・つくば市（2026年11月27日掲載） 日テレNEWS NNN",
+      "summary": "圏央道でトラックなど4台絡む追突事故…男性死亡 トラック運転の男を現行犯逮捕 茨城・つくば市 日テレNEWS NNN",
       "category": "地域ニュース",
       "areas": [],
       "source": "日テレNEWS NNN",
@@ -474,6 +598,18 @@
       "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
     },
     {
+      "id": "e5011455e1ae3a76ab56",
+      "title": "開示文書の黒塗り処理が不十分で個人情報漏えい つくば市 - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ySEpmN0JlV29ZbTJOZU03Vmctc3dpUDJzOW13NlFOMi1lUFZvQkg1VzJBcjlRS2pLSFpoOE5HVG1OZlR5c0piM29pUmRxM0tQV2hjVTdNU0JsanF1dlMw?oc=5",
+      "summary": "開示文書の黒塗り処理が不十分で個人情報漏えい つくば市 NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-27T08:32:00+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
+    },
+    {
       "id": "659780786805ad0bf2dc",
       "title": "BMXレーシング体験会をイーアスつくばで12月19日（土）に開催！ - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpU2xEUWd4RzI5ZkxQM0tmUTVZYXMwNzlxZVV5NzFOUXluUENtMnNUczR6dlhsOUNBZGlxeXhFMjJvaDZUU2hCM2s4LUdYQ3FiX1RRWGt5cl9TYWM0NVpFRGhLd05UT2VRNHljRm0tNVROUQ?oc=5",
@@ -547,9 +683,9 @@
     },
     {
       "id": "fa37684262a39806f3fe",
-      "title": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載） - 日テレNEWS NNN",
+      "title": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zY2Q5ZndxWUZJTVR4dWRFclJUcEw0U2Q0bWlzUjRrT2dYNmNNeEdLa2JJQXRjYXg5Q291U1V0UXdDRHlaN3ZoSUNfZ2Q5T0E3ajYwYzFVZDdScVhmX1RfbFdvY3NfWkl6cmJqV3U0OGdNbUZRUmM3bTRqOWQ?oc=5",
-      "summary": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載） 日テレNEWS NNN",
+      "summary": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
       "category": "地域ニュース",
       "areas": [],
       "source": "日テレNEWS NNN",
@@ -1540,18 +1676,6 @@
       "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
     },
     {
-      "id": "43932ff2b8b8cbd12f75",
-      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTX2FrYVhfYmxfajg1V1hsUHBDTzFtZmRfSFhpX1A5STBBN0ZpV2FWZGp2RVN2MGM5QzJLTDdIMnJUd3ppT3lKV19lUWtxZm9PTzA4UkxGUzJnOXJKMVlVUWFFS1QzZEp0LUl4MHhuVUVGVkloUW9CV0ZEV3JUSWc?oc=5",
-      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T11:22:39+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
       "id": "bcd09360705d4a4cb76a",
       "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 (朝日新聞) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWkh3Slh0LXA4TncwS2VvSnhtZ243T2RwYVhqSVczZjVNVnFQelJobzNvaE10Y0w0ZUduWUhvUThZenN1RjVRdjR0VjB5bkVPT2lLTnQtU0d1UnNjc2JZM0VDV3U2ZnpocERoS3VSSlI5VjFNdXVnc3BYaG1VWVFpdVUxaFlWamg5U1hhb0t3?oc=5",
@@ -1624,6 +1748,18 @@
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     },
     {
+      "id": "43932ff2b8b8cbd12f75",
+      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTX2FrYVhfYmxfajg1V1hsUHBDTzFtZmRfSFhpX1A5STBBN0ZpV2FWZGp2RVN2MGM5QzJLTDdIMnJUd3ppT3lKV19lUWtxZm9PTzA4UkxGUzJnOXJKMVlVUWFFS1QzZEp0LUl4MHhuVUVGVkloUW9CV0ZEV3JUSWc?oc=5",
+      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-20T08:00:00+00:00",
+      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
+    },
+    {
       "id": "b697b3bd746638632453",
       "title": "DV当事者の住所 つくば市が漏らす 相手方に郵送、転居費払う - 東京新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10UEhfMENQdm1aV2cxVHY4ZFhOVWNFSS02MTFIQVNYY3YzZlNvTjVZWGdvYWNWYmp5aVlxVDkwa2V3dHd2VVZ1Q1RkTFNISEg5WGkw?oc=5",
@@ -1644,7 +1780,7 @@
       "areas": [],
       "source": "LuckyFM茨城放送",
       "sourceType": "news",
-      "publishedAt": "2026-11-20T07:55:47+00:00",
+      "publishedAt": "2026-11-20T08:00:00+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     },
     {
@@ -2806,18 +2942,6 @@
       "firstSeenAt": "2026-11-11T04:06:46.416276+00:00"
     },
     {
-      "id": "099be5f8db03e1783155",
-      "title": "つくば市新DC誘致「事業者任せにしない」 市長、市民に理解求める (朝日新聞) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVBseGVCQkpZTWpiZVBOSXEwQVhNaFRicUM2TEtxb3FGZFNWcTVwaWNGV1l4LWpnLU53bDUyWjNFTC1Kby01NE5KNXZxWDZSS0l1emxmVlo2ZFI5aXpkb2JtMmZqQmk4Sl9UQlN5d2VBTVFhck83MEo3blJFbDY2NThXWXJlMF9QT1E5Z2l3?oc=5",
-      "summary": "つくば市新DC誘致「事業者任せにしない」 市長、市民に理解求める (朝日新聞) Yahoo!ニュース",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-11T08:00:00+00:00",
-      "firstSeenAt": "2026-11-11T10:10:19.082484+00:00"
-    },
-    {
       "id": "61b2b26c58e3cb5fd0fe",
       "title": "茨城：幻想的な筑波山 竹あかりテラス：地域ニュース - 読売新聞",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tZURUdFV1Y3ZUeDRLczBNVmY3d3ZWaF9tSEw1bHpXcEJOV3UwX1E1YVVvRERFMmx1eHIzX09HZkkxa24ydVdMNS1yNkFXa1AxR2tWM1J0RTFvU094ZkdDZW5DMDlnMEUxYUd6ejJnSzBwOWM?oc=5",
@@ -2830,6 +2954,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-11T08:00:00+00:00",
       "firstSeenAt": "2026-11-10T21:52:15.782814+00:00"
+    },
+    {
+      "id": "099be5f8db03e1783155",
+      "title": "つくば市新DC誘致「事業者任せにしない」 市長、市民に理解求める (朝日新聞) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVBseGVCQkpZTWpiZVBOSXEwQVhNaFRicUM2TEtxb3FGZFNWcTVwaWNGV1l4LWpnLU53bDUyWjNFTC1Kby01NE5KNXZxWDZSS0l1emxmVlo2ZFI5aXpkb2JtMmZqQmk4Sl9UQlN5d2VBTVFhck83MEo3blJFbDY2NThXWXJlMF9QT1E5Z2l3?oc=5",
+      "summary": "つくば市新DC誘致「事業者任せにしない」 市長、市民に理解求める (朝日新聞) Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-11T08:00:00+00:00",
+      "firstSeenAt": "2026-11-11T10:10:19.082484+00:00"
     },
     {
       "id": "fc40dcb98320ce448020",
@@ -3174,18 +3310,6 @@
       "firstSeenAt": "2026-11-10T04:00:03.020825+00:00"
     },
     {
-      "id": "a91b2c7d773e2828da24",
-      "title": "茨城・つくば市にデータセンター集積加速 行政主導、説明責任重く - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jUnpQVXlmQV9PN2dwM2NWMUJUTllNeTcxcU9qV05tSlM2Nmt6NEk4eEZ4Y00yN0RmSDNTQmpNbkNwRkRlcFZlcHE5NzVub2IzVElJZkdxZDZqVEk1RnNCbjE4eVByN0xVTFRkVg?oc=5",
-      "summary": "茨城・つくば市にデータセンター集積加速 行政主導、説明責任重く 日本経済新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "日本経済新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "firstSeenAt": "2026-11-09T21:56:35.070704+00:00"
-    },
-    {
       "id": "229ea7f05642a7831fdf",
       "title": "とんきゅう、カフェ参入 若年層向け「雪ノ下珈琲」 つくば出店 看板商品「豚かつサンド」（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3elFaVUt4RGV5VElDbC1uQlRyNUVwQkx3LTBheDV6NjJjZHhLTGFCWlZQMWFnX3hvRk4weFkwYmpqNmgxb0V3X0FfbnJ0eFdieXhsSFhjSWFFcE9ZN0piQnVhRzd4NmtXWWt5a3h6WWNLWGtpUVVkV1Y5LXBJZWs?oc=5",
@@ -3196,6 +3320,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-10T08:00:00+00:00",
       "firstSeenAt": "2026-11-10T04:00:03.020825+00:00"
+    },
+    {
+      "id": "a91b2c7d773e2828da24",
+      "title": "茨城・つくば市にデータセンター集積加速 行政主導、説明責任重く - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jUnpQVXlmQV9PN2dwM2NWMUJUTllNeTcxcU9qV05tSlM2Nmt6NEk4eEZ4Y00yN0RmSDNTQmpNbkNwRkRlcFZlcHE5NzVub2IzVElJZkdxZDZqVEk1RnNCbjE4eVByN0xVTFRkVg?oc=5",
+      "summary": "茨城・つくば市にデータセンター集積加速 行政主導、説明責任重く 日本経済新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "日本経済新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-10T08:00:00+00:00",
+      "firstSeenAt": "2026-11-09T21:56:35.070704+00:00"
     },
     {
       "id": "3355c8a1744288c3d3ec",
@@ -3630,18 +3766,6 @@
       "firstSeenAt": "2026-11-06T15:58:31.399736+00:00"
     },
     {
-      "id": "d59f94c1e92ac9c23237",
-      "title": "【つくば市】どんなお店ができたの？気になる新店情報2軒をお伝えします！ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lMnU0VVhqNnZDcEZ2ckYyblBGQllCck1lbkRoR21qRjlhbHNzU0xKNGl0anpRMDBNT3dSWGRadTJyRWxYY1k2d00xMzhYZDJvdDk5dnY0YVptWUV6Z2dLTA?oc=5",
-      "summary": "【つくば市】どんなお店ができたの？気になる新店情報2軒をお伝えします！ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-11-06T08:00:00+00:00",
-      "firstSeenAt": "2026-11-06T04:02:32.022857+00:00"
-    },
-    {
       "id": "d671bccc2759472204e9",
       "title": "つくば市、DC誘致へ 西部産業用地 民間の募集開始（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16MHFKdi1IMGM3amN3TWxJU2hpbE9xd2tUd09lZHBoNWdwNkR4RFRDX1duQ0d5T1F2Z2ZkMjNLSzZoQWdReGVQbUw2US00M0NXcjdpUWNGQVI2THBpS1czaTJQdngwNzB1V3l2cEl4SmVwb3ZGTUtnUVlVV0FhQ3c?oc=5",
@@ -3661,6 +3785,18 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-06T08:00:00+00:00",
+      "firstSeenAt": "2026-11-06T04:02:32.022857+00:00"
+    },
+    {
+      "id": "d59f94c1e92ac9c23237",
+      "title": "【つくば市】どんなお店ができたの？気になる新店情報2軒をお伝えします！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lMnU0VVhqNnZDcEZ2ckYyblBGQllCck1lbkRoR21qRjlhbHNzU0xKNGl0anpRMDBNT3dSWGRadTJyRWxYY1k2d00xMzhYZDJvdDk5dnY0YVptWUV6Z2dLTA?oc=5",
+      "summary": "【つくば市】どんなお店ができたの？気になる新店情報2軒をお伝えします！ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-11-06T08:00:00+00:00",
       "firstSeenAt": "2026-11-06T04:02:32.022857+00:00"
@@ -3750,18 +3886,6 @@
       "firstSeenAt": "2026-11-05T10:15:41.720200+00:00"
     },
     {
-      "id": "9c1c64ca55bb8e21e9db",
-      "title": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XbG80dTIwUDB3b2pPUkZtcGlfZFYydmVWeWZiUGx0R0trdXR4TGI3VDdaQTROTG5qZ0N3ZlNJZGpFMGtwX2wxQ3BVMVNxNlFMbkV5VTR6aTdFZ0JtVU9mWTYwa2F2VWs?oc=5",
-      "summary": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-05T08:00:00+00:00",
-      "firstSeenAt": "2026-11-05T04:04:38.420641+00:00"
-    },
-    {
       "id": "ec7a7758d6e5de8d748f",
       "title": "つくばの教育を充実 - 公明党",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oR2czcWNTYm80QVN6b1VGdDV3M1BrMlNzVnUyOU1ueXlzYlFaem55THZJbHpuSTM4ekh0NnZoVVdwM3pRTHNUdXFHMWVZTjllSzRBMw?oc=5",
@@ -3784,6 +3908,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-05T08:00:00+00:00",
       "firstSeenAt": "2026-11-05T21:56:33.949249+00:00"
+    },
+    {
+      "id": "9c1c64ca55bb8e21e9db",
+      "title": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XbG80dTIwUDB3b2pPUkZtcGlfZFYydmVWeWZiUGx0R0trdXR4TGI3VDdaQTROTG5qZ0N3ZlNJZGpFMGtwX2wxQ3BVMVNxNlFMbkV5VTR6aTdFZ0JtVU9mWTYwa2F2VWs?oc=5",
+      "summary": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] 朝日新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-05T08:00:00+00:00",
+      "firstSeenAt": "2026-11-05T04:04:38.420641+00:00"
     },
     {
       "id": "414c9bd5c7c966034a42",
@@ -3930,18 +4066,6 @@
       "firstSeenAt": "2026-11-05T04:04:38.420641+00:00"
     },
     {
-      "id": "5e09732de9e85de6a10b",
-      "title": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91eUdpOWpPMnJnQl94Q0h6b3NLdUxDMXZaaHhlRlNqZEVWakJkRUl5bXhWaG9ySEZnV1FDdnNOeVIydERqODNSMmszbG9xbXFoZjZnRFR5OUJMZlRQOUgwcF9IQm0zVDRkRnF2d2t3?oc=5",
-      "summary": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-04T22:00:00+00:00",
-      "firstSeenAt": "2026-11-05T10:15:41.720200+00:00"
-    },
-    {
       "id": "3216cdbe4640118f1623",
       "title": "【つくば市】11/5 最高18℃、朝は雨、ひんやりする場面もある予想【朝版】 - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXNDYldXaWI3SnBqT0lqXzJsNDl6Q2lGdU9BTVd5YWRCcGRIVnNfQlBsTnY4TE1mZVprbEp3Mll5aHhtcktaYjlvbTBFaWZVTUdVWTN5djZ5NnB4R014cFIzbHJLN2ZjRDF6a193dDdrWWZEMjBWQWFMdTNBYjBpaUp6cXVtRDZRQ0NEVEh3?oc=5",
@@ -4054,6 +4178,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-04T08:25:29+00:00",
       "firstSeenAt": "2026-11-04T16:03:20.008996+00:00"
+    },
+    {
+      "id": "5e09732de9e85de6a10b",
+      "title": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91eUdpOWpPMnJnQl94Q0h6b3NLdUxDMXZaaHhlRlNqZEVWakJkRUl5bXhWaG9ySEZnV1FDdnNOeVIydERqODNSMmszbG9xbXFoZjZnRFR5OUJMZlRQOUgwcF9IQm0zVDRkRnF2d2t3?oc=5",
+      "summary": "つくば市が圏央道沿いにデータセンター誘致へ 産業集積、税収増狙い [茨城県] 朝日新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-04T08:00:00+00:00",
+      "firstSeenAt": "2026-11-05T10:15:41.720200+00:00"
     },
     {
       "id": "4eba35916a20dd9add0e",
@@ -4808,18 +4944,6 @@
       "firstSeenAt": "2026-10-31T09:50:47.806792+00:00"
     },
     {
-      "id": "d6c84f89678699ad8338",
-      "title": "つくば市消防フェア2026 in つくば市消防本部｜2026年10月31日(土) - 陸自調査団",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNkxUTU5lQl9KNXVaS3VtSXREY3JOSGN1MEdTZkdJNnhOZzlWbk04WHdqdTliMGRuZ0VEc2tNNnpKNVBhZkFQNGFoRWc5aG5KX01QeFhkUS1YSTlNRUpfZmZSaHdCNkJpd3FFak9zTldicVNMRlNaZkE0MGZtVmNnTjJWMlZtdmZXUjd2Z05hN3JLUQ?oc=5",
-      "summary": "つくば市消防フェア2026 in つくば市消防本部｜2026年10月31日(土) 陸自調査団",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "陸自調査団",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T16:03:57.041493+00:00"
-    },
-    {
       "id": "3f86fe9cdc03f1c03069",
       "title": "【茨城県】牛久市に「そよらひたち野うしく」が11月18日オープン！飲食店や屋内型プレイグラウンドも - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lajRhQ080bWY2aXJVWTctMVR4UmlHdUhhZ3RTVk8yUmpubjZ3MDJHazV5NE5MbHNrZnNJX0VfYXl4b0pUdnI4TVVpUS1POEt3ZmJKNjBmZE9sbkdERDF1bGxYbFZwQkw5UUprN3hhRk9QWTRZVmc?oc=5",
@@ -4830,6 +4954,18 @@
       "sourceType": "news",
       "publishedAt": "2026-10-31T07:00:00+00:00",
       "firstSeenAt": "2026-10-31T09:50:47.806792+00:00"
+    },
+    {
+      "id": "d6c84f89678699ad8338",
+      "title": "つくば市消防フェア2026 in つくば市消防本部｜2026年10月31日(土) - 陸自調査団",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNkxUTU5lQl9KNXVaS3VtSXREY3JOSGN1MEdTZkdJNnhOZzlWbk04WHdqdTliMGRuZ0VEc2tNNnpKNVBhZkFQNGFoRWc5aG5KX01QeFhkUS1YSTlNRUpfZmZSaHdCNkJpd3FFak9zTldicVNMRlNaZkE0MGZtVmNnTjJWMlZtdmZXUjd2Z05hN3JLUQ?oc=5",
+      "summary": "つくば市消防フェア2026 in つくば市消防本部｜2026年10月31日(土) 陸自調査団",
+      "category": "防災・安全",
+      "areas": [],
+      "source": "陸自調査団",
+      "sourceType": "news",
+      "publishedAt": "2026-10-31T07:00:00+00:00",
+      "firstSeenAt": "2026-10-29T16:03:57.041493+00:00"
     },
     {
       "id": "a7723909cea36ff9505d",
@@ -5630,18 +5766,6 @@
       "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
     },
     {
-      "id": "3f8e6b73755b21fc74e6",
-      "title": "つくば市上河原崎商業施設 2027年夏開業！約30店舗が出店へ！テナントは？最新情報も！ - 出店ウォッチ",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xSHRsZ2VWUVpLRFk5SWJ1RElxV1VKekgwS09IeVJjenFsNDVod3puQUl3LXp0NzRNaUZZVXZWU3NOWkpJS2FKTXo3bFhDNUE?oc=5",
-      "summary": "つくば市上河原崎商業施設 2027年夏開業！約30店舗が出店へ！テナントは？最新情報も！ 出店ウォッチ",
-      "category": "開発・建設",
-      "areas": [],
-      "source": "出店ウォッチ",
-      "sourceType": "news",
-      "publishedAt": "2026-10-27T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T21:53:04.722721+00:00"
-    },
-    {
       "id": "c95f14261b2f26ecf4d0",
       "title": "ミスターマックスほか／茨城県つくば市に「（仮称）つくば市上河原崎商業施設（店舗面積1万4854m2）」27年6月1日新設 - 流通ニュース",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzbkVDMnhJbkpHN0Vjd284X0xxVF9YekgtcEhjMG9sQnQ0R2dsbmwyMFloVm9GallzZGtVMWRJZTBQc1NEdlRpUTVmaGozaE14SEtHa1VB?oc=5",
@@ -5652,6 +5776,18 @@
       "sourceType": "news",
       "publishedAt": "2026-10-27T07:00:00+00:00",
       "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
+    },
+    {
+      "id": "3f8e6b73755b21fc74e6",
+      "title": "つくば市上河原崎商業施設 2027年夏開業！約30店舗が出店へ！テナントは？最新情報も！ - 出店ウォッチ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xSHRsZ2VWUVpLRFk5SWJ1RElxV1VKekgwS09IeVJjenFsNDVod3puQUl3LXp0NzRNaUZZVXZWU3NOWkpJS2FKTXo3bFhDNUE?oc=5",
+      "summary": "つくば市上河原崎商業施設 2027年夏開業！約30店舗が出店へ！テナントは？最新情報も！ 出店ウォッチ",
+      "category": "開発・建設",
+      "areas": [],
+      "source": "出店ウォッチ",
+      "sourceType": "news",
+      "publishedAt": "2026-10-27T07:00:00+00:00",
+      "firstSeenAt": "2026-10-29T21:53:04.722721+00:00"
     },
     {
       "id": "4459a285bc2b3568b327",
@@ -6013,140 +6149,6 @@
       "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-10-21T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "6383ecab5cd99c668bb5",
-      "title": "茨城県、埼玉県、千葉県、東京都、神奈川県で最大震度2の地震 茨城県・つくば市、坂東市 (TBS NEWS DIG Powered by JNN) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVdQb1BoWERCM3YyMWhNbGE2bFNNanVLV1dmbFA1WjRZODEtTkZZTmU0M3RVR0cyQk40bW1rU0E1Q2JfbTFTMEtoZnAxU3czbEhWd3c2MXdNLU1Cc2FKbloxTzR5M0pQS2VpanlpMVRacms3TW1LUGRYemg4bzYxN1NVWG9qWHQ2TzJGdFNR?oc=5",
-      "summary": "茨城県、埼玉県、千葉県、東京都、神奈川県で最大震度2の地震 茨城県・つくば市、坂東市 (TBS NEWS DIG Powered by JNN) Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-21T01:11:13+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "bf75c30fcd1e32fc6872",
-      "title": "茨城県で最大震度2の地震 茨城県・つくば市、坂東市、埼玉県・さいたま南区、さいたま緑区、志木市、宮代町 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGZNTlN2UlFvX3l6MHlCR0duaHJiVDFYR040SllGV0tTcDR3a1Fwc04yLWtMNm5PZTJWUWViRFREYXBsMDhWNVJXM1U4YjBzT2tibXhQT1JlN1l4b2poVXNDQnlPYlhhQkJmbTVwa2lLRmNaM2hKOXhLUmlPeDVHdUhEaUFKYUF1OE5tN0Vn?oc=5",
-      "summary": "茨城県で最大震度2の地震 茨城県・つくば市、坂東市、埼玉県・さいたま南区、さいたま緑区、志木市、宮代町 Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-21T01:10:32+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "99f4a447f343834b5696",
-      "title": "茨城県で最大震度2の地震 茨城県・つくば市、坂東市、埼玉県・さいたま南区、さいたま緑区、志木市、宮代町 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGLUk1bGJWa0dOVHFSeXJaN2pMcUZOUTRiekRFcmJqSUxCNzUxNGhxMGVpWVJpRDJBRXFkMTFRZTljTThRUHM0dXI4WDBZbkZUMmhJQXpSVjVTbHdRRUMydDlGREVRNk9Nb2U0R2lZd2tHdWhFSHdLdF8yU25KTVE?oc=5",
-      "summary": "茨城県で最大震度2の地震 茨城県・つくば市、坂東市、埼玉県・さいたま南区、さいたま緑区、志木市、宮代町 Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-21T01:10:32+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "84489bf7831a90c49ea8",
-      "title": "茨城県で最大震度2の地震 茨城県・つくば市、坂東市、埼玉県・さいたま南区、さいたま緑区、志木市、宮代町(放送局のニュース ) - tenki.jp",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMmltQXF5Vm9aZEVWUVRwZ2xncm53ajNpeG9aTS1haTlrVE91N2t2RktTVTd4dkNjWUZzNURvUWJTLVpQNGVha3lUVE01WHhWNDVfOHczY1FPU3JVdHNNV1dJR1ZPTlpQc08tb2dSelJsT0J4aFE?oc=5",
-      "summary": "茨城県で最大震度2の地震 茨城県・つくば市、坂東市、埼玉県・さいたま南区、さいたま緑区、志木市、宮代町(放送局のニュース ) tenki.jp",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "tenki.jp",
-      "sourceType": "news",
-      "publishedAt": "2026-10-21T01:10:00+00:00",
-      "firstSeenAt": "2026-10-29T16:03:57.041493+00:00"
-    },
-    {
-      "id": "0fb25950e0d339bf5312",
-      "title": "【つくば市】スパ湯～ワールド跡地に新しいお店が入るみたいです！ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kRXpOVjBMb1puUVJjZnlWLURhek5lY0JFWmNNRTl6OTVxaXdZMHNwR2t0Mm1CTFd0UC1tWldQNXlzT0ZVZG1uV25NbWNQYlRMUHVlaGFpUHZNcXlROVg5WA?oc=5",
-      "summary": "【つくば市】スパ湯～ワールド跡地に新しいお店が入るみたいです！ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-10-20T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "8c710db4b1b26afc2f65",
-      "title": "イオンそよらつくば学園の森、2026年10月25日開店－スーパー激戦区の研究学園エリア、コストコ向かいに - 都市商業研究所",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrblBIZVRYLUFkb1VBVUlhd2R4UXRITjhOaFd6aGlVamNPQVZyaFR3ZVhONVlPNXU5bmo0OXlWSWtGWVJmVnc?oc=5",
-      "summary": "イオンそよらつくば学園の森、2026年10月25日開店－スーパー激戦区の研究学園エリア、コストコ向かいに 都市商業研究所",
-      "category": "店舗・グルメ",
-      "areas": [
-        "研究学園"
-      ],
-      "source": "都市商業研究所",
-      "sourceType": "news",
-      "publishedAt": "2026-10-20T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T21:53:04.722721+00:00"
-    },
-    {
-      "id": "843a78dfbb3ef7b17f17",
-      "title": "10代女性にわいせつ行為 容疑で21歳男逮捕 茨城県警つくば署（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FQV8xS3d4V1ZWUUZ5UWFVYjdhMDVYLWlqdzh3dFU1OUZFRkFtRzROel81S0tLMFg5ZWVBOGJHYXpQMUFvaDFpUmgzUUtFbGpvb3NmU04tM004VnZMMXd2cU90bXZONlRKVDNaRVZ2b0c2aGVEbmhKeHBTVGhENWs?oc=5",
-      "summary": "10代女性にわいせつ行為 容疑で21歳男逮捕 茨城県警つくば署（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-19T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "1f902f544db5bbfe553c",
-      "title": "10代女性にわいせつ行為 容疑で21歳男逮捕 茨城県警つくば署 (茨城新聞クロスアイ) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWHpEVjdtbENqeUdJNzY2VTFvc3N4aUxGVUUyNXFZREFrRzFDMHVOS0FJWHZ2eGUwQm9PY3RtcUlSMXpmNEdia0JEX0tJVUhxTzYyTVJVbXExUDBzTy1JeXR1UmYybnVqRWxQeGpucmt1aGJ0MFhTVVQ2V3Z1Xzl5YkREMnN0SV81R0dtLXJB?oc=5",
-      "summary": "10代女性にわいせつ行為 容疑で21歳男逮捕 茨城県警つくば署 (茨城新聞クロスアイ) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-19T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "e874aa54ffad478b2e7f",
-      "title": "10代女性にわいせつ行為 容疑で21歳男逮捕 茨城県警つくば署 - 47NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55TGRmNGZDRmRnTWVCb3VOMUFuYm0tVUdvLThmdE5IMFYtRzh1by1Sa1plYXE2aURfelRVSUFiTWFmLUxCcGVYX0ZBSQ?oc=5",
-      "summary": "10代女性にわいせつ行為 容疑で21歳男逮捕 茨城県警つくば署 47NEWS",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "47NEWS",
-      "sourceType": "news",
-      "publishedAt": "2026-10-19T07:00:00+00:00",
-      "firstSeenAt": "2026-10-31T09:50:47.806792+00:00"
-    },
-    {
-      "id": "e262b2ea5b02948185c8",
-      "title": "心の健康守るには ストレス測定し対処法 つくば市内2会場でメンタルヘルス催し 回復テーマの座談会も - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9haDBXMU03MXFYZU5ucmNSV3hsVXhKeG4yYVJKY2tucXVtVC12ZTBjV1JXREZtQWZ1MnpLUUZja05JMTNyUHNvY1RjUzRPaTNnTDFJ?oc=5",
-      "summary": "心の健康守るには ストレス測定し対処法 つくば市内2会場でメンタルヘルス催し 回復テーマの座談会も 東京新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-10-17T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
-    },
-    {
-      "id": "654f1e4ec65a4427a67f",
-      "title": "【更新】90歳男性運転の軽乗用車 外壁に衝突し死亡 茨城・つくば（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qNFI3UEdzQWNseDJhZXozdGF3MG5lNFhFVjJWaFBqaldpWjF4RWliZW52RnZtYkxoWlczc1FRa3hEYnhnNlpqZzEyY3BBWDJSOU5wYTdWM1Zpd2FLdkQwSElYYW5nUngtLU1Tb0htNktyZXZ0c0Z5VUUyVUNUcXc?oc=5",
-      "summary": "【更新】90歳男性運転の軽乗用車 外壁に衝突し死亡 茨城・つくば（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-16T07:00:00+00:00",
       "firstSeenAt": "2026-10-29T06:23:03.622987+00:00"
     }
   ]
