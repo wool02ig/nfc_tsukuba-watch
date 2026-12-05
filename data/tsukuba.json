@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T02:55:01.444092+00:00",
+  "updatedAt": "2026-12-05T11:58:41.593610+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,12 +11,12 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 95
+      "count": 87
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 11
+      "count": 10
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -31,7 +31,7 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
@@ -46,6 +46,164 @@
   ],
   "articles": [
     {
+      "id": "2fe0df51f004ed0d6882",
+      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ - TVer",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95RHBQNnZaRFo0Tnlvb2M4cG5LN1JpLW03dWhVSUo5MkZMUm1VSEhHR0NIVEtVM2JQTUh6WHpMaGNnRWRSdWFyZktITQ?oc=5",
+      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ TVer",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "TVer",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T10:43:45+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "9a426ef216459bfaccc9",
+      "title": "「些細なことでも」 つくば市の夫婦殺害事件から9年 - 千葉テレビ放送",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OSlVVTEtnQ2ZHV2RVc0hqTG1PdjVRNmpBRFhidjNMWDZYWkRtY3pHSGphT3FqNEI5OGdQbnQ4T2VPUkFfNlNsR2N0VWY4U1BDVURQdnVPVXZ5Q2FqV0k0?oc=5",
+      "summary": "「些細なことでも」 つくば市の夫婦殺害事件から9年 千葉テレビ放送",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "千葉テレビ放送",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:44:34+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "b4ed5bc1b54446d7489d",
+      "title": "「些細なことでも」 つくば市の夫婦殺害事件から9年（ABEMA TIMES） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6UDgyMjVfbDNMcVQ5SklEdWZLYWlfNFZIMFFPQzRFMzYzTU8tWlFfekdMSl93NHMzbUdGUTRBUDVEcExNTGxrS0tFR0YyS3c4M2V2NzZUU1ZaSmtSRnhPSmc0TlJiWHo3MmVOQUoxRHhRQ2tnejN4V0d3bnpZWG8?oc=5",
+      "summary": "「些細なことでも」 つくば市の夫婦殺害事件から9年（ABEMA TIMES） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:30:37+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "829041458a59546fdf4a",
+      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載） - 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MYVZNRTRPTXIyWkw4d1ItNFpBNi1aUWlNVWZMLVV2RjJnYkZzQm1QRG5SVUhQWWhEOEZMTFlyV3psTzNnY0xkM1RmcklOcHkycFREQTVyckxsWjlYSUNPZzlWYkkxaHJudlpwSnJKMWFkNXJHdll4aEUzdm4?oc=5",
+      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載） 日テレNEWS NNN",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "日テレNEWS NNN",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:24:00+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "dbd4f6d6ac792ec00bee",
+      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96TzlGX3hXNTZyejBYaVc2ai11SVMtSkdLS0ltdGVMeWdHWXZGaUZ5THl1N0JCbHBjUFlGU1cxUmdtQ0RtUmVwcnZHeXZMY2o1TGVzLUFVQXlzZC1Za1QxODQtcEVSTkI1?oc=5",
+      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ Infoseek",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Infoseek",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:24:00+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "51f29d9a25309ceb9b25",
+      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqMWF2YVVtbkZXMGxmaG9vYmYxWnF6cWdVT04ybW96aG11dkV0OTRqSXlQcnFYWUZ0dVA5UVBWTzBCazlLaTFDSjViYU4zODhRZEpTZ1RidXZQc1BYX3k4?oc=5",
+      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ ライブドアニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "ライブドアニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:24:00+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "8dc93f2e88347c568e93",
+      "title": "筑波山スタンプラリーに歴史を巡る新コース登場 - やしおん",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9sRzB1aURiSVdpamFSb0J5MVBoZ1Y4ZHRKdmgzR3d0SElBdlFaUDFEc1VDMG42RDJQUy1vS2oxWk43RTA?oc=5",
+      "summary": "筑波山スタンプラリーに歴史を巡る新コース登場 やしおん",
+      "category": "地域ニュース",
+      "areas": [
+        "筑波山"
+      ],
+      "source": "やしおん",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:00:32+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "1ca09755e663faf78af7",
+      "title": "つくば市高齢夫婦殺害事件 まもなく9年 遺族ら情報提供呼びかけ - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01d1MwNGRiWVE1VGYwYk1KVW9aY3E0SkhXT2lPRXh5MnRQX0F2Z2dBZ1M4LUlFMVpDNjVobzd2MnVTdVlyR3pMZTJIQnlKS2pVNXRtdW1GbFhWMkhZN2tSV2RsNFBWd3MwZ3N1NzJaWTNPUQ?oc=5",
+      "summary": "つくば市高齢夫婦殺害事件 まもなく9年 遺族ら情報提供呼びかけ テレ朝NEWS",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "テレ朝NEWS",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T08:13:32+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "3dcb7c8429bc56225875",
+      "title": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YdENuRnI0c0RtMk9DV0FMaDBnRHVNRWpjSDZTTzZSX09nVS1VVnEwQWkzLVpmcDVNVnNsTGNGQ0ZwOHpRNVNOOTg3TG5JUnNCTHJ1RjAwYw?oc=5",
+      "summary": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 TBS NEWS DIG",
+      "category": "開発・建設",
+      "areas": [],
+      "source": "TBS NEWS DIG",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T07:03:23+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "d428f657ac35ea19d1b0",
+      "title": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlUzVSbm05X1hhZXRoNGNIMVJJTVlpbHhtOVlTUEhPcC02Q0N5VnRJb1gxeUNrUW94V01BUnBZZk5ZOVR5RWZkSGlZc1pnUlM2UjR3NkxsTlkxTnFfQkZ1Sm1jOXUzbDZoTDZGdU5vTdIBdEFVX3lxTE8wZVFOem51SEY2c0NzeGoxemVvbFNqOHlIX2dyR3N3Sk4zSkpNOWFzZDY2eXI4and4QWtXZVZBZEc1bUkzS0NXb3BIR1VKLWtJYVpEVnA5Sm9WS0ctLTY5NkRkbWI2M0RfSFI5aTRTMkxUOEwz?oc=5",
+      "summary": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 ｄメニューニュース",
+      "category": "開発・建設",
+      "areas": [],
+      "source": "ｄメニューニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T07:03:00+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "a216bf771c8dd8deb7e0",
+      "title": "塚本一也氏 出陣式全文文字起こし 県議選つくば市区 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yR0laU3J2NmZyc21VMXhGaFllQXlMczJDRWJYdVpmSFFwN3lEQWtpUmFtdXQ0bEJ6MXNpbERvbGdKTFBhR0R0Y3ZaWQ?oc=5",
+      "summary": "塚本一也氏 出陣式全文文字起こし 県議選つくば市区 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T06:35:17+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "abe46123811f5c7fe9c3",
+      "title": "茨城県つくば市の夫婦殺害事件で、チラシを配り情報提供を呼びかける小林弘樹さん（右）＝5日午前、つくば市 - 遺族「ほんの少しでも情報を」 茨城の夫婦殺害9年で呼びかけ - 写真・画像(1/1) - 西日本新聞me",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TYy13b3FJa1NrcWs5MkR3RjVSanFWZ0FiVGtfOURrenR3UlFaRGJUYnJyYmFlT056Z1JiQkNER1JNdHh0cE9hMUFlWGlaMm9wOC04MGdqQQ?oc=5",
+      "summary": "茨城県つくば市の夫婦殺害事件で、チラシを配り情報提供を呼びかける小林弘樹さん（右）＝5日午前、つくば市 - 遺族「ほんの少しでも情報を」 茨城の夫婦殺害9年で呼びかけ - 写真・画像(1/1) 西日本新聞me",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "西日本新聞me",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T06:03:29+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "ecf3502dcc02d198fd5f",
+      "title": "遺族「少しでも情報を」 茨城・つくばの夫婦殺害事件から9年 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92VFRPOW9LU2MxMXhQRWo3SGZyUHNyWkpCZmNPb3o1bUJFQmhzeUtXV0p0RGZVMXBLMGxjS3FkOWZ6NlVjN21QM19kdlVfLWFXUkxUMGhkbkhHYXRaVFNqMThhdlFWcXlWc1gxalZKb0hRa2haSFE?oc=5",
+      "summary": "遺族「少しでも情報を」 茨城・つくばの夫婦殺害事件から9年 産経ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "産経ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T04:56:33+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
       "id": "4735c7d231c4bdda02b0",
       "title": "北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」がつくばに初出店 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYXRIcUZhOWpqVldxNTFfM20xeHl4QjByX2JEc0VFV2VFMm5OUldwUDhfak1hS3RJX29MVUJjekxWbHNpZWdaUHREUWdnVDhzQlpmaEVlM0hDZnVpOFQxNFE5VmRtQjV5MEVVNHU1MnREUQ?oc=5",
@@ -56,6 +214,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-05T01:15:33+00:00",
       "firstSeenAt": "2026-12-05T02:55:01.444092+00:00"
+    },
+    {
+      "id": "d0dab72316e62f2746e5",
+      "title": "プレスリリース：北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」がつくばに初出店（PR TIMES） - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTdE9DVVItdE1qSGtUSTV0ZzdRZU5vZ0xRSFA4N0FVaXR6Yy1td0tlMnRDdkFhc01JWEFoS2Z1aGs3Z01IMlN5VTBxWDdLblF2RWVkZkw3dVpKN1l6eEFyRzFVOEpuQmxi?oc=5",
+      "summary": "プレスリリース：北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」がつくばに初出店（PR TIMES） 毎日新聞",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "毎日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T00:52:40+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
     },
     {
       "id": "e56675ab31e6c6014af5",
@@ -137,9 +307,9 @@
     },
     {
       "id": "d39233e2898647a365c5",
-      "title": "山中泰子氏 第一声全文文字起こし 県議選つくば市区 - NEWSつくば",
+      "title": "山中泰子氏 街頭演説全文文字起こし 県議選つくば市区 - NEWSつくば",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SbEIyZ29WWGZTMHBaSGNVV0ZDY3JjZUIzdURrV2FXTnpwOHFWVEpnV2kyeTVOUFB0YWdsRG8yUUxtQ0xHLTc2ZGhvRQ?oc=5",
-      "summary": "山中泰子氏 第一声全文文字起こし 県議選つくば市区 NEWSつくば",
+      "summary": "山中泰子氏 街頭演説全文文字起こし 県議選つくば市区 NEWSつくば",
       "category": "地域ニュース",
       "areas": [],
       "source": "NEWSつくば",
@@ -280,6 +450,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-04T07:00:00+00:00",
       "firstSeenAt": "2026-12-04T08:44:10.269623+00:00"
+    },
+    {
+      "id": "afd488088922d62fbd17",
+      "title": "つくば市の観光振興阪急交通社とホテル日航つくばが新商品を開発 「つくばの食とワイナリーの魅力に触れる旅」12月4日（金）発売 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93a1BxM3ZSbGppSHZYTktHRTdYd1d5MER2QnkzeU9mSUxvZWVFRUJhaVk0SkdKVnVuYzBhYXBFc1VhOGdqTkgyQnRMemQ5Nk1ia3NlTkRQSV9waXBTdklYSlFLbHIyWnRoOEE?oc=5",
+      "summary": "つくば市の観光振興阪急交通社とホテル日航つくばが新商品を開発 「つくばの食とワイナリーの魅力に触れる旅」12月4日（金）発売 PR TIMES",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "PR TIMES",
+      "sourceType": "news",
+      "publishedAt": "2026-12-04T06:50:01+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
     },
     {
       "id": "9d3f8c84251ae52fbb50",
@@ -782,20 +964,6 @@
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
     },
     {
-      "id": "8ab9203c9328acba7779",
-      "title": "市、事業者、住民の3者協議会立ち上げへ 大穂のデータセンター問題でつくば市（NEWSつくば） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EMFcyMGdmOGc0bDMwSEp6N3MwNmsxM29nQnYxZ2l5OFdZOWs3OUNjV2ZTa1htNlduaS04bW1SdHBGWFEwQUltMlo5SlBXT3lLVHo0bENoc0pNRWk5SlQzSm4ySEY1VEdVdE5VTFliNGZHNHktQkdzSGtHb0llM28?oc=5",
-      "summary": "市、事業者、住民の3者協議会立ち上げへ 大穂のデータセンター問題でつくば市（NEWSつくば） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [
-        "大穂・豊里"
-      ],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-30T13:19:04+00:00",
-      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
-    },
-    {
       "id": "9a6a62ace4da2b2e1e07",
       "title": "市、事業者、住民の3者協議会立ち上げへ 大穂のデータセンター問題でつくば市 (NEWSつくば) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORDdNOUNTbG02M291SmZtcS13VjBYQnhVUlB0bXUtNEhweDNxMC1RY2xnZlFGaHVZaDFLV05LN2RIUHZlVDlpdTJ3Q1F4VDZDbFhsWjE1UHZxRWZ5cm9sVVktZzFEeks4dFBRODBvQWhUOVNSM2hvRllZTGVQVmotQVlxQ29JNGlNYThKUUF3?oc=5",
@@ -808,6 +976,20 @@
       "sourceType": "news",
       "publishedAt": "2026-11-30T13:19:04+00:00",
       "firstSeenAt": "2026-12-02T06:56:05.332805+00:00"
+    },
+    {
+      "id": "8ab9203c9328acba7779",
+      "title": "市、事業者、住民の3者協議会立ち上げへ 大穂のデータセンター問題でつくば市（NEWSつくば） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EMFcyMGdmOGc0bDMwSEp6N3MwNmsxM29nQnYxZ2l5OFdZOWs3OUNjV2ZTa1htNlduaS04bW1SdHBGWFEwQUltMlo5SlBXT3lLVHo0bENoc0pNRWk5SlQzSm4ySEY1VEdVdE5VTFliNGZHNHktQkdzSGtHb0llM28?oc=5",
+      "summary": "市、事業者、住民の3者協議会立ち上げへ 大穂のデータセンター問題でつくば市（NEWSつくば） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [
+        "大穂・豊里"
+      ],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-30T13:19:04+00:00",
+      "firstSeenAt": "2026-11-30T13:42:41.792160+00:00"
     },
     {
       "id": "5aff233ede25b6b94eed",
@@ -2524,18 +2706,6 @@
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     },
     {
-      "id": "01fa20bb4c6cf1f53913",
-      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SUnExeE5kVkVZb1I1QldaX3UtRVprcmNQRWRNVkFsT2lXTjlaanA2OGJ6WDNjZ0k2WFFTXzRYMlZvdm8zSmVJYnc3Ri16MW4xWmZpVzRaZVBJbU10NmR1Q3NMMlRjQlU?oc=5",
-      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
-    },
-    {
       "id": "b697b3bd746638632453",
       "title": "DV当事者の住所 つくば市が漏らす 相手方に郵送、転居費払う - 東京新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10UEhfMENQdm1aV2cxVHY4ZFhOVWNFSS02MTFIQVNYY3YzZlNvTjVZWGdvYWNWYmp5aVlxVDkwa2V3dHd2VVZ1Q1RkTFNISEg5WGkw?oc=5",
@@ -2543,6 +2713,18 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-20T08:00:00+00:00",
+      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
+    },
+    {
+      "id": "43932ff2b8b8cbd12f75",
+      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTX2FrYVhfYmxfajg1V1hsUHBDTzFtZmRfSFhpX1A5STBBN0ZpV2FWZGp2RVN2MGM5QzJLTDdIMnJUd3ppT3lKV19lUWtxZm9PTzA4UkxGUzJnOXJKMVlVUWFFS1QzZEp0LUl4MHhuVUVGVkloUW9CV0ZEV3JUSWc?oc=5",
+      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-20T08:00:00+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
@@ -2560,16 +2742,16 @@
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     },
     {
-      "id": "43932ff2b8b8cbd12f75",
-      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTX2FrYVhfYmxfajg1V1hsUHBDTzFtZmRfSFhpX1A5STBBN0ZpV2FWZGp2RVN2MGM5QzJLTDdIMnJUd3ppT3lKV19lUWtxZm9PTzA4UkxGUzJnOXJKMVlVUWFFS1QzZEp0LUl4MHhuVUVGVkloUW9CV0ZEV3JUSWc?oc=5",
-      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） Yahoo!ニュース",
+      "id": "01fa20bb4c6cf1f53913",
+      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SUnExeE5kVkVZb1I1QldaX3UtRVprcmNQRWRNVkFsT2lXTjlaanA2OGJ6WDNjZ0k2WFFTXzRYMlZvdm8zSmVJYnc3Ri16MW4xWmZpVzRaZVBJbU10NmR1Q3NMMlRjQlU?oc=5",
+      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] 朝日新聞",
       "category": "地域ニュース",
       "areas": [],
-      "source": "Yahoo!ニュース",
+      "source": "朝日新聞",
       "sourceType": "news",
       "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
+      "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
     },
     {
       "id": "9b5c633c2273848fe6a5",
@@ -5974,192 +6156,6 @@
       "sourceType": "news",
       "publishedAt": "2026-10-30T07:00:00+00:00",
       "firstSeenAt": "2026-10-30T03:58:11.828841+00:00"
-    },
-    {
-      "id": "663c0a85a66ec6a857c3",
-      "title": "つくばエクスプレス沿線ウイーク 研究学園都市として発展 茨城 つくば 首都圏ネットワーク - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IN2YzemhlZW1VaHozVEhIN0VMN3J4alBHRVU0Nm0yb3RMOF9TajhoWFRLVG9HeTRLQjFoNGtxWDZsODJqM291bTlUYlQ1VWNscHhBbUd4UnN5SDdIOVJ3?oc=5",
-      "summary": "つくばエクスプレス沿線ウイーク 研究学園都市として発展 茨城 つくば 首都圏ネットワーク NHKニュース",
-      "category": "交通・生活",
-      "areas": [
-        "研究学園"
-      ],
-      "source": "NHKニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-30T07:00:00+00:00",
-      "firstSeenAt": "2026-10-30T15:59:13.934274+00:00"
-    },
-    {
-      "id": "4693220481338f174a9f",
-      "title": "筑波山を駆けた２１年間に感謝を込めて ５代目筑波山ケーブルカー ラストランキャンペーンを実施いたします！ - 時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wOTktdi1ZS0hoOEZmY195bXZTSkxGa1BkaUM2NXYtWHh4ODBMMnA0aXNNQ2RyR2ZENUE4WVNhSWJsM1l1cU44QWpkWFhia2toRlVmcExOZXkwTlZObTJSbVBrOUdLOU1yejI4?oc=5",
-      "summary": "筑波山を駆けた２１年間に感謝を込めて ５代目筑波山ケーブルカー ラストランキャンペーンを実施いたします！ 時事ドットコム",
-      "category": "地域ニュース",
-      "areas": [
-        "筑波山"
-      ],
-      "source": "時事ドットコム",
-      "sourceType": "news",
-      "publishedAt": "2026-10-30T05:46:00+00:00",
-      "firstSeenAt": "2026-10-30T10:00:04.850766+00:00"
-    },
-    {
-      "id": "f2960e04b722547cbc6c",
-      "title": "筑波山を駆けた２１年間に感謝を込めて ５代目筑波山ケーブルカー ラストランキャンペーンを実施いたします！ - Mantan Web",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZUkxTk5hNi1DdVdEYmk2bHh4NHJnWUlvOVNhVElvcFFSNktpZnZDZmRJU05IcUxTSEEwOThpYVJKd2lKRmc1Q1hfejhLWU9NWjlfOHR1Mko2Y0FhOVRlbzlDaXd0Tkd3dHB6V2ZBZXIzazIyM3c?oc=5",
-      "summary": "筑波山を駆けた２１年間に感謝を込めて ５代目筑波山ケーブルカー ラストランキャンペーンを実施いたします！ Mantan Web",
-      "category": "地域ニュース",
-      "areas": [
-        "筑波山"
-      ],
-      "source": "Mantan Web",
-      "sourceType": "news",
-      "publishedAt": "2026-10-30T05:00:00+00:00",
-      "firstSeenAt": "2026-10-30T10:00:04.850766+00:00"
-    },
-    {
-      "id": "e4764e73363f63f775da",
-      "title": "片側2車線の環状交差点 つくば・国総研 初の走行実験開始 茨城 (茨城新聞クロスアイ) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlcwU1JzdFVIRFpQZEtmYU9FY2Npd0xqcWNBZzh1WGQyLWt2M2M1SUtrMTJ4Z2pZT05aLVpob1RncEdldUFZS1hsY2hwVlFtWlJHRU9SWU1jSlpyUkpIaGFKVDJSQWJ4UVhlcXNLaTFyakxpMUI1UmZudXRRdy01c0VNWlNVSWNxY0todGNR?oc=5",
-      "summary": "片側2車線の環状交差点 つくば・国総研 初の走行実験開始 茨城 (茨城新聞クロスアイ) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-30T00:44:39+00:00",
-      "firstSeenAt": "2026-10-30T03:58:11.828841+00:00"
-    },
-    {
-      "id": "9570e686216d808470e3",
-      "title": "カタログギフトで地域おこし 筑波高校 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CNlV0bUZQSE41eFRCX2h1NWdfdWc1blVzV21LdmVDaUE2TE9BS3V2MVkyTVhCN0p4MmtqNjZIMGhBY1VHdDJZQ1FKUQ?oc=5",
-      "summary": "カタログギフトで地域おこし 筑波高校 NEWSつくば",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-10-30T00:22:38+00:00",
-      "firstSeenAt": "2026-10-30T10:00:04.850766+00:00"
-    },
-    {
-      "id": "17f0da9ada9928947c3e",
-      "title": "「霧筑波」「五岳」「越乃雪椿」が最優秀 品質競う酒類鑑評会で - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tUE9IYUV0ZWhMSzYxNGlHOTlVOXQ4a0pRWV9rbVRBN1lJTzJKS3JnN2NCU20tLUdNd1RzZ2xBb3p0aDlwU0pTbGZ5UTFHZi1Va28xZzRZSTc1aENsaWkzZUlJdEtWaU95eW10N09aQXhKOV91SlFRdEpn0gF_QVVfeXFMUG9FOHpoN1RaNzNtVzMwYlBEc3lfOXRxLUVXRmViRXc2S211U3VHYjF1dDk5OE5rZE9qV25pWG5ZcWo5Sm1KYnlxUmFIRVZQS1otb3otcVY2bEZqOWYwSkJ0RWhpbXJQVTcyYkhVc3JrSWYtdHBUWWxBSms3YzRfUQ?oc=5",
-      "summary": "「霧筑波」「五岳」「越乃雪椿」が最優秀 品質競う酒類鑑評会で Infoseek",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Infoseek",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T23:15:00+00:00",
-      "firstSeenAt": "2026-10-30T15:59:13.934274+00:00"
-    },
-    {
-      "id": "29a3f1227522e8dd7a4c",
-      "title": "「霧筑波」「五岳」「越乃雪椿」が最優秀 品質競う酒類鑑評会で - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oY3czMVh0c24xZEg1ZWhqT1kzYXdYbDNIdS1pX3FNZEFfbDVLSnpKYUhIOHhhMElRZTBvWGJ4NXlEbEtDSWduU3ZFU1JFZ3oyLUlkdml5ZHpmaXVzclpYZ3UxNFJjM0ky?oc=5",
-      "summary": "「霧筑波」「五岳」「越乃雪椿」が最優秀 品質競う酒類鑑評会で 毎日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "毎日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T23:15:00+00:00",
-      "firstSeenAt": "2026-10-30T03:58:11.828841+00:00"
-    },
-    {
-      "id": "d9eeacfe4995bd296698",
-      "title": "【つくば市】明日はどこへ行く？10/31に市内で開催されるイベントまとめ！ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1YTJYRE5wUVVmVVFBY3dvbFNJM2ZXN1BOTDhLOUZwUUw3WW11SkE0UjNlaXVaeEJmTUtCWlRmWHFUQ2tQQlNITldHdXNIb1duM1VTaUFCY3VhTi1sWl9CaUttcExJTmlWYTlXNTAybw?oc=5",
-      "summary": "【つくば市】明日はどこへ行く？10/31に市内で開催されるイベントまとめ！ 号外NET つくば市",
-      "category": "イベント",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T22:38:32+00:00",
-      "firstSeenAt": "2026-10-30T21:48:09.243745+00:00"
-    },
-    {
-      "id": "fc903cc71603762aec78",
-      "title": "【つくば市】10/30 最高19℃、最低11℃、朝は雨の可能性がある予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc01mOWZ2N0JVUHdOeVM4elA3YUthTnBuZV9fN0ZXS200b3R1dWdBcnhKWHc0TGhZUkJKUW9BRDd5MVBQUXRmbVlVaWYwUmRWOUhqdlVGSXNTbk9ndzZaUmdCUWN1VHZjNUpjNnlldDVTZkEyNXMzejVmaEJDYTVNQjUzbEcyRGVLd09mZk93?oc=5",
-      "summary": "【つくば市】10/30 最高19℃、最低11℃、朝は雨の可能性がある予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T20:42:26+00:00",
-      "firstSeenAt": "2026-10-31T21:44:41.168450+00:00"
-    },
-    {
-      "id": "b86b0f3bd50810db077c",
-      "title": "【つくば市】10/30 最高19℃、最低11℃、朝は雨の可能性がある予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53YXlRajZRbjU3M1RabHhUbV9CcUJYcHp2MVladzVtQTdReXB5cnZmeDJ2QW9VZ0xQcFJXQUVrSjZjZktkZ1N6OHZJakZLT29jSnRWR3V0RFp4NlB6bzV1aEdGc2gyYnlyQ3pCQjJheWhuMWFHU3RTYi02VVVCTTQ?oc=5",
-      "summary": "【つくば市】10/30 最高19℃、最低11℃、朝は雨の可能性がある予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T20:42:26+00:00",
-      "firstSeenAt": "2026-10-29T21:53:04.722721+00:00"
-    },
-    {
-      "id": "5e5722624f4d8ac574cc",
-      "title": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで再逮捕 茨城・つくば市 (テレビ朝日系（ANN）) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzJwVk12RTR5LVNXYW5YeXpSN2VBZUw3T1ZaT002QWZtNkpxUDdnSHQ4d3JCa081Z3cwbF9VZDd6U3NMRGhGT3VlcDFKb3RaWm15bmpDelE2T1c4MVFyQmlrM0NvdjlvVWxRNFBiUTZMRkNPdXpiQTh4d3lyZ0VPWHhiREF3aDNEMURTR213?oc=5",
-      "summary": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで再逮捕 茨城・つくば市 (テレビ朝日系（ANN）) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T12:46:54+00:00",
-      "firstSeenAt": "2026-10-30T03:58:11.828841+00:00"
-    },
-    {
-      "id": "6002627898faebe98b50",
-      "title": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで再逮捕 茨城・つくば市 - テレ朝NEWS",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jbXVTQUtMaDM1cTY2N29nNndXVG5pQ1pYckJiYk5KYmh2RlJTNWd6UzBEQVkwWWVqb2lWc0hOLWhhbm9UWkZVcy1mbGJCVGJaS0d6TXJ5SEkxZFhvTzYxSFlrbUFmRl9xSGNaZ3piZDh2QQ?oc=5",
-      "summary": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで再逮捕 茨城・つくば市 テレ朝NEWS",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "テレ朝NEWS",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T12:46:54+00:00",
-      "firstSeenAt": "2026-10-29T16:03:57.041493+00:00"
-    },
-    {
-      "id": "91f758124225de8e1ed0",
-      "title": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで 再逮捕 茨城・つくば市（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94VTVTc1A3ajR4cXpyN3pmc1Axc19oRkZrQUcwcFgwTUVlRG9UV2ZkWWNXWDJvRE1WMHdPdVhpQlE4MzNXb05ESGRhV2ctTVZfbW1hY2NDRk5neUhjNEhiNnFlejBFalZYbE5WcWJTb2drR0U0T0p2RElEOGw2MTg?oc=5",
-      "summary": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで 再逮捕 茨城・つくば市（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T11:59:37+00:00",
-      "firstSeenAt": "2026-10-29T16:03:57.041493+00:00"
-    },
-    {
-      "id": "b87678199cd17e4a85a5",
-      "title": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで 再逮捕 茨城・つくば市 (テレビ朝日系（ANN）) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmFIbmpWX2szYWotWHZzcEpwQkJlYmxPM29xUmR1M1FnV2ZUT2I1SERPUjE5b0cwUWFjS2JGM3llUkhiUjNRd0g0SHBOZVUxUGFxVDlSRHV5UmlvZGsyaTc0all6NnJYYUdTd2dOOFFJNkZuY1BPTngtSUJvNlJoRzdiM2xtcy1JQ0tMa1dn?oc=5",
-      "summary": "殺人未遂事件で逮捕の男ら 男性宅から金庫盗んだ疑いで 再逮捕 茨城・つくば市 (テレビ朝日系（ANN）) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T11:59:37+00:00",
-      "firstSeenAt": "2026-10-30T03:58:11.828841+00:00"
-    },
-    {
-      "id": "be1eebceeda9b0f7c79c",
-      "title": "【AI・IoT・DX】つくば住宅工房：mamettoとスマートホーム提案を本格始動、市販機器15点の体験拠点と住宅改修を連携 - みんなの広報宣伝部",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TbEpqNDMxc3ZJWUdFZHd2TDlKUEJ0bjJCMEhRbHVoOF95Q2dWVWtFZUVNMTZ0SDZZTDNfc3hwMnBaN1AyV013NkYxbHJqMkFNRUZXV2ljQktqaTFjdjlkSmxGV0M5TDNkT2RrY0Izd3VXUQ?oc=5",
-      "summary": "【AI・IoT・DX】つくば住宅工房：mamettoとスマートホーム提案を本格始動、市販機器15点の体験拠点と住宅改修を連携 みんなの広報宣伝部",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "みんなの広報宣伝部",
-      "sourceType": "news",
-      "publishedAt": "2026-10-29T09:40:57+00:00",
-      "firstSeenAt": "2026-10-30T21:48:09.243745+00:00"
     }
   ]
 }
