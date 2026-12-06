@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T11:55:46.075902+00:00",
+  "updatedAt": "2026-12-06T22:22:58.612266+00:00",
   "articleCount": 500,
   "sources": [
     {
       "source": "つくば市公式",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "source": "ニュース検索：つくば市 ニュース",
@@ -16,7 +16,7 @@
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -31,7 +31,7 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
@@ -45,6 +45,42 @@
     }
   ],
   "articles": [
+    {
+      "id": "0e8ce165ecb637a49a03",
+      "title": "(大激戦の茨城県議選=13日(日)投票)公明3候補押し上げを 山本(つくば市)、あべ(土浦市)候補が必勝の決意 たかさき(水戸市・城里町)候補も訴え 2026.12.7付 - 公明新聞電子版プラス",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTi1hYWVuUXNaekhTNm1rdFN3Y2VEY3FUZmRQeGp2aHctVTlXNmJVTjhlVzNFVktfUWt4c3BaQlhSd3JfYVlpXzE3MUtQSHlzUmNnb3UyY29NTkZOYWVfdlZTVUZRVFpNQ29qTFZR?oc=5",
+      "summary": "(大激戦の茨城県議選=13日(日)投票)公明3候補押し上げを 山本(つくば市)、あべ(土浦市)候補が必勝の決意 たかさき(水戸市・城里町)候補も訴え 2026.12.7付 公明新聞電子版プラス",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "公明新聞電子版プラス",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T20:15:08+00:00",
+      "firstSeenAt": "2026-12-06T22:22:58.612266+00:00"
+    },
+    {
+      "id": "914274697c8c7495e46d",
+      "title": "三重：つくばに勝利：地域ニュース - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oZldQeEMyUGxuQmFwMk5oV05acUUzeFYyZjBlZmlNUnJHQWFKbGRReDR1LUpDYWhZNVJ2VjdVZk1yOUFhZVdvdXRLZ2RGTWtjbnRNQXBtR0lWSTJaNUxTR2VqUk92QlV4MFZSWHln?oc=5",
+      "summary": "三重：つくばに勝利：地域ニュース 読売新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "読売新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T20:00:00+00:00",
+      "firstSeenAt": "2026-12-06T22:22:58.612266+00:00"
+    },
+    {
+      "id": "75edd04b829a198d30c6",
+      "title": "茨城県議選逆転勝利へ 山本（つくば市）、あべ（土浦市）、猛攻を - 選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbjduUTVOT1o2Y19HMUltZVMzTV80Nk9QcGtZaGFINllTUzBpYmxra2dzdEhJYWFJQ09UWlYxUjdZcDdHV2l5YTlIMEplaDdyR1liS19BTW5weldOcGc4?oc=5",
+      "summary": "茨城県議選逆転勝利へ 山本（つくば市）、あべ（土浦市）、猛攻を 選挙ドットコム",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "選挙ドットコム",
+      "sourceType": "news",
+      "publishedAt": "2026-12-06T14:43:29+00:00",
+      "firstSeenAt": "2026-12-06T22:22:58.612266+00:00"
+    },
     {
       "id": "d433488ae07016baa054",
       "title": "TXで筑波山へ スタンプラリーに歴史を巡る新コース - やしおん",
@@ -181,9 +217,9 @@
     },
     {
       "id": "829041458a59546fdf4a",
-      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載） - 日テレNEWS NNN",
+      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MYVZNRTRPTXIyWkw4d1ItNFpBNi1aUWlNVWZMLVV2RjJnYkZzQm1QRG5SVUhQWWhEOEZMTFlyV3psTzNnY0xkM1RmcklOcHkycFREQTVyckxsWjlYSUNPZzlWYkkxaHJudlpwSnJKMWFkNXJHdll4aEUzdm4?oc=5",
-      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載） 日テレNEWS NNN",
+      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
       "category": "地域ニュース",
       "areas": [],
       "source": "日テレNEWS NNN",
@@ -278,18 +314,6 @@
       "firstSeenAt": "2026-12-06T11:55:46.075902+00:00"
     },
     {
-      "id": "631a2814d721fef72e7c",
-      "title": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VZFliSEZlRW9sQzRtOEhpdjExd21uMmNQVlVOeFh2bE5sdy1kaVl0b0ZraGVpOW1ZT0RrWXJzUVlGaXJhVlVlRG5IMlBPOHpLMUtPLTIweFlMdlZqLWE4?oc=5",
-      "summary": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 ライブドアニュース",
-      "category": "開発・建設",
-      "areas": [],
-      "source": "ライブドアニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T07:03:23+00:00",
-      "firstSeenAt": "2026-12-06T11:55:46.075902+00:00"
-    },
-    {
       "id": "3dcb7c8429bc56225875",
       "title": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 - TBS NEWS DIG",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YdENuRnI0c0RtMk9DV0FMaDBnRHVNRWpjSDZTTzZSX09nVS1VVnEwQWkzLVpmcDVNVnNsTGNGQ0ZwOHpRNVNOOTg3TG5JUnNCTHJ1RjAwYw?oc=5",
@@ -300,6 +324,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-05T07:03:23+00:00",
       "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "631a2814d721fef72e7c",
+      "title": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VZFliSEZlRW9sQzRtOEhpdjExd21uMmNQVlVOeFh2bE5sdy1kaVl0b0ZraGVpOW1ZT0RrWXJzUVlGaXJhVlVlRG5IMlBPOHpLMUtPLTIweFlMdlZqLWE4?oc=5",
+      "summary": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超 ライブドアニュース",
+      "category": "開発・建設",
+      "areas": [],
+      "source": "ライブドアニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T07:03:23+00:00",
+      "firstSeenAt": "2026-12-06T11:55:46.075902+00:00"
     },
     {
       "id": "cdf9e24ce4f8632ab6b1",
@@ -324,6 +360,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-05T07:03:00+00:00",
       "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "dd174ec3d070dc4eccbe",
+      "title": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aVTBnRnhXbk0zbnJqTGFyZkVCMW1BcTVEYWozZng3SkRHNm9MYmZZdDRQZ3loLUtiV3RaSVhfUlQ4ekdqTVNCclMzaDVBRzYzWVNrLUUza2h5Z2R2a2pYb0NwV243WUF4NmtXV2JGZEJ0eFIyeHJFUEE1RGxBQ2M?oc=5",
+      "summary": "「些細なことでも情報提供を」茨城・つくば市の夫婦殺害事件からまもなく9年 遺族と警察が商業施設で呼びかけ 捜査員のべ1.3万人超（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+      "category": "開発・建設",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T06:59:22+00:00",
+      "firstSeenAt": "2026-12-06T22:22:58.612266+00:00"
     },
     {
       "id": "a216bf771c8dd8deb7e0",
@@ -374,6 +422,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-05T03:45:31+00:00",
       "firstSeenAt": "2026-12-05T22:19:11.445665+00:00"
+    },
+    {
+      "id": "9f540c37640010b59406",
+      "title": "北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」がつくばに初出店 - オリコンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtamotaU5oYU1uT2U1MnlIM2hRVW9hRkFwRnIxX1o3SDdjSlZNRHQ3NmJVOWU2VGJPNzhiUjBQcVNmaWpybHJ4T0E3THNQaDliVGRGYTQ2ak0?oc=5",
+      "summary": "北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」がつくばに初出店 オリコンニュース",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "オリコンニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T01:16:00+00:00",
+      "firstSeenAt": "2026-12-06T22:22:58.612266+00:00"
     },
     {
       "id": "4735c7d231c4bdda02b0",
@@ -6095,66 +6155,6 @@
       "source": "NEWSつくば",
       "sourceType": "news",
       "publishedAt": "2026-10-31T07:52:40+00:00",
-      "firstSeenAt": "2026-10-31T09:50:47.806792+00:00"
-    },
-    {
-      "id": "d6c84f89678699ad8338",
-      "title": "つくば市消防フェア2026 in つくば市消防本部｜2026年10月31日(土) - 陸自調査団",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNkxUTU5lQl9KNXVaS3VtSXREY3JOSGN1MEdTZkdJNnhOZzlWbk04WHdqdTliMGRuZ0VEc2tNNnpKNVBhZkFQNGFoRWc5aG5KX01QeFhkUS1YSTlNRUpfZmZSaHdCNkJpd3FFak9zTldicVNMRlNaZkE0MGZtVmNnTjJWMlZtdmZXUjd2Z05hN3JLUQ?oc=5",
-      "summary": "つくば市消防フェア2026 in つくば市消防本部｜2026年10月31日(土) 陸自調査団",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "陸自調査団",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T07:00:00+00:00",
-      "firstSeenAt": "2026-10-29T16:03:57.041493+00:00"
-    },
-    {
-      "id": "3f86fe9cdc03f1c03069",
-      "title": "【茨城県】牛久市に「そよらひたち野うしく」が11月18日オープン！飲食店や屋内型プレイグラウンドも - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lajRhQ080bWY2aXJVWTctMVR4UmlHdUhhZ3RTVk8yUmpubjZ3MDJHazV5NE5MbHNrZnNJX0VfYXl4b0pUdnI4TVVpUS1POEt3ZmJKNjBmZE9sbkdERDF1bGxYbFZwQkw5UUprN3hhRk9QWTRZVmc?oc=5",
-      "summary": "【茨城県】牛久市に「そよらひたち野うしく」が11月18日オープン！飲食店や屋内型プレイグラウンドも 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T07:00:00+00:00",
-      "firstSeenAt": "2026-10-31T09:50:47.806792+00:00"
-    },
-    {
-      "id": "a7723909cea36ff9505d",
-      "title": "“つくばを着る”Tシャツが、まちの書店へ。TSUKUBA CITYシリーズ全種、コーチャンフォーつくば店で10/31(土)販売開始 - 繊研新聞",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEtrQnZ3a0UxWFp2bU53cUhNeUFDNzIxbWJOVXRiaDAzSDc1ZDNqWDFSdWRsZTZQVTl4NEcxTWdJWTQwcWN5bWdtcm40bGpEWUQ0cENOdFBaOHJjNDh3WXAweWZrRDh2VnhLY2kxbHlUVzBVQUJmSjdYUWFudUhFaVMtT1lwT29HTjNkVnRMT2ZtUGpLZ1B1Z3RZWGtjcjJ4YzZ4LVhiNFZVSWZFR2c?oc=5",
-      "summary": "“つくばを着る”Tシャツが、まちの書店へ。TSUKUBA CITYシリーズ全種、コーチャンフォーつくば店で10/31(土)販売開始 繊研新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "繊研新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T03:38:55+00:00",
-      "firstSeenAt": "2026-10-31T03:54:28.316386+00:00"
-    },
-    {
-      "id": "4e43e99bfa87afa60818",
-      "title": "参加制限なし、質問可 DC建設企業、市民向け説明会 茨城・つくば（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jU2VWeW0taWlmQmdNdzRaMHdsTVJqTjRuVHNSdm0yNHRoQ1lQenBvSk10TF9TclRhSDVrcjRkQmFRMmt0U1h6VTBGYkgxei1MZ3JNYnpZZ0hLbWZaZGtBeDI3VmoyakwyV1dienByWVcyRE1qcDlqdjlpZUN2OFE?oc=5",
-      "summary": "参加制限なし、質問可 DC建設企業、市民向け説明会 茨城・つくば（朝日新聞） Yahoo!ニュース",
-      "category": "開発・建設",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T02:15:00+00:00",
-      "firstSeenAt": "2026-10-31T03:54:28.316386+00:00"
-    },
-    {
-      "id": "3b9f0760aa849c6995f9",
-      "title": "参加制限なし、質問可 DC建設企業、市民向け説明会 茨城・つくば [茨城県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tbm16QWhoNld3QTZ4d24ydFYzWWh4LVZKVkttVGVoWEZEVDhReW5ZeHd2bW5jTzh4VXA4d2hpOTR2MDZRS19IV1cwdHFESnV3UFBEMHp2RUZuWFAwX3ZZaFpZWkFLeWs?oc=5",
-      "summary": "参加制限なし、質問可 DC建設企業、市民向け説明会 茨城・つくば [茨城県] 朝日新聞",
-      "category": "開発・建設",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T02:15:00+00:00",
       "firstSeenAt": "2026-10-31T09:50:47.806792+00:00"
     }
   ]
