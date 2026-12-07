@@ -1,27 +1,27 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T22:22:58.612266+00:00",
+  "updatedAt": "2026-12-07T13:28:43.819982+00:00",
   "articleCount": 500,
   "sources": [
     {
       "source": "つくば市公式",
       "ok": true,
-      "count": 9
+      "count": 10
     },
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 97
+      "count": 96
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 12
+      "count": 13
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -36,7 +36,7 @@
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
@@ -45,6 +45,66 @@
     }
   ],
   "articles": [
+    {
+      "id": "022839e76532e39082d3",
+      "title": "本日（12月7日）より並木交流センターの施設利用を再開します",
+      "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shimimbuchiikisiennka/gyomuannai/kyukan/29850.html",
+      "summary": "",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "つくば市公式",
+      "sourceType": "official",
+      "publishedAt": "2026-12-07T09:19:30+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
+      "id": "7ebeb90b11e74a6f78cc",
+      "title": "つくば夫婦殺害事件 まもなく9年 遺族“情報提供を” - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJeEw2d2VpeWxUeTBWcl9SZ1NlY182VVlFcFUzdXFCYUZpbmdmQnVsZndhRTJUWmM3dFVRTmdZbFZuTk1LbHBZdDZ2czFQUHNYNmE0cV82TGd1aVUyV0FZ?oc=5",
+      "summary": "つくば夫婦殺害事件 まもなく9年 遺族“情報提供を” NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-07T04:55:56+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
+      "id": "547db8aa34fb79ae6fda",
+      "title": "令和9年度 公立小学校及び中学校で勤務する非常勤講師を募集します",
+      "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/kyoikukyokukyoikusomuka/gyomuannai/syokuinbosyu/26718.html",
+      "summary": "つくば市立小学校、中学校非常勤講師を募集するページ",
+      "category": "イベント",
+      "areas": [],
+      "source": "つくば市公式",
+      "sourceType": "official",
+      "publishedAt": "2026-12-07T04:19:23+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
+      "id": "243c10106c127ea86e1f",
+      "title": "茨城県議選 江尻候補必ず 山中候補勝利を/小池書記局長が街頭演説/水戸市・つくば市 | しんぶん赤旗 - 日本共産党",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aaXRhTVY3TGJOT2E3bkZ5bjlkUGhTaHppbEpDMUdhMnFBTjFhanJtX0N4ZFNXdlNnV1JYczVxNGJYVm1Ndl9jVDMyNzN6Q3FxdTJULW9aTzJNR3hxa204NTZ0eHM4Tmpia3ZPN3p2d0w3SUJf?oc=5",
+      "summary": "茨城県議選 江尻候補必ず 山中候補勝利を/小池書記局長が街頭演説/水戸市・つくば市 | しんぶん赤旗 日本共産党",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "日本共産党",
+      "sourceType": "news",
+      "publishedAt": "2026-12-07T00:06:19+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
+      "id": "2ea4bb06dcb34725c9a6",
+      "title": "県立高校を新設すべき？ 候補者10人にアンケート 県議選つくば市区 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zcmtyZ3d5elg0eGFuZ0JwSGt5TlE2ZGZHNzQxWnYtYmNxYmxkVlNJSjRWMlBMeDJicU1ZWGtuMzgya0RYTVR0RU1Qbw?oc=5",
+      "summary": "県立高校を新設すべき？ 候補者10人にアンケート 県議選つくば市区 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-07T00:00:00+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
     {
       "id": "0e8ce165ecb637a49a03",
       "title": "(大激戦の茨城県議選=13日(日)投票)公明3候補押し上げを 山本(つくば市)、あべ(土浦市)候補が必勝の決意 たかさき(水戸市・城里町)候補も訴え 2026.12.7付 - 公明新聞電子版プラス",
@@ -214,6 +274,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-05T09:30:37+00:00",
       "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "0dfb4ae6cc9de3264efc",
+      "title": "「些細なことでも」 つくば市の夫婦殺害事件から9年（ABEMA TIMES） - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZm1rMFBEeFZrNDREcGFjRjBrb09hemgyUFAwV21hMmRUN1NMVmlQZlFCN1kzQ05oV1FWdy1NNGZ1OUV0SjVJQnU4eFVpTHZFdXdubFNLT0x1NktkNFlYNzRsWXRKWkl3STdQelBOc0F6SFptMWZxcWZrM2RmQy0ySndnVQ?oc=5",
+      "summary": "「些細なことでも」 つくば市の夫婦殺害事件から9年（ABEMA TIMES） ｄメニューニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "ｄメニューニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:30:00+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
     },
     {
       "id": "829041458a59546fdf4a",
@@ -448,6 +520,20 @@
       "firstSeenAt": "2026-12-05T02:55:01.444092+00:00"
     },
     {
+      "id": "8052103d416d03b4b8ee",
+      "title": "プレスリリース：［つくばから、世界へ］研究学園都市つくばで培った真空技術、SEMICON Japan 2026に出展。超高真空技術と制御ソフト開発が強みの（株）アールデック、真空排気システム・成膜装置等を展示。（PR TIMES） - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DV29Ib09Hc1JHMDhjcGxaeE9VRFJIZjlkT2NCYTVqcTFFbWJvbG1KUmF3bWRSNjQ3dC1GYmVjeU9DbEVBNGxxRjRZaV9RUGNxNnRZMnZFSHBWY3VUdEcwWHVHV3hjRnJN?oc=5",
+      "summary": "プレスリリース：［つくばから、世界へ］研究学園都市つくばで培った真空技術、SEMICON Japan 2026に出展。超高真空技術と制御ソフト開発が強みの（株）アールデック、真空排気システム・成膜装置等を展示。（PR TIMES） 毎日新聞",
+      "category": "地域ニュース",
+      "areas": [
+        "研究学園"
+      ],
+      "source": "毎日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T00:52:40+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
       "id": "d0dab72316e62f2746e5",
       "title": "プレスリリース：北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」がつくばに初出店（PR TIMES） - 毎日新聞",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTdE9DVVItdE1qSGtUSTV0ZzdRZU5vZ0xRSFA4N0FVaXR6Yy1td0tlMnRDdkFhc01JWEFoS2Z1aGs3Z01IMlN5VTBxWDdLblF2RWVkZkw3dVpKN1l6eEFyRzFVOEpuQmxi?oc=5",
@@ -646,6 +732,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-04T09:05:44+00:00",
       "firstSeenAt": "2026-12-04T17:59:35.741953+00:00"
+    },
+    {
+      "id": "d63f2d994559d6bdaabd",
+      "title": "つくば市の観光振興阪急交通社とホテル日航つくばが新商品を開発 「つくばの食とワイナリーの魅力に触れる旅」12月4日（金）発売 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OYmFKc0c0UUQzZ0FxWUVTazROWDRpam1PNWJFMmxDUG5pZm9BYmhja2dMMUxONE9UOEpKa2ZHM19DOGJNZERNYmVJSjlwZGR0bWhsZXhyY3I2eFRtVV9GZnlVakxxbUVCQ2FvREVkbFhyUQ?oc=5",
+      "summary": "つくば市の観光振興阪急交通社とホテル日航つくばが新商品を開発 「つくばの食とワイナリーの魅力に触れる旅」12月4日（金）発売 Infoseek",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Infoseek",
+      "sourceType": "news",
+      "publishedAt": "2026-12-04T07:45:37+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
     },
     {
       "id": "69984dad0b4a16f4028c",
@@ -2636,18 +2734,6 @@
       "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
     },
     {
-      "id": "4c07ce714fdac391535f",
-      "title": "つくばで約340軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pNVVkLUNuTjdwcEh2ZmNxSlpUYUxSZUIxSzN2cU56Q29hRnZJRzZyNFZ6d2JZZjN6STFCV21NY2J0bGZVY1ZueFloVTl0RzducXgxT3p0cFdBU3ZpLUpvX1JqZjQwSmZBWjVBbzBNbFBzRXZvOXdUYms5SHdQbUU?oc=5",
-      "summary": "つくばで約340軒停電【まとめ】（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T08:00:00+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
       "id": "451856463cee78bc4191",
       "title": "茨城：学園都市１万人疾走 つくばマラソンに熱い声援 ：地域ニュース - 読売新聞",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GSXl4S0pqUGRBXzZubzZrbHp0eF9mblo1SEt2ZjFpRkt4UE02NTZKYnpEZmY5akpaSkRlR0JvMlB5Q1poRVo1clI5VEZVNTVfVV9yck9Wd2hURUx4X1g3ZGtVaTlHazlTc1lNVldLcnRwZzQ?oc=5",
@@ -2658,6 +2744,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-23T08:00:00+00:00",
       "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
+    },
+    {
+      "id": "4c07ce714fdac391535f",
+      "title": "つくばで約340軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pNVVkLUNuTjdwcEh2ZmNxSlpUYUxSZUIxSzN2cU56Q29hRnZJRzZyNFZ6d2JZZjN6STFCV21NY2J0bGZVY1ZueFloVTl0RzducXgxT3p0cFdBU3ZpLUpvX1JqZjQwSmZBWjVBbzBNbFBzRXZvOXdUYms5SHdQbUU?oc=5",
+      "summary": "つくばで約340軒停電【まとめ】（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "防災・安全",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-23T08:00:00+00:00",
+      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
     },
     {
       "id": "f936ee0dce7f52a0a591",
@@ -4732,6 +4830,18 @@
       "firstSeenAt": "2026-11-11T10:10:19.082484+00:00"
     },
     {
+      "id": "15352dc500e3cf1a4266",
+      "title": "連載:迫る県議選 選挙区情勢》(2) つくば市(定数5) 8人表明 激戦必至（茨城新聞クロスアイ - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNy1yRHQ3Mkp6OHpvZ2hiWEdIb0JEeUI3RjBCOXVQcWIxc20wTGtYcFBuRU50VkllOVlXNzVra2cyRHQ0dGpma1Z0SmdHVTBjdVJQNjJ0MGhwLWkySlEwdWVVdGRsX2w1c1pKcUFHYU5SRGwzbnNPeXpvRWtzVzg?oc=5",
+      "summary": "連載:迫る県議選 選挙区情勢》(2) つくば市(定数5) 8人表明 激戦必至（茨城新聞クロスアイ Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-09T08:00:00+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
       "id": "321e8ad2b65b4e265846",
       "title": "つくば市の文科省研究交流センターで 交流サロン開催 | 社会 | ニュース一覧 - LuckyFM茨城放送",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUXpyWG83Sml6VDRTeTRidS1aM0VDTzVYMmcwMDA3WUprVUFKUmdxWWVYTFdQMUEtT2VpTG5IQVBkWGVQTGFvT0JlMlZScGNFY05YZFZn?oc=5",
@@ -6048,114 +6158,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-01T07:00:00+00:00",
       "firstSeenAt": "2026-11-01T15:45:21.447193+00:00"
-    },
-    {
-      "id": "100f5ec640a17f0efb70",
-      "title": "令和ね百姓一揆デモ🪧 日本の食と農を守ろう！ #百姓一揆 #農業 #茨城県 #米 #つくば市 - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EY19KS19QeHZheGs0Q1I0ZHpUMl9jOVpyX0Q4ZDJMek9DZGFITXpxUmlZZkwtWmdSVl9KS0t3WHp3T0lEVk1lc0gxdGtIa1VLaThlZ2JvcWZUNG12?oc=5",
-      "summary": "令和ね百姓一揆デモ🪧 日本の食と農を守ろう！ #百姓一揆 #農業 #茨城県 #米 #つくば市 YouTube",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "YouTube",
-      "sourceType": "news",
-      "publishedAt": "2026-11-01T05:12:30+00:00",
-      "firstSeenAt": "2026-11-01T21:46:12.053869+00:00"
-    },
-    {
-      "id": "712c68a9f491adc4076d",
-      "title": "プレスリリース：12/1(火) Tsukuba Place Lab 10周年。「次の10年も、みんなで」目標500万円のクラウドファンディングを11/1(日) 開始（PR TIMES） - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53N1dDRmJINVRJSWk3VzkxZ015ekhvNjVjRWF3aU5WSjY0cThWd1lEbVhtRlptTVRSZzQwNHYyVnNjQUQwNnV4bVN6T19iYUZDTUVjbENtX2l2RVc4bTRfckNyVjZmQ2VQ?oc=5",
-      "summary": "プレスリリース：12/1(火) Tsukuba Place Lab 10周年。「次の10年も、みんなで」目標500万円のクラウドファンディングを11/1(日) 開始（PR TIMES） 毎日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "毎日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-01T03:52:46+00:00",
-      "firstSeenAt": "2026-11-01T09:54:24.277227+00:00"
-    },
-    {
-      "id": "0f1c9feab844550f5c33",
-      "title": "12/1(火) Tsukuba Place Lab 10周年。「次の10年も、みんなで」目標500万円のクラウドファンディングを11/1(日) 開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51c29DQlJKRXhUX3FnbXdmcGtNNFdmVnZYY0g4a0M0czRfcXhXTFdoWXJkbE9YcEpXSnM1WEFUT3Q1NmZWZmktMm9ONzRMQTRZQ24zX0JPVG5PM3kyOFFnM3ppLW8xbjhxR0FhTEk1b05VWTZNbndTUk9DNA?oc=5",
-      "summary": "12/1(火) Tsukuba Place Lab 10周年。「次の10年も、みんなで」目標500万円のクラウドファンディングを11/1(日) 開始 ニコニコニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ニコニコニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-01T03:45:15+00:00",
-      "firstSeenAt": "2026-11-01T04:00:00.656147+00:00"
-    },
-    {
-      "id": "e6f36f818ddffcc53029",
-      "title": "「わんわんランド」で学園祭 つくば国際ペット専門学校 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uQm1Qd3FSbnE3Zm5fUXd6dWxqRVR2NG1uS0lNUWdtbExQUFlXXzc2SzAyUDE4dW42clZRM0dLSTEzczBNdnEwb3BQSQ?oc=5",
-      "summary": "「わんわんランド」で学園祭 つくば国際ペット専門学校 NEWSつくば",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-11-01T01:30:00+00:00",
-      "firstSeenAt": "2026-11-01T09:54:24.277227+00:00"
-    },
-    {
-      "id": "5e474c7b831ed04c8bd4",
-      "title": "【つくば市】ドキドキ…！つくば市発の廃墟ツアーに参加してみませんか？ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GVE8zZmN2U2lHcTdhSFUxQTdqY2FYek9uaVZCeUpKTjNycmxJMzZwdFRXM0ZJbi1abE9tS1VhcWlDc2FCUEtmSEpwcEpwYlV3aXBNemcwU2p0UlE0bC1LTg?oc=5",
-      "summary": "【つくば市】ドキドキ…！つくば市発の廃墟ツアーに参加してみませんか？ 号外NET つくば市",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T22:38:36+00:00",
-      "firstSeenAt": "2026-11-01T09:54:24.277227+00:00"
-    },
-    {
-      "id": "6d56c1cba2af8e8634a1",
-      "title": "求職者に宇宙の仕事紹介、つくば - 大分合同新聞",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVVNRUFrWkNQUUhmamNJQTUxRWhOaE5Ydk5EZk9kMXdxa3piM3V2cm5OY2hWX19NSjU4bnJkQVdQLWFobGR0UjBjZUwteHpIcWRIZFRxX3Y4bGY5TUhnaTZfcndQMU9fNEdRbS1MTjA3WVN1SXkyUy01Ny00M2h0NWlFQkjSAYQBQVVfeXFMUHVVTUVBa1pDUFFIZmpjSUE1MUVoTmhOWHZORGZPZDF3cWt6YjN1dnJuTmNoVl9fTUo1OG5yZEFXUC1haGxkdFIwY2VMLXh6SHFkSGRUcV92OGxmOU1IZ2k2X3J3UDFPXzRHUW0tTE4wN1lTdUl5MlMtNTctNDNodDVpRUJI?oc=5",
-      "summary": "求職者に宇宙の仕事紹介、つくば 大分合同新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "大分合同新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T20:41:18+00:00",
-      "firstSeenAt": "2026-11-03T21:55:45.026370+00:00"
-    },
-    {
-      "id": "edddb161fc17f623c201",
-      "title": "茨城：【研究所トラベラー】国土地理院 （つくば市） 正確な地図最新技術で ：地域ニュース - 読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uSTVmME5mU2hOM3ZnRTliODJRSEtiaTdGT2hkaTZENm83MW5CbzdodzIyekVRclJLSjBHSHVQQXN2NWxhRHN0QXlYdmJjcUJYUF8tRXhVaTR6cldXTGhkazZ4c3V6M3VsTDdZWW5nV19mSndKYXBv?oc=5",
-      "summary": "茨城：【研究所トラベラー】国土地理院 （つくば市） 正確な地図最新技術で ：地域ニュース 読売新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "読売新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T20:00:00+00:00",
-      "firstSeenAt": "2026-10-31T21:44:41.168450+00:00"
-    },
-    {
-      "id": "17fd186ab3ce751d2791",
-      "title": "今日は筑波大学の学園祭\"雙峰祭\"へ✨️ホームカミングデーという卒業生の集まりで、20年ぶりに同... - 選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iVm5haTYta3lQT3kxRHpSNFBBV1EyNjhxWEdPVG11N3gxS21zMDhEZXI3ZEduek9RMDlnM2pjRW1ZdHlWa3BzQlZrbFZFUWVWazVuVGxjN1JnUE1lOG5Z?oc=5",
-      "summary": "今日は筑波大学の学園祭\"雙峰祭\"へ✨️ホームカミングデーという卒業生の集まりで、20年ぶりに同... 選挙ドットコム",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "選挙ドットコム",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T10:05:38+00:00",
-      "firstSeenAt": "2026-10-31T15:45:31.699599+00:00"
-    },
-    {
-      "id": "8f5b289752928d4e6dff",
-      "title": "五十嵐つくば市長 スペイン海外出張、黒田議長らドイツ視察 1日から6日間 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VR2h4WkU5Ti1pSEV4VjJVLUl5S1ZoQTJfaW8tNTA4LXZDT043RTg5ZTdhOWt0OTdCNmNsUHRCRk1MOFZhT04yeVV3Zw?oc=5",
-      "summary": "五十嵐つくば市長 スペイン海外出張、黒田議長らドイツ視察 1日から6日間 NEWSつくば",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-10-31T07:52:40+00:00",
-      "firstSeenAt": "2026-10-31T09:50:47.806792+00:00"
     }
   ]
 }
