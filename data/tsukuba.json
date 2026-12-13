@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T18:15:32.420902+00:00",
+  "updatedAt": "2026-12-13T09:06:40.113676+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 85
+      "count": 87
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -31,7 +31,7 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 3
+      "count": 1
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
@@ -46,6 +46,30 @@
   ],
   "articles": [
     {
+      "id": "aa019421d90b6c2e39a0",
+      "title": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbzAtQUJMN1hOUWRsbk1CS2p1c2hRZ211Wm15dnMxUGlJcTltc01uWTdwOERUWVZKVkpvV3lIbkJoSHJFUlEtaHVqeEZlQklBNkRwUExBR3l0c3JyM2tIUUliVnI0bmp5U1ZGS3BXQ1p3NnhHQnJBOTNJNUdsOUk?oc=5",
+      "summary": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "イベント",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-12T23:00:00+00:00",
+      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
+    },
+    {
+      "id": "d79affd80af52939f09e",
+      "title": "【つくば市】茨城在住の動物園アーティスト・ティンくんがデザイン！イオンから特別なワイン「ウィズ グラティチュード」が発売されました - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xN0tvUHBoR3RSZ2NUcnBiVV9tdGNWdUZkVWlOTU5JZTV2dzVIRU5DN2xDTTkwNWVvQXJoc1FIWVFHM2IyY2tVaE4wRDdEdWdVYUtieFNib1ZidmNtRk0xdVg4NHlRVGlJUEEw?oc=5",
+      "summary": "【つくば市】茨城在住の動物園アーティスト・ティンくんがデザイン！イオンから特別なワイン「ウィズ グラティチュード」が発売されました 号外NET つくば市",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-12T22:38:54+00:00",
+      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
+    },
+    {
       "id": "66d67c6820ff8b47a2ad",
       "title": "つくば市下河原崎高山古墳群の出土資料（写真提供＝茨城県教育委員会） - 水戸経済新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MLTRxWXliemJDZ3FOcHpKRDN2d2FwbjktcUpQMlNEaVhNQk44cmhjX3RJRkNWM0VzdjktODFZdlZTZ2ZpcXBFeFVPNzlZNWt1OUE?oc=5",
@@ -54,8 +78,34 @@
       "areas": [],
       "source": "水戸経済新聞",
       "sourceType": "news",
-      "publishedAt": "2026-12-12T13:33:28+00:00",
+      "publishedAt": "2026-12-12T13:37:41+00:00",
       "firstSeenAt": "2026-12-12T18:15:32.420902+00:00"
+    },
+    {
+      "id": "03075a72d5c23b3c9f89",
+      "title": "「贅沢（ぜいたく）ハニーバター」（写真提供＝SiOKUMA BAKERY） - つくば経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rNEpVV0t0d1drbDd4cDF2ci16R0FhdEUyaUJJeUxJOUtmcTRrSDJjVmVjY05CcXd2bkV5MC1ZMEJXR1FyX2RIRzFMbFpITEYyVXlIdw?oc=5",
+      "summary": "「贅沢（ぜいたく）ハニーバター」（写真提供＝SiOKUMA BAKERY） つくば経済新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "つくば経済新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-12T13:21:05+00:00",
+      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
+    },
+    {
+      "id": "ee2ff24995f5de3e3171",
+      "title": "つくば・学園の森に北海道発塩パン専門店 笠間産和栗使った限定塩パンも（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04a3FiTllpSHlfS3FjRkpQR0YtX0FGS2tLTzQxRV9yUE9QMlBtcjlkY2NiekpzVGFJSWVsT0pYWXp1T3pUNU1xSEtUb2QyUklzRGJQTkNOUkUzam1kWmlCLXZFN1h0TnlGZEUtVkszUzNWNVU5RUJuSlk1aEN0SFE?oc=5",
+      "summary": "つくば・学園の森に北海道発塩パン専門店 笠間産和栗使った限定塩パンも（みんなの経済新聞ネットワーク） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [
+        "研究学園"
+      ],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-12T13:10:00+00:00",
+      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
     },
     {
       "id": "daee076c8119d32ac1e8",
@@ -142,6 +192,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-11T21:00:00+00:00",
       "firstSeenAt": "2026-12-12T02:29:49.083669+00:00"
+    },
+    {
+      "id": "4af4c639c4348f65f6a2",
+      "title": "茨城：鳥居や人工衛星…つくばでオーロラ写真展：地域ニュース - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JS2l5eW9LaGdSWjJ2OEdEWlpSUlltaHIzbHNES3pvMFhaQm5aSEt4dVNoWEdRbVdCLVVjVjJPMHpqSWc5S0J2Qy10UXlKclZXRkpqRGNDOHJoeUNiNURSVWk2ckV1REgtUVR3TnhpNnkxRVU?oc=5",
+      "summary": "茨城：鳥居や人工衛星…つくばでオーロラ写真展：地域ニュース 読売新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "読売新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-11T20:00:00+00:00",
+      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
     },
     {
       "id": "a2e3a3c034c3908e27fc",
@@ -1060,6 +1122,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-05T09:44:34+00:00",
       "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
+    },
+    {
+      "id": "e4b30d51a5c0f0a1c43c",
+      "title": "「些細なことでも」 つくば市の夫婦殺害事件から9年 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1UnNJTEEzV3VZZ2d2WHFNYWZZQ3lhRTEyV0hSWXZxTnN6X09zWTcyQnVGVU1FR0pCT1A5eHF1MkdRSnRVTDA1dXd2TnVXZElJYlp6OW16SWRKMHlBTllVZzFzT1J3YjjSAWxBVV95cUxPeFVzbURhMTMxMi1rN1MxNFhvVkVaUkRYNDdzRWthcHZKZ215MURKNGozbnZKd3hZX3ZzOVZUbkJfSzlUQkJhQzRSejZSaU9wdEFoQVVtcWszOF9KRTUxNUYxSkl3MTJ5UlFFMFA?oc=5",
+      "summary": "「些細なことでも」 つくば市の夫婦殺害事件から9年 Infoseek",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Infoseek",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T09:40:00+00:00",
+      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
     },
     {
       "id": "8c29ca26caf23fda11c4",
@@ -3120,6 +3194,18 @@
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
     },
     {
+      "id": "b72261c1ef4ea011ca56",
+      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
+      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
       "id": "ff7b93ec5224bf9aeffb",
       "title": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdkpRcDRMYzByUTBtU0RIVm1wS3R6VHlKTWxSS2o4S2NnVF8zOXprWlJTMVlZT0ZmYmd4eUNMTWtRSjVXZnJLeUxrZWE5TzlzZFVrRVhSbFlLVTVLWGVrNHVYV0VweXZ4ZGtGUGNuajVjNlFocjhxYllNb3M5c3c?oc=5",
@@ -3127,6 +3213,18 @@
       "category": "行政・市政",
       "areas": [],
       "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "0f9b2e078733857b864e",
+      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
+      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
@@ -3154,18 +3252,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
-    },
-    {
-      "id": "0f9b2e078733857b864e",
-      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
-      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
     },
     {
       "id": "4cbfc0226fa2d677aff0",
@@ -3337,18 +3423,6 @@
       "source": "産経ニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-25T20:00:01+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
-      "id": "b72261c1ef4ea011ca56",
-      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
-      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-25T19:30:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
     },
     {
@@ -6082,78 +6156,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-05T23:55:57+00:00",
       "firstSeenAt": "2026-11-06T10:13:17.035977+00:00"
-    },
-    {
-      "id": "67d861f3be1ca4736ab7",
-      "title": "つくば市、新たにデータセンター誘致 74ヘクタール、つくば西スマートIC付近 来春にも優先交渉権者決定か - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xTVBzWndON3NTaDBqSkFFZ0R1Qmd0V0thR3ZJNVRnU0xEeEtVWUh5UTB3c1kwZjFUWjRZRUdDMXRQRzliS1h1QUVPampzXzNHRzhNS2lQenUtVy1mZEQtdnA1c3FXaE8zdjFHZkI5ZFcycW_SAXhBVV95cUxPQ1dzcnJYMTFSUm9xLXFQbDM0Z2pTTnp6MjBJcWVfM29fS0JqYUtPc2tZLVlMd0RDcy1kc2t2MXc0WG9rSC1leTFIZG1GUVI2WEJfME9mNVJRR0N3NG44aVRZZU9FdXl6ekkyc2U2N3lXZUdlTVVzeWo?oc=5",
-      "summary": "つくば市、新たにデータセンター誘致 74ヘクタール、つくば西スマートIC付近 来春にも優先交渉権者決定か ｄメニューニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ｄメニューニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-05T23:00:00+00:00",
-      "firstSeenAt": "2026-11-06T15:58:31.399736+00:00"
-    },
-    {
-      "id": "de5e95f0afb45fe55e00",
-      "title": "【つくば市】11/6 最高24℃、昼間はやや風がある晴れの予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWJkMzd6N0dmU3BvX0RJbGZjTXpvcGpTWGY1Mm9GZnhTdDBNc3h5dUhpMk9vNk1WcnBPZHBSZml6OWZSZ3dYX25rVE9yZE1vOFI4UGhVam5rM0h2NnhnOFMtUjJNZWhWUHJHZlJ5czg5TTVxRW96Skp5V1Y3UVhWZE0wQXQza2ZFY09WNnR3?oc=5",
-      "summary": "【つくば市】11/6 最高24℃、昼間はやや風がある晴れの予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-05T20:42:33+00:00",
-      "firstSeenAt": "2026-11-08T04:01:56.034771+00:00"
-    },
-    {
-      "id": "77ef82a2329ba19e5daf",
-      "title": "つくば市内の交差点では、雨でも皆さん温かく手を振り返してくださいます👋だからこそ、皆さんの声援... - 選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1aHJ4bUZ1aU1rSWt4RXFuNFBUd2ZIbm5VY1hGbFNwZ3Z2UDRzUWdWWGVrR1FRalh6T05KVWRKQXB0SlFVdVRTZXJUWmRTRGhHcS1kaV93NGhGekt6UzJR?oc=5",
-      "summary": "つくば市内の交差点では、雨でも皆さん温かく手を振り返してくださいます👋だからこそ、皆さんの声援... 選挙ドットコム",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "選挙ドットコム",
-      "sourceType": "news",
-      "publishedAt": "2026-11-05T09:59:06+00:00",
-      "firstSeenAt": "2026-11-05T10:15:41.720200+00:00"
-    },
-    {
-      "id": "ad33916bcedf72751c76",
-      "title": "（茨城）つくば市稲荷前で暴行 １１月５日 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONkdBdVc5SkFUdGNNazNQTHFPNUZlRnVLTi05b3JFNzhpc0t6OTdyWlBqTWNvbTJQQlVHcnpxQkJ4Wkx6ejJ4c2xfNUJZS1d3cDR4VGRtVWtFMXBzSGI3UFdDX0NhY0d5N2lyZGxLbmJWUkhJUnVrRy04SktaNXRjYk1MQUpyeHVkaEVydVliZGdMNXYyNm9HenBBaTXSAaIBQVVfeXFMT3R2Rm1KQVE0N3NEczB1Tmt1VlppY2Jobjdmd013dldyWDJwSWxiNGQ4NlhMV0dPTmZ2SDlqdWZwNXlEZGJpSEdaSEFIWVlSalRzVGdpQ1NqeWRVZkljNGZaa2tWQldjQnJkNU5FekJZOGc1RXJTdi1fY0JRNms4OS1ib3hxZko0NHNON3J3ZEFqV1pxdXYyZjJsSGpjXzA1Wkln?oc=5",
-      "summary": "（茨城）つくば市稲荷前で暴行 １１月５日 ｄメニューニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ｄメニューニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-05T09:11:00+00:00",
-      "firstSeenAt": "2026-11-05T10:15:41.720200+00:00"
-    },
-    {
-      "id": "cd8075123c89db27a978",
-      "title": "中古住宅買取再販No.1※1のカチタスが茨城県つくば市に新店舗「つくば南店」を開設 - 時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GanRGeC1fUHM5SUNmY2ZLaEhOQ2h5ZHQza19KS0N4TWZ5T1d6VFJUSkF3U3ZNbV9BSjIzby1vY25WUWVmV09aV1dZQ2VKay1SUEJnd3hSMDNEd0xNNk1IM0gzRHpndmlZSGFB?oc=5",
-      "summary": "中古住宅買取再販No.1※1のカチタスが茨城県つくば市に新店舗「つくば南店」を開設 時事ドットコム",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "時事ドットコム",
-      "sourceType": "news",
-      "publishedAt": "2026-11-05T08:16:00+00:00",
-      "firstSeenAt": "2026-11-05T10:15:41.720200+00:00"
-    },
-    {
-      "id": "ec7a7758d6e5de8d748f",
-      "title": "つくばの教育を充実 | ニュース - 公明党",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oR2czcWNTYm80QVN6b1VGdDV3M1BrMlNzVnUyOU1ueXlzYlFaem55THZJbHpuSTM4ekh0NnZoVVdwM3pRTHNUdXFHMWVZTjllSzRBMw?oc=5",
-      "summary": "つくばの教育を充実 | ニュース 公明党",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "公明党",
-      "sourceType": "news",
-      "publishedAt": "2026-11-05T08:00:00+00:00",
-      "firstSeenAt": "2026-11-05T10:15:41.720200+00:00"
     }
   ]
 }
