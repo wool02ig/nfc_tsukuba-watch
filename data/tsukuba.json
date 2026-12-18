@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T19:45:19.504070+00:00",
+  "updatedAt": "2026-12-18T00:36:10.009266+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -12,7 +12,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 97
+      "count": 96
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -55,8 +55,46 @@
       "areas": [],
       "source": "建設通信新聞Digital",
       "sourceType": "news",
-      "publishedAt": "2026-12-17T17:37:43+00:00",
+      "publishedAt": "2026-12-17T23:47:55+00:00",
       "firstSeenAt": "2026-12-16T09:30:13.612225+00:00"
+    },
+    {
+      "id": "8553ac9ff81de073d862",
+      "title": "【つくば市】研究学園駅から車で約5分の場所に、女性専門のパーソナルピラティス「COCOLANCE」が12月20日オープンするそうですよ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nVWlUbWdMUm1FOVVlbTdjdE1BX21ReE5xNXJXUm55c2EyWkRXQWlsejFMV1U2MGNJdWU0SEFzdzZvQUk5dEhnLVI4UzNnRUNHNjJ3QkVNZjlNcFd1SEE?oc=5",
+      "summary": "【つくば市】研究学園駅から車で約5分の場所に、女性専門のパーソナルピラティス「COCOLANCE」が12月20日オープンするそうですよ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [
+        "研究学園"
+      ],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T22:38:50+00:00",
+      "firstSeenAt": "2026-12-18T00:36:10.009266+00:00"
+    },
+    {
+      "id": "8cd1e22b61b7783edd83",
+      "title": "つくば市｜茨城県議会議員選挙2026 選挙結果(12月13日投票) - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZHdpM21hX05rUTk1cE8zbnQzU1FzbXhPRlZXbk5LRmZQSFF2ZTdVclFielhlaGFvU3diMmRWRUsta0cza3FMOVdUNVowYVdQUEc5WFoyUU41VjNnaVlfVEVYZzZmdzNTb19PTFRPS1psWTJlYlE?oc=5",
+      "summary": "つくば市｜茨城県議会議員選挙2026 選挙結果(12月13日投票) NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T22:07:34+00:00",
+      "firstSeenAt": "2026-12-18T00:36:10.009266+00:00"
+    },
+    {
+      "id": "19a5eef20f56cb92c843",
+      "title": "【つくば市】12/18は最高16℃、最低4℃、乾燥、昼間はやや風がある予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nN254WE8tcDhfNFdoT09HenR6SmxURjZvc01VVUkyRi1hX1Q5Q0tWNm1RbV9DUWNjbVpXTlpXUjFUdmswMFhzT29WTW5PYTY2NEstNy1jQ0JWNTliczczdGxLTC1xaDZZaWdtelUtcXU4cWh2VS1zeTB3aXIyaDQ?oc=5",
+      "summary": "【つくば市】12/18は最高16℃、最低4℃、乾燥、昼間はやや風がある予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-17T21:03:26+00:00",
+      "firstSeenAt": "2026-12-18T00:36:10.009266+00:00"
     },
     {
       "id": "1c79408297bc2215deeb",
@@ -699,6 +737,18 @@
       "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
     },
     {
+      "id": "522cbad67b05c06b5949",
+      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 岩手日報",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PT184RzVZcWZodVRQbjJoSUR0VkdQRzdpMk5pQkxyQ1J0OVFUN0thbzA5Mk9waUdCcDVIRDNYUVprSzNkVkg4UmE1NV9MR1JLSkpmNmFZaFlWV3Z2TGpyWEUwTGdLRW96T19n?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 岩手日報",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "岩手日報",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T02:46:18+00:00",
+      "firstSeenAt": "2026-12-18T00:36:10.009266+00:00"
+    },
+    {
       "id": "1024b888212902be65cd",
       "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 北海道新聞デジタル",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZWXNDbkZWT2x4OXB0MGFzVXgzSmM1UDNGUkI0VmgxSVNoWTlSQmpHNkFOa3UxZGY0clNRUDh2NWhncWFXQVhtN2pfNmJjSXJZTUx0LWQ3bDh2Zw?oc=5",
@@ -721,6 +771,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T02:37:38+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
+      "id": "0afdb37675e310d428b0",
+      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース - 福井新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DeFJGMHUzRW9lbGozMGFtMjE1ZktHNElxTGpqck5oVnF6bktnSGxfenJaTUFKVEVvVGZvUWs1Q2ZiWlE2UE9KWkVYX3hJaElVMGpwZXpnRDQyQVRPb1E?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース 福井新聞社",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "福井新聞社",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T02:31:07+00:00",
+      "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
     },
     {
       "id": "19e6beb706fb45dad24e",
@@ -757,18 +819,6 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T02:31:07+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
-      "id": "0afdb37675e310d428b0",
-      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース - 福井新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DeFJGMHUzRW9lbGozMGFtMjE1ZktHNElxTGpqck5oVnF6bktnSGxfenJaTUFKVEVvVGZvUWs1Q2ZiWlE2UE9KWkVYX3hJaElVMGpwZXpnRDQyQVRPb1E?oc=5",
-      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース 福井新聞社",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "福井新聞社",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T02:31:07+00:00",
-      "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
     },
     {
       "id": "416b16ead2449c8f2e29",
@@ -2321,18 +2371,6 @@
       "firstSeenAt": "2026-12-06T11:55:46.075902+00:00"
     },
     {
-      "id": "829041458a59546fdf4a",
-      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載） - 日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MYVZNRTRPTXIyWkw4d1ItNFpBNi1aUWlNVWZMLVV2RjJnYkZzQm1QRG5SVUhQWWhEOEZMTFlyV3psTzNnY0xkM1RmcklOcHkycFREQTVyckxsWjlYSUNPZzlWYkkxaHJudlpwSnJKMWFkNXJHdll4aEUzdm4?oc=5",
-      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載） 日テレNEWS NNN",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "日テレNEWS NNN",
-      "sourceType": "news",
-      "publishedAt": "2026-12-05T08:00:00+00:00",
-      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
-    },
-    {
       "id": "0dfb4ae6cc9de3264efc",
       "title": "「些細なことでも」 つくば市の夫婦殺害事件から9年（ABEMA TIMES） - ｄメニューニュース",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZm1rMFBEeFZrNDREcGFjRjBrb09hemgyUFAwV21hMmRUN1NMVmlQZlFCN1kzQ05oV1FWdy1NNGZ1OUV0SjVJQnU4eFVpTHZFdXdubFNLT0x1NktkNFlYNzRsWXRKWkl3STdQelBOc0F6SFptMWZxcWZrM2RmQy0ySndnVQ?oc=5",
@@ -2343,6 +2381,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-05T08:00:00+00:00",
       "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
+      "id": "829041458a59546fdf4a",
+      "title": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MYVZNRTRPTXIyWkw4d1ItNFpBNi1aUWlNVWZMLVV2RjJnYkZzQm1QRG5SVUhQWWhEOEZMTFlyV3psTzNnY0xkM1RmcklOcHkycFREQTVyckxsWjlYSUNPZzlWYkkxaHJudlpwSnJKMWFkNXJHdll4aEUzdm4?oc=5",
+      "summary": "茨城・つくば市高齢夫婦殺害事件 遺族や警察が情報提供を呼びかけ（2026年12月5日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "日テレNEWS NNN",
+      "sourceType": "news",
+      "publishedAt": "2026-12-05T08:00:00+00:00",
+      "firstSeenAt": "2026-12-05T11:58:41.593610+00:00"
     },
     {
       "id": "b4ed5bc1b54446d7489d",
@@ -3943,18 +3993,6 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
-      "id": "86aaaeb68fa42054b30a",
-      "title": "未明の義務教育校に侵入 容疑で自称大学生の男逮捕 県警つくば署 (茨城新聞クロスアイ) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM21VcVNwXy1Lb0xDNENjdlR4cHJXZ2dRcHlaQ1E0UU5MRmdnWDRrQ0RTaXhpd2JvWXF6NGZsN1dWbVl2YVp0NVh1cFVQX19yYXpSY3h1RmdCSnRvdkNvUFViZE1FTW82N0Z2NWY1SGFmN29FMDZSY3pSYzRmc0FIT0hJMDV2Rl9mWnlBM21B?oc=5",
-      "summary": "未明の義務教育校に侵入 容疑で自称大学生の男逮捕 県警つくば署 (茨城新聞クロスアイ) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-27T08:00:00+00:00",
-      "firstSeenAt": "2026-11-29T11:57:40.066137+00:00"
-    },
-    {
       "id": "f2811a6dca567412bec9",
       "title": "茨城・つくば市、生活保護業務の不適切処理で管理職2人懲戒処分 県の監査に虚偽報告も - 産経ニュース",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mR1pIQktHRW1IalJKMV84UmJCVzcxRjRnOE1wVF9MaHJwaGgtU2hxV2pRNXVneWRuX3c0STg0ZmJuODJqRVpwdFlSMUZmWFJ4WHUtRXYzUE9wbV9VYk9nNXlVVjF6S085bVY0VkpQcXBnX25Wa1E?oc=5",
@@ -3965,6 +4003,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-27T08:00:00+00:00",
       "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
+    },
+    {
+      "id": "86aaaeb68fa42054b30a",
+      "title": "未明の義務教育校に侵入 容疑で自称大学生の男逮捕 県警つくば署 (茨城新聞クロスアイ) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM21VcVNwXy1Lb0xDNENjdlR4cHJXZ2dRcHlaQ1E0UU5MRmdnWDRrQ0RTaXhpd2JvWXF6NGZsN1dWbVl2YVp0NVh1cFVQX19yYXpSY3h1RmdCSnRvdkNvUFViZE1FTW82N0Z2NWY1SGFmN29FMDZSY3pSYzRmc0FIT0hJMDV2Rl9mWnlBM21B?oc=5",
+      "summary": "未明の義務教育校に侵入 容疑で自称大学生の男逮捕 県警つくば署 (茨城新聞クロスアイ) Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-27T08:00:00+00:00",
+      "firstSeenAt": "2026-11-29T11:57:40.066137+00:00"
     },
     {
       "id": "d35db230ad1e16792700",
@@ -4221,18 +4271,6 @@
       "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
     },
     {
-      "id": "b72261c1ef4ea011ca56",
-      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
-      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
       "id": "bfb295b9367ff1066066",
       "title": "「オープン」うたい閉鎖的運営 撮影「厳禁」、担当者取材「NG」 つくばDC 事業者が説明会 - 東京新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wQl9iN1JuUUJHWml6SUl0bDRyRnZwampvNGVTQllCVFpBVlVna0lNVmtIQWZBRHFDczM2M2ZicUFKYUhJN2s0THdPaGhtY09zLWY0?oc=5",
@@ -4245,13 +4283,13 @@
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
     },
     {
-      "id": "ff7b93ec5224bf9aeffb",
-      "title": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdkpRcDRMYzByUTBtU0RIVm1wS3R6VHlKTWxSS2o4S2NnVF8zOXprWlJTMVlZT0ZmYmd4eUNMTWtRSjVXZnJLeUxrZWE5TzlzZFVrRVhSbFlLVTVLWGVrNHVYV0VweXZ4ZGtGUGNuajVjNlFocjhxYllNb3M5c3c?oc=5",
-      "summary": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "行政・市政",
+      "id": "b72261c1ef4ea011ca56",
+      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
+      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
+      "category": "地域ニュース",
       "areas": [],
-      "source": "Yahoo!ニュース",
+      "source": "朝日新聞",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
@@ -4264,6 +4302,18 @@
       "category": "店舗・グルメ",
       "areas": [],
       "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "ff7b93ec5224bf9aeffb",
+      "title": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdkpRcDRMYzByUTBtU0RIVm1wS3R6VHlKTWxSS2o4S2NnVF8zOXprWlJTMVlZT0ZmYmd4eUNMTWtRSjVXZnJLeUxrZWE5TzlzZFVrRVhSbFlLVTVLWGVrNHVYV0VweXZ4ZGtGUGNuajVjNlFocjhxYllNb3M5c3c?oc=5",
+      "summary": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
@@ -5095,18 +5145,6 @@
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     },
     {
-      "id": "01fa20bb4c6cf1f53913",
-      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SUnExeE5kVkVZb1I1QldaX3UtRVprcmNQRWRNVkFsT2lXTjlaanA2OGJ6WDNjZ0k2WFFTXzRYMlZvdm8zSmVJYnc3Ri16MW4xWmZpVzRaZVBJbU10NmR1Q3NMMlRjQlU?oc=5",
-      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
-    },
-    {
       "id": "b697b3bd746638632453",
       "title": "DV当事者の住所 つくば市が漏らす 相手方に郵送、転居費払う - 東京新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10UEhfMENQdm1aV2cxVHY4ZFhOVWNFSS02MTFIQVNYY3YzZlNvTjVZWGdvYWNWYmp5aVlxVDkwa2V3dHd2VVZ1Q1RkTFNISEg5WGkw?oc=5",
@@ -5117,6 +5155,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-20T08:00:00+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
+    },
+    {
+      "id": "01fa20bb4c6cf1f53913",
+      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SUnExeE5kVkVZb1I1QldaX3UtRVprcmNQRWRNVkFsT2lXTjlaanA2OGJ6WDNjZ0k2WFFTXzRYMlZvdm8zSmVJYnc3Ri16MW4xWmZpVzRaZVBJbU10NmR1Q3NMMlRjQlU?oc=5",
+      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] 朝日新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-20T08:00:00+00:00",
+      "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
     },
     {
       "id": "a9ad660b589e7a017e27",
@@ -6093,56 +6143,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-12T22:38:03+00:00",
       "firstSeenAt": "2026-11-13T04:04:22.164037+00:00"
-    },
-    {
-      "id": "3d95c27b2990d18b2eae",
-      "title": "【つくば市】11/13 最低5℃、ひんやりする場面も、朝から夜まで晴れる予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZzZ6YUR3Q1ZMQ05NTl9YblhjV3R4ZmZ3QUtMUWxZZHNESXphSVBPZXJQSmJPUzlYeEJmVzVjZWFNMEdOYmctZXk5ZzMxVlpLRU1PbEhuOWdROUxWcXJLTHBqWjZ4RGNNdW80c09TOXpjYVVkUW9SMXZVQ0FvVm0wcFFvNzlsWnRqb1hYMGt3?oc=5",
-      "summary": "【つくば市】11/13 最低5℃、ひんやりする場面も、朝から夜まで晴れる予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-12T20:43:03+00:00",
-      "firstSeenAt": "2026-11-13T21:55:53.241320+00:00"
-    },
-    {
-      "id": "0791ab3f3f7e1f8159ce",
-      "title": "今日も、森澤きょうこ品川区長の応援へ！📣つくば市の五十嵐立青市長、美濃加茂市の藤井浩人市長も駆... - 選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLSmVCQXhhTGlWRXlyWWhpYklNVGI1QW1fZkdtVkZseFJodnc1U2w5UDlJVjBmLVRCd29BZldIS1VWZ19hX0V2cWVodm8wXzBtSGV1MWNnb3BybGRXR1h3?oc=5",
-      "summary": "今日も、森澤きょうこ品川区長の応援へ！📣つくば市の五十嵐立青市長、美濃加茂市の藤井浩人市長も駆... 選挙ドットコム",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "選挙ドットコム",
-      "sourceType": "news",
-      "publishedAt": "2026-11-12T14:59:07+00:00",
-      "firstSeenAt": "2026-11-14T15:50:17.648654+00:00"
-    },
-    {
-      "id": "af055b70d57577328739",
-      "title": "株式会社ジョイパック、新規事業となるクレーンゲーム専門店「とってクレーン！」1号店を茨城県つくば市にオープン - 福島民友新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QSFlWODdCNW9fUlMtZGozMEYweXJ1SGVvSDNqQ21uWlBnaXBnR19vZk5LeDAzM3B3UWdXcVBvYk1QZjkydnNaNGtvUDczNW9JQ3htMUQ5bnRldDdadFZNVHJaUGc?oc=5",
-      "summary": "株式会社ジョイパック、新規事業となるクレーンゲーム専門店「とってクレーン！」1号店を茨城県つくば市にオープン 福島民友新聞社",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "福島民友新聞社",
-      "sourceType": "news",
-      "publishedAt": "2026-11-12T10:09:11+00:00",
-      "firstSeenAt": "2026-11-16T16:48:20.186081+00:00"
-    },
-    {
-      "id": "c1f213577ff949f1b6c9",
-      "title": "三郷中央駅・八潮駅から筑波山へ！つくばエクスプレスが10/26（月）〜12/4（金）の平日に「筑波山平日限定キャンペーン」、温泉の日帰り入浴が一律800円 - 三郷ぐらし",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5V1BFMGJXRllvc0k0MFNjZEV4SjJTRUc1WWctVG1SY3lLMDktb0RLdXJBMzNNVXd3cjJaQU1sNzgxZ0RyODNTN0ZWelItVThrOFNZag?oc=5",
-      "summary": "三郷中央駅・八潮駅から筑波山へ！つくばエクスプレスが10/26（月）〜12/4（金）の平日に「筑波山平日限定キャンペーン」、温泉の日帰り入浴が一律800円 三郷ぐらし",
-      "category": "交通・生活",
-      "areas": [
-        "筑波山"
-      ],
-      "source": "三郷ぐらし",
-      "sourceType": "news",
-      "publishedAt": "2026-11-12T09:24:33+00:00",
-      "firstSeenAt": "2026-11-15T04:02:18.550946+00:00"
     }
   ]
 }
