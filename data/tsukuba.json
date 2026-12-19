@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T09:15:03.673252+00:00",
+  "updatedAt": "2026-12-19T15:01:47.899173+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -40,8 +40,9 @@
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E3%81%A4%E3%81%8F%E3%81%B0%E5%B8%82%2"
     }
   ],
   "articles": [
@@ -352,9 +353,9 @@
       "firstSeenAt": "2026-12-17T19:45:19.504070+00:00"
     },
     {
-      "id": "c8eb715e5fc3d43a57f3",
+      "id": "918eb252d1baf14dd87c",
       "title": "【つくば市】12/17 最高7℃、冷え込み、朝から昼間は雨の予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzFWYVl0dHU5bzZiUUltMDFuTVFxY0Q0ZzMweUVaTHlKa2NHdlpsZW16NjY4OUpGQ3g5U0E5Y3hsNm1FTmZ2YVB4MUN3LVUxb2VnVllqOS02UC1senBtclQwTElNOUVkLVM4NUJ1NGJCSE5vdzRBSFNlRFZWaUVObDE2MTVUeExGNnpaZl9B?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeU1ROVZrNGZCQU96U1lWMndLcTQ1S2JSRE05WWtsU1BCbzlCS0N6ZDJmdDFmX3V0WEk0RTZQeW5wbjVmSEtuOHd2VEQwYzFDMVA3bHVvbmdKMTMxeUtSanotVHZaWHlyX2RxbjdST1VXdkd5eVVfazcyNHE4a2s?oc=5",
       "summary": "【つくば市】12/17 最高7℃、冷え込み、朝から昼間は雨の予想【朝版】 Yahoo!ニュース",
       "category": "地域ニュース",
       "areas": [],
@@ -364,9 +365,9 @@
       "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
     },
     {
-      "id": "918eb252d1baf14dd87c",
+      "id": "c8eb715e5fc3d43a57f3",
       "title": "【つくば市】12/17 最高7℃、冷え込み、朝から昼間は雨の予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeU1ROVZrNGZCQU96U1lWMndLcTQ1S2JSRE05WWtsU1BCbzlCS0N6ZDJmdDFmX3V0WEk0RTZQeW5wbjVmSEtuOHd2VEQwYzFDMVA3bHVvbmdKMTMxeUtSanotVHZaWHlyX2RxbjdST1VXdkd5eVVfazcyNHE4a2s?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzFWYVl0dHU5bzZiUUltMDFuTVFxY0Q0ZzMweUVaTHlKa2NHdlpsZW16NjY4OUpGQ3g5U0E5Y3hsNm1FTmZ2YVB4MUN3LVUxb2VnVllqOS02UC1senBtclQwTElNOUVkLVM4NUJ1NGJCSE5vdzRBSFNlRFZWaUVObDE2MTVUeExGNnpaZl9B?oc=5",
       "summary": "【つくば市】12/17 最高7℃、冷え込み、朝から昼間は雨の予想【朝版】 Yahoo!ニュース",
       "category": "地域ニュース",
       "areas": [],
@@ -1090,6 +1091,18 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
+      "id": "2877c76a47f0f15a0793",
+      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wZXZ0ek53OWw0Skg3LXdBSC01N0hfYjBGT1RIbmhpeTNRRVR3NThpekc3d0dWbl9MLVBtN1ZiY1JKTzFTR0puRU5VMFU0dDh1ZF9FZnFlbmFualJpb0E?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 沖縄タイムス社",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "沖縄タイムス社",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T02:31:03+00:00",
+      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
       "id": "4d849fddc613ca83d50a",
       "title": "諏訪飛行士、つくば市訪問 - 中国新聞デジタル",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbWl1Yk9hYUhQM1czelZkQm5kazdqVGw2Xzl6bENmYmRTaEQxWlJzZDdxZXBaTEd4YUFGT21QazQ2QjY3aElKa3ZBRXlqcFYxSjFXMGcxS3JUdw?oc=5",
@@ -1109,18 +1122,6 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "Infoseek",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T02:31:03+00:00",
-      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
-      "id": "2877c76a47f0f15a0793",
-      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wZXZ0ek53OWw0Skg3LXdBSC01N0hfYjBGT1RIbmhpeTNRRVR3NThpekc3d0dWbl9MLVBtN1ZiY1JKTzFTR0puRU5VMFU0dDh1ZF9FZnFlbmFualJpb0E?oc=5",
-      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 沖縄タイムス社",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "沖縄タイムス社",
       "sourceType": "news",
       "publishedAt": "2026-12-14T02:31:03+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
@@ -4540,18 +4541,6 @@
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
     },
     {
-      "id": "b72261c1ef4ea011ca56",
-      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
-      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
       "id": "0f9b2e078733857b864e",
       "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
@@ -4559,6 +4548,18 @@
       "category": "店舗・グルメ",
       "areas": [],
       "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "b72261c1ef4ea011ca56",
+      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
+      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "朝日新聞",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
