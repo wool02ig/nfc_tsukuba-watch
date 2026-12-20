@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:24:16.673476+00:00",
+  "updatedAt": "2026-12-20T19:20:18.488268+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -45,6 +45,20 @@
     }
   ],
   "articles": [
+    {
+      "id": "dc9d8a8562e41066c18c",
+      "title": "筑波山に初雪 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KQWNWdkV3R090UU0zQk1PZlhBbk9wRm9ndmQ3eldlb2stb0pmUEhrZ1dfeWJONDhYbFgwY3Z4ektvbFhwbDFyRmFFOA?oc=5",
+      "summary": "筑波山に初雪 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [
+        "筑波山"
+      ],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T12:32:29+00:00",
+      "firstSeenAt": "2026-12-20T19:20:18.488268+00:00"
+    },
     {
       "id": "9236c7a554150cb627f5",
       "title": "酒量減に食酢飲料 - つくばサイエンスニュース",
@@ -622,6 +636,18 @@
       "firstSeenAt": "2026-12-16T09:30:13.612225+00:00"
     },
     {
+      "id": "a7a2fa705b670359e06a",
+      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
+      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-15T10:00:00+00:00",
+      "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
+    },
+    {
       "id": "6ffc4bd8634b25a1f774",
       "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
@@ -641,18 +667,6 @@
       "category": "行政・市政",
       "areas": [],
       "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-15T10:00:00+00:00",
-      "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
-    },
-    {
-      "id": "a7a2fa705b670359e06a",
-      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
-      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） Yahoo!ニュース",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-12-15T10:00:00+00:00",
       "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
@@ -4552,16 +4566,16 @@
       "firstSeenAt": "2026-11-26T23:51:33.772833+00:00"
     },
     {
-      "id": "fa37684262a39806f3fe",
-      "title": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載） - 日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zY2Q5ZndxWUZJTVR4dWRFclJUcEw0U2Q0bWlzUjRrT2dYNmNNeEdLa2JJQXRjYXg5Q291U1V0UXdDRHlaN3ZoSUNfZ2Q5T0E3ajYwYzFVZDdScVhmX1RfbFdvY3NfWkl6cmJqV3U0OGdNbUZRUmM3bTRqOWQ?oc=5",
-      "summary": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載） 日テレNEWS NNN",
+      "id": "b72261c1ef4ea011ca56",
+      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
+      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
       "category": "地域ニュース",
       "areas": [],
-      "source": "日テレNEWS NNN",
+      "source": "朝日新聞",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
     },
     {
       "id": "bfb295b9367ff1066066",
@@ -4574,18 +4588,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
-    },
-    {
-      "id": "b72261c1ef4ea011ca56",
-      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
-      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
     },
     {
       "id": "ff7b93ec5224bf9aeffb",
@@ -4610,6 +4612,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "fa37684262a39806f3fe",
+      "title": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載） - 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zY2Q5ZndxWUZJTVR4dWRFclJUcEw0U2Q0bWlzUjRrT2dYNmNNeEdLa2JJQXRjYXg5Q291U1V0UXdDRHlaN3ZoSUNfZ2Q5T0E3ajYwYzFVZDdScVhmX1RfbFdvY3NfWkl6cmJqV3U0OGdNbUZRUmM3bTRqOWQ?oc=5",
+      "summary": "【速報】圏央道でトラックなど4台絡む事故 1人搬送 茨城・つくば市（2026年11月26日掲載） 日テレNEWS NNN",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "日テレNEWS NNN",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
     },
     {
       "id": "6e66a9153819535948a0",
@@ -6130,18 +6144,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-16T08:15:00+00:00",
       "firstSeenAt": "2026-11-16T16:48:20.186081+00:00"
-    },
-    {
-      "id": "67b3d51f48bc2300ae53",
-      "title": "「ナンバープレートにしたい」と思う茨城県の地名ランキング！ 2位は「つくば市」、1位は？【2026年調査】 - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSVBjZkNUeHlDanVKWFoyb2Z5RFFvczhfdzlVMkFfczFCWVlBbmY1Y3hfdUdsSWFfSUVQZmx5UFNudUF5TkhueVdycWRYTE9FZjJtcS1rb010UGlhQ2l3?oc=5",
-      "summary": "「ナンバープレートにしたい」と思う茨城県の地名ランキング！ 2位は「つくば市」、1位は？【2026年調査】 ライブドアニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ライブドアニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-16T08:15:00+00:00",
-      "firstSeenAt": "2026-11-16T10:46:06.791208+00:00"
     }
   ]
 }
