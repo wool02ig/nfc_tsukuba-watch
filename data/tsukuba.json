@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T10:15:11.789040+00:00",
+  "updatedAt": "2026-12-22T20:51:55.043822+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 100
+      "count": 96
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -21,7 +21,7 @@
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -46,6 +46,18 @@
   ],
   "articles": [
     {
+      "id": "58e743ae87758db16dea",
+      "title": "【つくば市】12/23 最低-1℃、乾燥に注意、夜はくもりがちの予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vYXdDTVByOE5FZlRUN1Ewekt2cnhkUGxOb0RERzg5M0FXYUs1UU5QcDRqV20yNzVmdTBCSzhsMnVNc0lYdjlwa1lPOUxzdklNVUtGUnctaVMtY3c4ZF9reldRUnRobV9TUUhCeUVtLXd2SFdFd3F6RFZUX0k1NWM?oc=5",
+      "summary": "【つくば市】12/23 最低-1℃、乾燥に注意、夜はくもりがちの予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T20:48:31+00:00",
+      "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
+    },
+    {
       "id": "598a21ee992977069e24",
       "title": "筑波山スタンプラリー(茨城県)の情報 - ウォーカープラス",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zdjh3SVdsQndLRllhdWF6VjRidXltRThMbi0tbnNRSzMxYm5XSW9qWTZkVnJQSU5zeXhPTDJ2VjVHQzlmNlZ1bXlzeE5mZi05OXVYQXkzeTRmUzg?oc=5",
@@ -56,8 +68,20 @@
       ],
       "source": "ウォーカープラス",
       "sourceType": "news",
-      "publishedAt": "2026-12-22T08:13:29+00:00",
+      "publishedAt": "2026-12-22T17:16:07+00:00",
       "firstSeenAt": "2026-12-21T22:38:25.355913+00:00"
+    },
+    {
+      "id": "30460656cf826f42a07c",
+      "title": "過去最多 7選手がプロへ 筑波大蹴球部 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LOTJrS1hYZk45LXd2dUc3T3BpR0plVGJERUFQTDBCWUFWenVZYXJrdmpXQThSaTB6WkxVOE5CT0xDa1lrYXR0YmRfTQ?oc=5",
+      "summary": "過去最多 7選手がプロへ 筑波大蹴球部 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T12:11:06+00:00",
+      "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
     },
     {
       "id": "ac0b2a0a20eb443de717",
@@ -70,6 +94,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-22T02:05:43+00:00",
       "firstSeenAt": "2026-12-22T10:15:11.789040+00:00"
+    },
+    {
+      "id": "684bb828bcb109645f45",
+      "title": "【つくば市】こだわりのクロワッサンで朝食を♪ブランデのシンプルなモーニングが絶品！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OWkZVQUdtazBNTkhxb1BEM0RnWEVtQTVkd0NKQVVxOXI3VXBYN0d6bHVTR3JWcjNDSEYzTGpTYlMyZkc1RDQxOHdMZjQ0WExiZ1lJNG5xMlNmSWpnX2MxZ2htQlVVeURUZVM3cjdFcm9tMnRma0xN?oc=5",
+      "summary": "【つくば市】こだわりのクロワッサンで朝食を♪ブランデのシンプルなモーニングが絶品！ 号外NET つくば市",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T22:38:17+00:00",
+      "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
     },
     {
       "id": "2aadcb2367b58257ca60",
@@ -94,6 +130,30 @@
       "sourceType": "news",
       "publishedAt": "2026-12-21T20:42:07+00:00",
       "firstSeenAt": "2026-12-22T10:15:11.789040+00:00"
+    },
+    {
+      "id": "2a296c85e2e37496d8df",
+      "title": "つくば市の自動運転バスで「路車協調」の実証を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ekVKYWRBakhTUkdLMGJIdHlrVGNJdkwwQy0ydWJuaGZFbHYyVE1yMUo3Tzk4YlFvQlp4TU9JNEcwWVV6Zm5OcDF5eDFnWlNmOUJqRjhPTUdCZFY1N25uYTdNWGhjZUxSTnhn?oc=5",
+      "summary": "つくば市の自動運転バスで「路車協調」の実証を開始 PR TIMES",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "PR TIMES",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T15:17:34+00:00",
+      "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
+    },
+    {
+      "id": "fd3c2e611126d50cb4b1",
+      "title": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供 - つくば経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tT01lcWRkQTRfNjMzRDNtazFVSGNnVE10TGU3czZ3cGIydUg3LUJ0eWM2RU5ldmFXZGVVMS1MV1BkU1gyclA3ejZKdVczUWpycXc?oc=5",
+      "summary": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供 つくば経済新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "つくば経済新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T13:28:03+00:00",
+      "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
     },
     {
       "id": "08cfebda73478ca7f4c4",
@@ -252,18 +312,6 @@
       "firstSeenAt": "2026-12-21T00:24:00.439456+00:00"
     },
     {
-      "id": "ad19cc3c6bd7f16d28ad",
-      "title": "【つくば市】12/21 最低0℃、寒い一日、朝は雪の可能性がある予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rR056VDUxR25xN2NGTHEzSXhrTndkcXNpUklUSi14QzU2SThzOG5GRFZKOTJFSE8xZENqM2NfSkNzRDIzVy1ES2RrRTRmOE1HV0NjaTlNandSUTJ1dGlEVURDR1VNVUpkZ3ZOc2JIMmZTUWxldG0xS0hqandCRk0?oc=5",
-      "summary": "【つくば市】12/21 最低0℃、寒い一日、朝は雪の可能性がある予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-20T20:42:48+00:00",
-      "firstSeenAt": "2026-12-21T00:24:00.439456+00:00"
-    },
-    {
       "id": "b51fc22d9b5543c89ce0",
       "title": "【つくば市】12/21 最低0℃、寒い一日、朝は雪の可能性がある予想【朝版】 - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmdiRDNiVktNdnEyMGFLZjR4b0NPOUdyckFjWGdHUTZuSm8wNWxFN081NnRFRmVPYUFtT2lvb0dmZklWQm4yVkNLbmN4anNUVVdJeXBLNVFwUFZrVGlrUTVyV3gtVUFlQWkyR1hCVGd0QUdaNHlkLUJ4N2ZwaUNnbHBzUzVVSVFsdHNoazJB?oc=5",
@@ -274,6 +322,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-20T20:42:48+00:00",
       "firstSeenAt": "2026-12-21T10:36:21.401366+00:00"
+    },
+    {
+      "id": "ad19cc3c6bd7f16d28ad",
+      "title": "【つくば市】12/21 最低0℃、寒い一日、朝は雪の可能性がある予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rR056VDUxR25xN2NGTHEzSXhrTndkcXNpUklUSi14QzU2SThzOG5GRFZKOTJFSE8xZENqM2NfSkNzRDIzVy1ES2RrRTRmOE1HV0NjaTlNandSUTJ1dGlEVURDR1VNVUpkZ3ZOc2JIMmZTUWxldG0xS0hqandCRk0?oc=5",
+      "summary": "【つくば市】12/21 最低0℃、寒い一日、朝は雪の可能性がある予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-20T20:42:48+00:00",
+      "firstSeenAt": "2026-12-21T00:24:00.439456+00:00"
     },
     {
       "id": "dc9d8a8562e41066c18c",
@@ -1166,6 +1226,18 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
+      "id": "306273df5c70d1482eb9",
+      "title": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGtoNGwxRXMyQXVFSzdSU2lPTjlXSHNHRlZtZVM3VXJPZ1dPWm5uV3M0OVB6VmtzaE1fck1fRTV0dHBtN19TUFNXdlMxbXNMQm1uSkYyaXVUa3N2UFRJOWlDbzJwanlyWFktTXlDck5fOFBQQldtVE5xRmxZRHc?oc=5",
+      "summary": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "防災・安全",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
       "id": "c6ec1181449ba8a31267",
       "title": "茨城県議選、国民民主は勢力拡大ならず つくば市区で新人敗北、改選前と同数の4議席に（産経新聞） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NRG9HOF9JTnk2NmYtMjZFN2JlbUlHRGEtMUhPNzB0WHBzZ3BTTnAtSHNCM1RxTGRkUDU2Y2NSLWVWMmZlMF9LZFBWR042U2FMbVpBN0prV1Y4ZGw2cmJXN2dwM1lOa2lxUXZ5bnR2dWZkS2FLZ182eDRXcjMtSlE?oc=5",
@@ -1190,6 +1262,18 @@
       "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
     },
     {
+      "id": "f9f21a26998cb9c0472c",
+      "title": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsNGhLRFNXTGluNnRma0x5dnJWMTNPTWtPMlBKMGdHcTVGaG9KZkd1Q2VXNFZOSEdPWHBpY1JPR2ViaktFSlpBY2NvYzRQSXhNclhudUx3UHVvaXduc2R2aUwxd0U?oc=5",
+      "summary": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
       "id": "6e35d18fc9ab76c144ed",
       "title": "ホテル日航つくばが「いばらキッス」のパフェ提供 ピスタチオと合わせて（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NZ2h2YTRWX3ZjeHpPS3JpeTZreU1pZjNVWTVldFdxYXkyQWNtUVJfLWtLVTRBUEd0RmNsdEl1bzlOMkY2YkJEV2FoZmhsdkxwN0x2YmZFNUVKMERzQlVyLVlkY1V3T2pxNDNiNXRaRmh3SDBxVVpGcFRxMmFfUWs?oc=5",
@@ -1211,18 +1295,6 @@
       "source": "西日本新聞me",
       "sourceType": "news",
       "publishedAt": "2026-12-14T03:50:36+00:00",
-      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
-      "id": "306273df5c70d1482eb9",
-      "title": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGtoNGwxRXMyQXVFSzdSU2lPTjlXSHNHRlZtZVM3VXJPZ1dPWm5uV3M0OVB6VmtzaE1fck1fRTV0dHBtN19TUFNXdlMxbXNMQm1uSkYyaXVUa3N2UFRJOWlDbzJwanlyWFktTXlDck5fOFBQQldtVE5xRmxZRHc?oc=5",
-      "summary": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T03:46:00+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
@@ -1512,18 +1584,6 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T02:23:00+00:00",
       "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
-    },
-    {
-      "id": "f9f21a26998cb9c0472c",
-      "title": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsNGhLRFNXTGluNnRma0x5dnJWMTNPTWtPMlBKMGdHcTVGaG9KZkd1Q2VXNFZOSEdPWHBpY1JPR2ViaktFSlpBY2NvYzRQSXhNclhudUx3UHVvaXduc2R2aUwxd0U?oc=5",
-      "summary": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-12-13T22:38:51+00:00",
-      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
       "id": "3436011ff8cdc2f5ef04",
@@ -2152,6 +2212,18 @@
       "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
     },
     {
+      "id": "8059f355519c621ccf2b",
+      "title": "つくばDC計画 2、3棟目電力規模は計150メガワット 市、住民団体・事業者と3者協議会を設置方針 - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Mcl9tN0hSZzlOZkdELW1HUWRkeWhaUkxhLVdPVl9ERDdMWmtyUWFJaHY1WmE2SlZELTZQb1k2YzNWR2FhNlpoVms5SW9OX1k1Y284?oc=5",
+      "summary": "つくばDC計画 2、3棟目電力規模は計150メガワット 市、住民団体・事業者と3者協議会を設置方針 東京新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
+    },
+    {
       "id": "6b208d376fe203e35ff4",
       "title": "《庶民の味覚》悠仁さま 秋篠宮さまも心待ちにする“自炊メニュー”…味のルーツは筑波大生が愛してやまない「ソウルフード」 - 女性自身",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZN05vZjRkQkIyRGFhZnlXMlBmTU1wUnF4WXJnWjBISnFMMHluQTNiWXVaVGwzVExNU3BoZWI2dnhFcEJHWEJGbEpZYw?oc=5",
@@ -2320,18 +2392,6 @@
       "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
     },
     {
-      "id": "8059f355519c621ccf2b",
-      "title": "つくばDC計画 2、3棟目電力規模は計150メガワット 市、住民団体・事業者と3者協議会を設置方針 - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Mcl9tN0hSZzlOZkdELW1HUWRkeWhaUkxhLVdPVl9ERDdMWmtyUWFJaHY1WmE2SlZELTZQb1k2YzNWR2FhNlpoVms5SW9OX1k1Y284?oc=5",
-      "summary": "つくばDC計画 2、3棟目電力規模は計150メガワット 市、住民団体・事業者と3者協議会を設置方針 東京新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T22:47:23+00:00",
-      "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
-    },
-    {
       "id": "32c651780cafc506cfc3",
       "title": "【つくば市】寒さを吹き飛ばして親子で楽しもう！12/11〜13「つくばキッズChristmas'26」が開催されます - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UNWtvR2VPNzJaS2c0S21KbmJmRHJCUDU2YnliUG5PejBjM2IwSmNnX3BwcGxXcEt5by1VM2hHZmNYVl8wMUQ4OWZZaVZOMUhPZVVCSTFXMko3RzhYLUNwWEhoNm1MQXhPY3V0ZEtSbw?oc=5",
@@ -2442,6 +2502,18 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
+      "id": "55a02d5676e9f9d9cc24",
+      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
+      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
+    },
+    {
       "id": "a320b70b2cf6dbb01961",
       "title": "県議選・激戦区を行く：つくば市 「DC」党派内でも異論 市長は推進 「距離」の違い背景に ／茨城 - 毎日新聞",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5abFZ0aVFudk5MREM0SmszWXdqZjJva0o3YTZMbXpMamV6MHE2eU5wcDhrbVk4d04yNEc4TXlFUHJaTEZvUGpuWjB0Yi1wY04tOE1TM1g3SEhJUk1WRHl6el8wemdyUWQ3?oc=5",
@@ -2461,18 +2533,6 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
-    },
-    {
-      "id": "55a02d5676e9f9d9cc24",
-      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
-      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
@@ -4250,18 +4310,6 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
-      "id": "11387d5c90649559fe2a",
-      "title": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeGxvU0VHazRjVTQxNGRFOXB2QXl6djBsc2Z4bEJveldiZFFIS0cxZ09laDluVkVkN0ZvNUc4UEYtc0J5dDNRYzMyWkRQcHdWYUFj?oc=5",
-      "summary": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス 東京新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-28T08:00:00+00:00",
-      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
-    },
-    {
       "id": "ed9e137348e6c99014be",
       "title": "【つくば市】嬉しすぎる…！魚べいが研究学園に帰ってきます♪ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WbnJWb0M0OExsaHc3UDZHOUxVb0wzY3Z3emVSeE05OHZrbVVybkZJaGNJb09GNlo5eHdhVlNhS3dyT0xMTkRHZl90NTBLekNGcS0xQ2dwT1JWMEI4RVozTXJOcnFwZmsyb2s2MWVoaXk?oc=5",
@@ -4274,6 +4322,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-28T08:00:00+00:00",
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
+    },
+    {
+      "id": "11387d5c90649559fe2a",
+      "title": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeGxvU0VHazRjVTQxNGRFOXB2QXl6djBsc2Z4bEJveldiZFFIS0cxZ09laDluVkVkN0ZvNUc4UEYtc0J5dDNRYzMyWkRQcHdWYUFj?oc=5",
+      "summary": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス 東京新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-28T08:00:00+00:00",
+      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
     },
     {
       "id": "5a78f157369d1c52c72a",
@@ -4832,18 +4892,6 @@
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
     },
     {
-      "id": "ff7b93ec5224bf9aeffb",
-      "title": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdkpRcDRMYzByUTBtU0RIVm1wS3R6VHlKTWxSS2o4S2NnVF8zOXprWlJTMVlZT0ZmYmd4eUNMTWtRSjVXZnJLeUxrZWE5TzlzZFVrRVhSbFlLVTVLWGVrNHVYV0VweXZ4ZGtGUGNuajVjNlFocjhxYllNb3M5c3c?oc=5",
-      "summary": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
       "id": "0f9b2e078733857b864e",
       "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
@@ -4851,6 +4899,18 @@
       "category": "店舗・グルメ",
       "areas": [],
       "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "ff7b93ec5224bf9aeffb",
+      "title": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdkpRcDRMYzByUTBtU0RIVm1wS3R6VHlKTWxSS2o4S2NnVF8zOXprWlJTMVlZT0ZmYmd4eUNMTWtRSjVXZnJLeUxrZWE5TzlzZFVrRVhSbFlLVTVLWGVrNHVYV0VweXZ4ZGtGUGNuajVjNlFocjhxYllNb3M5c3c?oc=5",
+      "summary": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
@@ -6078,68 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-18T20:42:37+00:00",
       "firstSeenAt": "2026-11-22T01:20:38.470014+00:00"
-    },
-    {
-      "id": "0b2fdefd105f37d02088",
-      "title": "【つくば市】11/19 最低8℃、乾燥、昼間はやや風がある晴れの予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZEFKWEVqQzhYZ0duUDFfcXc4YmpOUXJoVkNWaFZydW82VEdkalNkUFJpbnQ2aWdaMm5TNThLYnZSZkJaNzdCV0ExRlFISC1GYm9DZ2lNUkpOTnhlR0hodGg0NnpFLWhPZDl2NHhHZGMtdlNGRzZ5Z0lXTk9nY0E?oc=5",
-      "summary": "【つくば市】11/19 最低8℃、乾燥、昼間はやや風がある晴れの予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-18T20:42:37+00:00",
-      "firstSeenAt": "2026-11-18T22:00:24.309182+00:00"
-    },
-    {
-      "id": "1b606e0e5f97171f2ef6",
-      "title": "48億の株木JV/つくば市/2万㎡の陸上競技場 - 建設通信新聞Digital",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zNzJlZVBjX1ltNEFSX0xSV3czMHcxUWJrMHVmNGpCWWoteXAzV0hfcnhkRE5KT1JYMlVwMTRVckhlLW5iWHd2Wk5FMTJ1aEZoLVlvNW4xZ2o?oc=5",
-      "summary": "48億の株木JV/つくば市/2万㎡の陸上競技場 建設通信新聞Digital",
-      "category": "開発・建設",
-      "areas": [],
-      "source": "建設通信新聞Digital",
-      "sourceType": "news",
-      "publishedAt": "2026-11-18T19:55:00+00:00",
-      "firstSeenAt": "2026-11-18T22:00:24.309182+00:00"
-    },
-    {
-      "id": "c260d1f58f2b25a6c0f3",
-      "title": "“最後にもう一度…” 江夏豊さんと交流あった人たちは つくば - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00THR3U3VIYXZBU1lHemlPTm9xeXdaLTFkSUNXYWVYZ3hLaDZyLUpvRGgxdEEtdDd3SlI4X2JoMklqTUdqdXU5VEYyUmxMTVhld3VoOXNSLVZkaDNTdmM4?oc=5",
-      "summary": "“最後にもう一度…” 江夏豊さんと交流あった人たちは つくば NHKニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "NHKニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-18T09:43:17+00:00",
-      "firstSeenAt": "2026-11-19T22:00:13.131825+00:00"
-    },
-    {
-      "id": "4beb650d875a19187f21",
-      "title": "TX研究学園駅近くに「寿横丁」開業、高架下に5店舗 - やしおん",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE81TUI0dnJBYzFOT1JXdDZOSC1YcjZ3QUtzYkpPaC1WOTg4aVk0Ym9Wa3hnZXJUbTl5a0VYNmFDQ3RCSHM?oc=5",
-      "summary": "TX研究学園駅近くに「寿横丁」開業、高架下に5店舗 やしおん",
-      "category": "交通・生活",
-      "areas": [
-        "研究学園"
-      ],
-      "source": "やしおん",
-      "sourceType": "news",
-      "publishedAt": "2026-11-18T09:00:04+00:00",
-      "firstSeenAt": "2026-11-19T04:10:05.081279+00:00"
-    },
-    {
-      "id": "9d8f0d79f88738a84e72",
-      "title": "絶滅危惧オウム譲渡疑い つくばの会社役員逮捕（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuX3hzbTJFbW4yREpzQ0k3c0s1SGY4ZGloUEZRdnlWd2ZuZUZBTWRKVG1QT0NsTzYtN1VmWUp2R241VGR6bU9jQWp6UXkyTjJUUkpfUGw5QTFheUQ1Zkd5c2VEVmIyN04tLXNMWlZaYkVUalFlcmR2Rkc1V0hpV1U?oc=5",
-      "summary": "絶滅危惧オウム譲渡疑い つくばの会社役員逮捕（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-18T08:00:00+00:00",
-      "firstSeenAt": "2026-11-17T22:02:31.780541+00:00"
     }
   ]
 }
