@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:51:55.043822+00:00",
+  "updatedAt": "2026-12-23T01:24:40.323308+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,12 +11,12 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 96
+      "count": 99
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -41,10 +41,60 @@
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
       "ok": true,
-      "count": 1
+      "count": 0
     }
   ],
   "articles": [
+    {
+      "id": "598a21ee992977069e24",
+      "title": "筑波山スタンプラリー(茨城県)の情報 - ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zdjh3SVdsQndLRllhdWF6VjRidXltRThMbi0tbnNRSzMxYm5XSW9qWTZkVnJQSU5zeXhPTDJ2VjVHQzlmNlZ1bXlzeE5mZi05OXVYQXkzeTRmUzg?oc=5",
+      "summary": "筑波山スタンプラリー(茨城県)の情報 ウォーカープラス",
+      "category": "地域ニュース",
+      "areas": [
+        "筑波山"
+      ],
+      "source": "ウォーカープラス",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T23:28:25+00:00",
+      "firstSeenAt": "2026-12-21T22:38:25.355913+00:00"
+    },
+    {
+      "id": "f0b0409ee4d283bff6e4",
+      "title": "〈突撃イバラキ〉つくば万博の「連節バス」 41年ぶり 牛久に「里帰り」 - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGSThsZEVGYkhNMUkydWdheXhxanAzTVhIbHdLUFBNZHZON013T0V2cUY3WFE5OUhBVjVyajU0X0pHQmlWNHl6VUhYN3UySGFGYXpz?oc=5",
+      "summary": "〈突撃イバラキ〉つくば万博の「連節バス」 41年ぶり 牛久に「里帰り」 東京新聞",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T23:05:15+00:00",
+      "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
+    },
+    {
+      "id": "b5e3a3654af9240a475b",
+      "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05eDRJbDY1Q3RTMDF4azFPNjlYNk4tRmw3YmtyM2N4RE93SU5YN2Z6SUxtME1EZTg4eTZjWjVsbkk1VFNNQUtydWE4LUxCTXpiWUZVbDBDM3NFT3lhNzZrTE5vTFJ6R1FFSnE4djR6bTdFX21zb21oNjR1NHBEeVU?oc=5",
+      "summary": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰（朝日新聞） Yahoo!ニュース",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T21:00:00+00:00",
+      "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
+    },
+    {
+      "id": "aaaf931ccc7f7f1f9381",
+      "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MEs4M1g0SkRaRUFQTl9lZ0tYdFRxVUpoNDJCalk0dEZLRWZPVGswa2c1eW9DOFJsN3plU2RBNm0yZllkbU5VUG00dnZITXhJSVJiUGZEeVpuQ2hHbG9mdzAtZC1HYUk?oc=5",
+      "summary": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 朝日新聞",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T21:00:00+00:00",
+      "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
+    },
     {
       "id": "58e743ae87758db16dea",
       "title": "【つくば市】12/23 最低-1℃、乾燥に注意、夜はくもりがちの予想【朝版】 - Yahoo!ニュース",
@@ -58,18 +108,16 @@
       "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
     },
     {
-      "id": "598a21ee992977069e24",
-      "title": "筑波山スタンプラリー(茨城県)の情報 - ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zdjh3SVdsQndLRllhdWF6VjRidXltRThMbi0tbnNRSzMxYm5XSW9qWTZkVnJQSU5zeXhPTDJ2VjVHQzlmNlZ1bXlzeE5mZi05OXVYQXkzeTRmUzg?oc=5",
-      "summary": "筑波山スタンプラリー(茨城県)の情報 ウォーカープラス",
+      "id": "7ad113cdc0bf61ff51c2",
+      "title": "【つくば市】12/23 最低-1℃、乾燥に注意、夜はくもりがちの予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFNPNzJNV1hKNzdYTEtDaWtlUDIyYzdnYm41ajlXZVBHcWJQRXMxMU1wRTlBYi16RFA1OFA3WlFHaUpNdk85S1AtYWZ1SWVOc0hESlVVLTVPems5Mm9TTWhDUE5RU1FWV2x3MEhYSHJ4TVhzbi1pdEFUX0RGc2ROVEtDa3dtaWlYN2dfdlhB?oc=5",
+      "summary": "【つくば市】12/23 最低-1℃、乾燥に注意、夜はくもりがちの予想【朝版】 Yahoo!ニュース",
       "category": "地域ニュース",
-      "areas": [
-        "筑波山"
-      ],
-      "source": "ウォーカープラス",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
-      "publishedAt": "2026-12-22T17:16:07+00:00",
-      "firstSeenAt": "2026-12-21T22:38:25.355913+00:00"
+      "publishedAt": "2026-12-22T20:43:11+00:00",
+      "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
     },
     {
       "id": "30460656cf826f42a07c",
@@ -250,6 +298,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-21T09:36:53+00:00",
       "firstSeenAt": "2026-12-21T10:36:21.401366+00:00"
+    },
+    {
+      "id": "312af642c18c7b70d291",
+      "title": "データセンターめぐり3者協議会の準備会合 つくば - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tZjA0NWpJYnZmZUF5a2JjalkxSkE4bTNaUHdMaVFuSjNEazBtVkdlSEZybjZDekJQYV9PdnVhODVRejMyeXdSM2U5bkUzN3dyZmpoVU4tV3VNZjJ0U2pn?oc=5",
+      "summary": "データセンターめぐり3者協議会の準備会合 つくば NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T09:07:00+00:00",
+      "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
     },
     {
       "id": "6d1963bb4b3fe0d5d0c9",
@@ -2502,13 +2562,13 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
-      "id": "55a02d5676e9f9d9cc24",
-      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
-      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
-      "category": "店舗・グルメ",
+      "id": "131f973de6bd659fed6b",
+      "title": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUU9mOEFvN3VVV3l2RnE5TkhSTFVWT2M5bHlDNnpYcENHeFRyX0Q2ZVNfZHByTmlPbXdJc1QwNTFmU2NKSnpaMGlJQQ?oc=5",
+      "summary": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 NEWSつくば",
+      "category": "地域ニュース",
       "areas": [],
-      "source": "号外NET つくば市",
+      "source": "NEWSつくば",
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
@@ -2526,13 +2586,13 @@
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
     },
     {
-      "id": "131f973de6bd659fed6b",
-      "title": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUU9mOEFvN3VVV3l2RnE5TkhSTFVWT2M5bHlDNnpYcENHeFRyX0Q2ZVNfZHByTmlPbXdJc1QwNTFmU2NKSnpaMGlJQQ?oc=5",
-      "summary": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 NEWSつくば",
-      "category": "地域ニュース",
+      "id": "55a02d5676e9f9d9cc24",
+      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
+      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
+      "category": "店舗・グルメ",
       "areas": [],
-      "source": "NEWSつくば",
+      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
@@ -4310,6 +4370,18 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
+      "id": "11387d5c90649559fe2a",
+      "title": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeGxvU0VHazRjVTQxNGRFOXB2QXl6djBsc2Z4bEJveldiZFFIS0cxZ09laDluVkVkN0ZvNUc4UEYtc0J5dDNRYzMyWkRQcHdWYUFj?oc=5",
+      "summary": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス 東京新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-28T08:00:00+00:00",
+      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
+    },
+    {
       "id": "ed9e137348e6c99014be",
       "title": "【つくば市】嬉しすぎる…！魚べいが研究学園に帰ってきます♪ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WbnJWb0M0OExsaHc3UDZHOUxVb0wzY3Z3emVSeE05OHZrbVVybkZJaGNJb09GNlo5eHdhVlNhS3dyT0xMTkRHZl90NTBLekNGcS0xQ2dwT1JWMEI4RVozTXJOcnFwZmsyb2s2MWVoaXk?oc=5",
@@ -4322,18 +4394,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-28T08:00:00+00:00",
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
-    },
-    {
-      "id": "11387d5c90649559fe2a",
-      "title": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeGxvU0VHazRjVTQxNGRFOXB2QXl6djBsc2Z4bEJveldiZFFIS0cxZ09laDluVkVkN0ZvNUc4UEYtc0J5dDNRYzMyWkRQcHdWYUFj?oc=5",
-      "summary": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス 東京新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-28T08:00:00+00:00",
-      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
     },
     {
       "id": "5a78f157369d1c52c72a",
@@ -4892,18 +4952,6 @@
       "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
     },
     {
-      "id": "0f9b2e078733857b864e",
-      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
-      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
       "id": "ff7b93ec5224bf9aeffb",
       "title": "つくば市役所にデータセンター情報コーナー 事業者、市の要請受け開設（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdkpRcDRMYzByUTBtU0RIVm1wS3R6VHlKTWxSS2o4S2NnVF8zOXprWlJTMVlZT0ZmYmd4eUNMTWtRSjVXZnJLeUxrZWE5TzlzZFVrRVhSbFlLVTVLWGVrNHVYV0VweXZ4ZGtGUGNuajVjNlFocjhxYllNb3M5c3c?oc=5",
@@ -4911,6 +4959,18 @@
       "category": "行政・市政",
       "areas": [],
       "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "0f9b2e078733857b864e",
+      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
+      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
@@ -6076,68 +6136,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-19T02:15:01+00:00",
       "firstSeenAt": "2026-11-19T04:10:05.081279+00:00"
-    },
-    {
-      "id": "f1a8d1b66c8f2b73a59e",
-      "title": "データの力を、業務の味方に。インフォ・ラウンジ、つくば市のデータ活用を支援 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84MjBFakJuLWQ0ZVUwUHBfOGVDZTgxZG84eHdpam5Dc25YT3ctSUJJOXR3SjRpM2JUQmstdC1HLWZXUUdNQkxGT3ozamMyUHVCQXZ2LVhVNmlsUVc0OF90ZzdKYWVITUJtX2c?oc=5",
-      "summary": "データの力を、業務の味方に。インフォ・ラウンジ、つくば市のデータ活用を支援 PR TIMES",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "PR TIMES",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T02:00:02+00:00",
-      "firstSeenAt": "2026-11-19T04:10:05.081279+00:00"
-    },
-    {
-      "id": "192cf2f0cae34045c615",
-      "title": "【茨城・つくば】卵を産み終えた鶏を、最後まで自分たちの手で食卓へ。障害のある人が働く農場「ごきげんファーム」が、つくば市上郷に食鳥処理施設を建設 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNUlYSS0xRTl3SmEwR2FpWndGVGNRUUprTFBSVm9LT2VjT1JhMlBBQlplUUZIWlJBTGtJVFVxTlEyWnpTd016LTlzOXRIcGs5cHB4UkdmOHR2MjZOV2toTnVZcjJnMmY4bW9BcmZIVXRCZw?oc=5",
-      "summary": "【茨城・つくば】卵を産み終えた鶏を、最後まで自分たちの手で食卓へ。障害のある人が働く農場「ごきげんファーム」が、つくば市上郷に食鳥処理施設を建設 Infoseek",
-      "category": "開発・建設",
-      "areas": [],
-      "source": "Infoseek",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T01:45:57+00:00",
-      "firstSeenAt": "2026-11-19T04:10:05.081279+00:00"
-    },
-    {
-      "id": "b919dd1cddc8fc06660c",
-      "title": "【茨城・つくば】卵を産み終えた鶏を、最後まで自分たちの手で食卓へ。障害のある人が働く農場「ごきげんファーム」が、つくば市上郷に食鳥処理施設を建設 | NPO法人ユアフィールドつくばのプレスリリース - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VOHdFMG9EQlMwZEVjY19HWlBsSE9IbWZfT2VrV0N5RHhVZUltTXRnb2dMaFpnOXFCR0dPcDVsYy1MSFpPOC1jbThMYVRCRFJoby1ZNmdOY0hGcjM2RHlUMmwzeWdad3hLY2c?oc=5",
-      "summary": "【茨城・つくば】卵を産み終えた鶏を、最後まで自分たちの手で食卓へ。障害のある人が働く農場「ごきげんファーム」が、つくば市上郷に食鳥処理施設を建設 | NPO法人ユアフィールドつくばのプレスリリース PR TIMES",
-      "category": "開発・建設",
-      "areas": [],
-      "source": "PR TIMES",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T00:00:02+00:00",
-      "firstSeenAt": "2026-11-21T11:03:32.995177+00:00"
-    },
-    {
-      "id": "0021a6647cc91552c836",
-      "title": "【つくば市】こんなものまで自販機で買える！つくばセンター広場にある2台の自動販売機 - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDUGRqbnZvX1k1YUkwMm1Ea0VBYjFUdmpkNWdLU19PSnRZeHJiVUJXVVpWS3h1WGMxWGhEbFdHZDk2ek9Zb01pQ0NUUHFOSnN6b1ZNaldZOU9SdWNDZ09VS0EyajZOSkRGMXJOeGRTQXNtZw?oc=5",
-      "summary": "【つくば市】こんなものまで自販機で買える！つくばセンター広場にある2台の自動販売機 号外NET つくば市",
-      "category": "地域ニュース",
-      "areas": [
-        "つくば駅周辺"
-      ],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-11-18T22:38:02+00:00",
-      "firstSeenAt": "2026-11-19T04:10:05.081279+00:00"
-    },
-    {
-      "id": "e654a1f7be1a94e56036",
-      "title": "【つくば市】11/19 最低8℃、乾燥、昼間はやや風がある晴れの予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2NvbXhsaTBvbEE0TFBUTUZNemhuQUtaY0tVZ3dCWXBaYU9mNmVZd3RqeVQyRDFTckh3WC1qM3NPT0Z4Vms3R05veEloUFA4ZHJmV1Jhb25uRnFoNkFwbTdVbUFtenNSRkNKOTJzcXhEcGdlblNLR3ZOZUVsbXRwZDl5SHJMTVlhR3d0aWpn?oc=5",
-      "summary": "【つくば市】11/19 最低8℃、乾燥、昼間はやや風がある晴れの予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-18T20:42:37+00:00",
-      "firstSeenAt": "2026-11-22T01:20:38.470014+00:00"
     }
   ]
 }
