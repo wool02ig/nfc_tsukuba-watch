@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T01:24:40.323308+00:00",
+  "updatedAt": "2026-12-23T10:01:44.728220+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -10,8 +10,9 @@
     },
     {
       "source": "ニュース検索：つくば市 ニュース",
-      "ok": true,
-      "count": 99
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E3%81%A4%E3%81%8F%E3%81%B0%E5%B8%82%2"
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -35,13 +36,14 @@
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E3%81%A4%E3%81%8F%E3%81%B0%E5%B8%82%2"
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
       "ok": true,
-      "count": 0
+      "count": 1
     }
   ],
   "articles": [
@@ -1286,6 +1288,18 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
+      "id": "f9f21a26998cb9c0472c",
+      "title": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsNGhLRFNXTGluNnRma0x5dnJWMTNPTWtPMlBKMGdHcTVGaG9KZkd1Q2VXNFZOSEdPWHBpY1JPR2ViaktFSlpBY2NvYzRQSXhNclhudUx3UHVvaXduc2R2aUwxd0U?oc=5",
+      "summary": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
       "id": "306273df5c70d1482eb9",
       "title": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGtoNGwxRXMyQXVFSzdSU2lPTjlXSHNHRlZtZVM3VXJPZ1dPWm5uV3M0OVB6VmtzaE1fck1fRTV0dHBtN19TUFNXdlMxbXNMQm1uSkYyaXVUa3N2UFRJOWlDbzJwanlyWFktTXlDck5fOFBQQldtVE5xRmxZRHc?oc=5",
@@ -1320,18 +1334,6 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
-    },
-    {
-      "id": "f9f21a26998cb9c0472c",
-      "title": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsNGhLRFNXTGluNnRma0x5dnJWMTNPTWtPMlBKMGdHcTVGaG9KZkd1Q2VXNFZOSEdPWHBpY1JPR2ViaktFSlpBY2NvYzRQSXhNclhudUx3UHVvaXduc2R2aUwxd0U?oc=5",
-      "summary": "【つくば市】気になる♪北海道発の焼き立て塩パン専門店「SiOKUMA BAKERY」が12/14つくばにOPENするそうですよ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
       "id": "6e35d18fc9ab76c144ed",
@@ -2562,6 +2564,18 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
+      "id": "55a02d5676e9f9d9cc24",
+      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
+      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
+    },
+    {
       "id": "131f973de6bd659fed6b",
       "title": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 - NEWSつくば",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUU9mOEFvN3VVV3l2RnE5TkhSTFVWT2M5bHlDNnpYcENHeFRyX0Q2ZVNfZHByTmlPbXdJc1QwNTFmU2NKSnpaMGlJQQ?oc=5",
@@ -2581,18 +2595,6 @@
       "category": "行政・市政",
       "areas": [],
       "source": "毎日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
-    },
-    {
-      "id": "55a02d5676e9f9d9cc24",
-      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
-      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
@@ -3798,18 +3800,6 @@
       "firstSeenAt": "2026-12-02T06:56:05.332805+00:00"
     },
     {
-      "id": "9e7664beac6a5b064949",
-      "title": "データセンター巡り協議の場 つくば市と住民、開発事業者 市長が設置方針（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qZ0ItVDRuMWtnejVvM3dYcEYtUFpzT245Y1RtSzI3LWFXc1MybGEway0yRURSVElhdUFjVXYyRF9Fekd1aUxfODNyQ1NuTWdqMnR4WF94Y2FHNHAwak1UdWI4djAxQmJDbUZtMmFDbVRvVGE0dmc2ZFo3dmdMY00?oc=5",
-      "summary": "データセンター巡り協議の場 つくば市と住民、開発事業者 市長が設置方針（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-01T08:00:00+00:00",
-      "firstSeenAt": "2026-12-01T05:48:14.536240+00:00"
-    },
-    {
       "id": "18172b6eb2ce13ac1e63",
       "title": "【つくば市】朗報♪学園の森に、イタリアンレストラン「PISOLA(ピソラ)」がオープンするようです！ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02T3BzQl9ORHdZMzM5UzJ4TzJtUlp0aDRFV0xYWlhFeW40ZXJZTnNPdjliWnVZbnNSc0c2NkplMkxkMUJqYWgyaDgtaGV5bXJOazFSRzBDdmtQNk9YSG9FLQ?oc=5",
@@ -3819,6 +3809,18 @@
         "研究学園"
       ],
       "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "firstSeenAt": "2026-12-01T05:48:14.536240+00:00"
+    },
+    {
+      "id": "9e7664beac6a5b064949",
+      "title": "データセンター巡り協議の場 つくば市と住民、開発事業者 市長が設置方針（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qZ0ItVDRuMWtnejVvM3dYcEYtUFpzT245Y1RtSzI3LWFXc1MybGEway0yRURSVElhdUFjVXYyRF9Fekd1aUxfODNyQ1NuTWdqMnR4WF94Y2FHNHAwak1UdWI4djAxQmJDbUZtMmFDbVRvVGE0dmc2ZFo3dmdMY00?oc=5",
+      "summary": "データセンター巡り協議の場 つくば市と住民、開発事業者 市長が設置方針（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-12-01T08:00:00+00:00",
       "firstSeenAt": "2026-12-01T05:48:14.536240+00:00"
@@ -4346,6 +4348,20 @@
       "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
     },
     {
+      "id": "ed9e137348e6c99014be",
+      "title": "【つくば市】嬉しすぎる…！魚べいが研究学園に帰ってきます♪ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WbnJWb0M0OExsaHc3UDZHOUxVb0wzY3Z3emVSeE05OHZrbVVybkZJaGNJb09GNlo5eHdhVlNhS3dyT0xMTkRHZl90NTBLekNGcS0xQ2dwT1JWMEI4RVozTXJOcnFwZmsyb2s2MWVoaXk?oc=5",
+      "summary": "【つくば市】嬉しすぎる…！魚べいが研究学園に帰ってきます♪ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [
+        "研究学園"
+      ],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-11-28T08:00:00+00:00",
+      "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
+    },
+    {
       "id": "42a4bf7c6411261a6291",
       "title": "つくば市 不適切事務処理で最終報告書 計9件、損害2500万円超（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13c2VudEJDc3NBNkJYN1FTc2pXTlRyYU9ub2hlREp0NUdMRW5hR3pUSlhNUDNXMWFDaDJQZVZLWUV0SnB5ckVfRU5pck15UkhBWW1iX0g3X1VZckNCWHZOZnF6bEhUbG5PR1g3QnNwaXplZkR0bGlLNmRabjRjSlU?oc=5",
@@ -4380,20 +4396,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-28T08:00:00+00:00",
       "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
-    },
-    {
-      "id": "ed9e137348e6c99014be",
-      "title": "【つくば市】嬉しすぎる…！魚べいが研究学園に帰ってきます♪ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WbnJWb0M0OExsaHc3UDZHOUxVb0wzY3Z3emVSeE05OHZrbVVybkZJaGNJb09GNlo5eHdhVlNhS3dyT0xMTkRHZl90NTBLekNGcS0xQ2dwT1JWMEI4RVozTXJOcnFwZmsyb2s2MWVoaXk?oc=5",
-      "summary": "【つくば市】嬉しすぎる…！魚べいが研究学園に帰ってきます♪ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [
-        "研究学園"
-      ],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-11-28T08:00:00+00:00",
-      "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
       "id": "5a78f157369d1c52c72a",
@@ -4928,6 +4930,18 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
+      "id": "0f9b2e078733857b864e",
+      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
+      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
       "id": "b72261c1ef4ea011ca56",
       "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
@@ -4959,18 +4973,6 @@
       "category": "行政・市政",
       "areas": [],
       "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
-      "id": "0f9b2e078733857b864e",
-      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
-      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
