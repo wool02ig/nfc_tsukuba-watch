@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T20:42:51.978234+00:00",
+  "updatedAt": "2026-12-24T01:29:07.812220+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -45,6 +45,54 @@
     }
   ],
   "articles": [
+    {
+      "id": "a5f127023716574381c0",
+      "title": "KDDIスマートモビリティ、つくば市の自動運転バスで路車協調の実証へ - LIGARE（リガーレ）",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRR2hHSGVHY2JneGVzdmR1bXh6QlBxMTZ6WEI4YkF6TnRPNGZNRDEzdW01ZHFxTDZMdVVUeXkxZ1ZWemg0Nnp0dnFUaG0?oc=5",
+      "summary": "KDDIスマートモビリティ、つくば市の自動運転バスで路車協調の実証へ LIGARE（リガーレ）",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "LIGARE（リガーレ）",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T23:32:46+00:00",
+      "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
+    },
+    {
+      "id": "7bb7db2f6404b35e56fd",
+      "title": "苦しみ 分かち合える場に 「がんカフェ」つくばの公園で週2回 2歳次男亡くした経験もとに 照井さん - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TnU4aHhWSmtSUklLbkctd2JqajdUTVpsSXRubWNLWWV2aTJlLUcxQk1vSV9USWRCN1RkTFFxMnljdWxWV0twWnB2bUp3REhiTC1V?oc=5",
+      "summary": "苦しみ 分かち合える場に 「がんカフェ」つくばの公園で週2回 2歳次男亡くした経験もとに 照井さん 東京新聞",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T22:56:33+00:00",
+      "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
+    },
+    {
+      "id": "262fc9b6d2fde106052a",
+      "title": "【つくば市】子育てを支えたい女性とサポートを必要とする女性をつなぐ「Amicuna（アミクナ）」。つくば市で「子育てを支えたい女性」の募集がスタートしたそうです。 - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Lb1FBd2xqQy1KS3B1ZkhZbjdqUUZJRnJqWkJHWGNJZDd4eG9GQnV3TUI2X0loOTBiVWQ5YmVvVW9CWWxjMjBpZlR6SVNXOHI2bnVYZWUzWUd4VjA?oc=5",
+      "summary": "【つくば市】子育てを支えたい女性とサポートを必要とする女性をつなぐ「Amicuna（アミクナ）」。つくば市で「子育てを支えたい女性」の募集がスタートしたそうです。 号外NET つくば市",
+      "category": "イベント",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T22:38:05+00:00",
+      "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
+    },
+    {
+      "id": "2af90ebbe6b2b812aa84",
+      "title": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qM0tHV2xUMDNHZlZtMlB3UFZfVldNYXJmUjZaR2ZaSEdMZXR5bnpwWXc1dXNnbWVUOG9mUDNRQUM1VGNadURkYnJWaXdsbUwzRl9GMXBrbUNLZFZFWGtWSnpOalhfVDQ5clBYQmhNSkZmTFNweFE0cGpTU0Jlem8?oc=5",
+      "summary": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T20:43:32+00:00",
+      "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
+    },
     {
       "id": "548d611d5aa4e8d742a1",
       "title": "新年の準備が進む冬の筑波山を歩く - 山と溪谷オンライン",
@@ -254,18 +302,6 @@
       "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
     },
     {
-      "id": "08cfebda73478ca7f4c4",
-      "title": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM085bk10bVFnRUt4SHZPcThyR2JrQkdQOGJrT3U0TmdYcERtdm5vVW52eVVUbENZZUFaek42YlZ6bWJJUUNIbzBKb09OejlHQm9IOFY5a055LWlJXzY1LU1iaEw3RDJRWjFTMVZYdC1USnB0SXdsS3hXQkJfTUVKbkxJYlNCMFZVbDZDOXBR?oc=5",
-      "summary": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供（みんなの経済新聞ネットワーク） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T13:05:00+00:00",
-      "firstSeenAt": "2026-12-22T10:15:11.789040+00:00"
-    },
-    {
       "id": "67c5634440b27923683d",
       "title": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVDlIXzdwNDNRaXQ5Z1FNY1doRXJzUWZlekhVZ1RCWVVkUXlYNXJqLXhEeGY5WHJjTW9QVTV2Zlk5TWY5MVl3cllrWjlfdnpBWFNlX0ZsNWFvVTA1VnZlQjhGRXZPVG1LNnBmdk9ZRmpldUZxWWFGWjR4NDBqR3c?oc=5",
@@ -276,6 +312,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-21T13:05:00+00:00",
       "firstSeenAt": "2026-12-21T22:38:25.355913+00:00"
+    },
+    {
+      "id": "08cfebda73478ca7f4c4",
+      "title": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM085bk10bVFnRUt4SHZPcThyR2JrQkdQOGJrT3U0TmdYcERtdm5vVW52eVVUbENZZUFaek42YlZ6bWJJUUNIbzBKb09OejlHQm9IOFY5a055LWlJXzY1LU1iaEw3RDJRWjFTMVZYdC1USnB0SXdsS3hXQkJfTUVKbkxJYlNCMFZVbDZDOXBR?oc=5",
+      "summary": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供（みんなの経済新聞ネットワーク） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T13:05:00+00:00",
+      "firstSeenAt": "2026-12-22T10:15:11.789040+00:00"
     },
     {
       "id": "2435bc0830e4078e139c",
@@ -1384,6 +1432,18 @@
       "firstSeenAt": "2026-12-14T00:55:44.474902+00:00"
     },
     {
+      "id": "4d849fddc613ca83d50a",
+      "title": "諏訪飛行士、つくば市訪問 - 中国新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbWl1Yk9hYUhQM1czelZkQm5kazdqVGw2Xzl6bENmYmRTaEQxWlJzZDdxZXBaTEd4YUFGT21QazQ2QjY3aElKa3ZBRXlqcFYxSjFXMGcxS3JUdw?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 中国新聞デジタル",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "中国新聞デジタル",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
       "id": "aa019421d90b6c2e39a0",
       "title": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbzAtQUJMN1hOUWRsbk1CS2p1c2hRZ211Wm15dnMxUGlJcTltc01uWTdwOERUWVZKVkpvV3lIbkJoSHJFUlEtaHVqeEZlQklBNkRwUExBR3l0c3JyM2tIUUliVnI0bmp5U1ZGS3BXQ1p3NnhHQnJBOTNJNUdsOUk?oc=5",
@@ -1585,18 +1645,6 @@
       "source": "日本海新聞",
       "sourceType": "news",
       "publishedAt": "2026-12-14T02:31:07+00:00",
-      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
-      "id": "4d849fddc613ca83d50a",
-      "title": "諏訪飛行士、つくば市訪問 - 中国新聞デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbWl1Yk9hYUhQM1czelZkQm5kazdqVGw2Xzl6bENmYmRTaEQxWlJzZDdxZXBaTEd4YUFGT21QazQ2QjY3aElKa3ZBRXlqcFYxSjFXMGcxS3JUdw?oc=5",
-      "summary": "諏訪飛行士、つくば市訪問 中国新聞デジタル",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "中国新聞デジタル",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T02:31:03+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
@@ -2624,18 +2672,6 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
-      "id": "131f973de6bd659fed6b",
-      "title": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUU9mOEFvN3VVV3l2RnE5TkhSTFVWT2M5bHlDNnpYcENHeFRyX0Q2ZVNfZHByTmlPbXdJc1QwNTFmU2NKSnpaMGlJQQ?oc=5",
-      "summary": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 NEWSつくば",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
-    },
-    {
       "id": "55a02d5676e9f9d9cc24",
       "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
@@ -2643,6 +2679,18 @@
       "category": "店舗・グルメ",
       "areas": [],
       "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
+    },
+    {
+      "id": "131f973de6bd659fed6b",
+      "title": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUU9mOEFvN3VVV3l2RnE5TkhSTFVWT2M5bHlDNnpYcENHeFRyX0Q2ZVNfZHByTmlPbXdJc1QwNTFmU2NKSnpaMGlJQQ?oc=5",
+      "summary": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NEWSつくば",
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
@@ -6090,54 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-19T23:26:27+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "0d549f5b503b16971c4c",
-      "title": "茨城県議選 選挙区別の事前審査出席陣営数一覧 計97陣営、最多はつくば市区の10陣営（産経新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KU29fbDZDb1p0M3BncXZWRlJPRUJWSVVNS3ZITGVHYVhYQk5TUXFCOTVEZjMyNGZjQk1XcDhMbXBXcFI3LU1XTjJkeXZmWEduYWM0WXgwaUVMU2RfSFFfNmNaWHdmeU9MbmQxMGNqUUxycXFhT1JXeDJCYVlNQjA?oc=5",
-      "summary": "茨城県議選 選挙区別の事前審査出席陣営数一覧 計97陣営、最多はつくば市区の10陣営（産経新聞） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T11:55:40+00:00",
-      "firstSeenAt": "2026-11-19T16:14:20.631459+00:00"
-    },
-    {
-      "id": "1b8e5137fe5857292925",
-      "title": "茨城県議選 選挙区別の事前審査出席陣営数一覧 計97陣営、最多はつくば市区の10陣営 (産経新聞) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEJJMUFDTzgxYXJOVVNxcE83MG8zdUhGbGVNQXdHamJnX3dOWjJ1TDhjSnFjLVByNFQyYXA4N2FlVHk2QjRIOTNSRkRKVzI4cXU2V25TdDJ0Z3lJVkF6dXBUWVVQX2N1MEd2TV8yM1cwYURZRkNVb1R2TzJVbWg4Uks4Zl9yVEgzNWlLNkVB?oc=5",
-      "summary": "茨城県議選 選挙区別の事前審査出席陣営数一覧 計97陣営、最多はつくば市区の10陣営 (産経新聞) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T11:55:40+00:00",
-      "firstSeenAt": "2026-11-22T01:20:38.470014+00:00"
-    },
-    {
-      "id": "6e5a9174589a81acbe4c",
-      "title": "茨城県議選 選挙区別の事前審査出席陣営数一覧 計97陣営、最多はつくば市区の10陣営 - 産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX012TkhuNVBBSHQyMWVvWkVkWlZrTWFhendmNkhPbFZxMkNXQThqbUt0WFl2YlN1b1JwUDVfOHI2Yy04c0cyLTJzZ1BGazFNeXBXR1EzVE9qQ1M5Zld2X1FudFViN0hGWEpyYWFSWlhlTGhKbEFuVENCRVg3MUJTbkxfVlhqOTZ3QjdQYw?oc=5",
-      "summary": "茨城県議選 選挙区別の事前審査出席陣営数一覧 計97陣営、最多はつくば市区の10陣営 産経ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "産経ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T11:50:08+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "650543fd4d13e3e3dae3",
-      "title": "研究者カード手に入れて 産総研、21日「特別公開」 茨城・つくば [茨城県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ISjg0NkMtVUR0bFNfUU5CekFqeW8ySjFfM05oMkVZLUt3QnJZY3g2eXplbVI1QTF2b3RnWHoxVkw5T3ZBTDZCX0VNRmtSdDR5LWlPZWNFNENvNUMyUndqNDNBekxid2c?oc=5",
-      "summary": "研究者カード手に入れて 産総研、21日「特別公開」 茨城・つくば [茨城県] 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T08:00:00+00:00",
-      "firstSeenAt": "2026-11-19T10:19:36.877271+00:00"
     }
   ]
 }
