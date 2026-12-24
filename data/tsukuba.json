@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:24:48.642486+00:00",
+  "updatedAt": "2026-12-24T20:39:51.083375+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 94
+      "count": 93
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -45,6 +45,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "77ae66c58a094d5979cd",
+      "title": "茨城 つくば ひき逃げなど疑いで逮捕の男性 不起訴 - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mVE8waG8taXJINE1RSVE2NmtRMmY5QzI4ZmdzZjVwQkw3Y1dTQUJlTm85S0VVb2RMc2ZrWlZRc19GU2M4ZE5HYjVSZjFac1Jyak5IZDh1eXYxWlZXQnNz?oc=5",
+      "summary": "茨城 つくば ひき逃げなど疑いで逮捕の男性 不起訴 NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T11:21:00+00:00",
+      "firstSeenAt": "2026-12-24T20:39:51.083375+00:00"
+    },
+    {
+      "id": "8d964e09e4e68c76e70d",
+      "title": "茨城 つくば殺人未遂事件の被告 窃盗などの疑いは不起訴 - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBELTlZUXFMMmMyWEt2b1BsVkdWMEVFZVlubUxCajhFWXBzelhZUDRZLThzNGRCNzRZbXVtN2JLejNNZjA1c0tlUEhWNzJrajlhY0VyUXZiZV8ybWd2LVRN?oc=5",
+      "summary": "茨城 つくば殺人未遂事件の被告 窃盗などの疑いは不起訴 NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T10:27:06+00:00",
+      "firstSeenAt": "2026-12-24T20:39:51.083375+00:00"
+    },
     {
       "id": "7a42614470ba02e850a4",
       "title": "茨城 つくば ひき逃げなどの疑いで逮捕の男性 不起訴 - NHKニュース",
@@ -326,18 +350,6 @@
       "firstSeenAt": "2026-12-21T22:38:25.355913+00:00"
     },
     {
-      "id": "2a296c85e2e37496d8df",
-      "title": "つくば市の自動運転バスで「路車協調」の実証を開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ekVKYWRBakhTUkdLMGJIdHlrVGNJdkwwQy0ydWJuaGZFbHYyVE1yMUo3Tzk4YlFvQlp4TU9JNEcwWVV6Zm5OcDF5eDFnWlNmOUJqRjhPTUdCZFY1N25uYTdNWGhjZUxSTnhn?oc=5",
-      "summary": "つくば市の自動運転バスで「路車協調」の実証を開始 PR TIMES",
-      "category": "交通・生活",
-      "areas": [],
-      "source": "PR TIMES",
-      "sourceType": "news",
-      "publishedAt": "2026-12-21T15:17:34+00:00",
-      "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
-    },
-    {
       "id": "fd3c2e611126d50cb4b1",
       "title": "常磐線上野～土浦間で「酒列車」運行 「霧筑波」など地酒7種提供 - つくば経済新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tT01lcWRkQTRfNjMzRDNtazFVSGNnVE10TGU3czZ3cGIydUg3LUJ0eWM2RU5ldmFXZGVVMS1MV1BkU1gyclA3ejZKdVczUWpycXc?oc=5",
@@ -492,6 +504,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-21T06:38:51+00:00",
       "firstSeenAt": "2026-12-21T10:36:21.401366+00:00"
+    },
+    {
+      "id": "2a296c85e2e37496d8df",
+      "title": "つくば市の自動運転バスで「路車協調」の実証を開始 | KDDIスマートモビリティ株式会社のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ekVKYWRBakhTUkdLMGJIdHlrVGNJdkwwQy0ydWJuaGZFbHYyVE1yMUo3Tzk4YlFvQlp4TU9JNEcwWVV6Zm5OcDF5eDFnWlNmOUJqRjhPTUdCZFY1N25uYTdNWGhjZUxSTnhn?oc=5",
+      "summary": "つくば市の自動運転バスで「路車協調」の実証を開始 | KDDIスマートモビリティ株式会社のプレスリリース PR TIMES",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "PR TIMES",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T05:00:01+00:00",
+      "firstSeenAt": "2026-12-22T20:51:55.043822+00:00"
     },
     {
       "id": "069292982e586987f60d",
@@ -5086,18 +5110,6 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
-      "id": "b72261c1ef4ea011ca56",
-      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
-      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
       "id": "0f9b2e078733857b864e",
       "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
@@ -5105,6 +5117,18 @@
       "category": "店舗・グルメ",
       "areas": [],
       "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "b72261c1ef4ea011ca56",
+      "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
+      "summary": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も 朝日新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "朝日新聞",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
@@ -6114,30 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-20T01:42:30+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "35216ec96a8aed9552f6",
-      "title": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる（オーヴォ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzZ2hTall0NlFtdjVCSDB4aHU0bTRjLUVXY3l2SW5yWnBYemZUSmNXWDJwdTNwa1FoSU04WHRSSWZkb1A0Vy0tODlGb3hoUjVhOFBZYnFpVC04czVubjUyVlN6cWoyZ3dEWXlxeklOaUFFbDc5a2xzUndvUGxXd0E?oc=5",
-      "summary": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる（オーヴォ） Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T01:01:34+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "80c1f167ef373ea99887",
-      "title": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51Y2pZcEotSWdrcmhRUVlKTGY4RDktcldiejlybTVYNHVqYzd4VUZaMUo5NHY0V2JWcFE2aHJpaS1qc3VwdndsbnI4THlvQ1pLMEg2RW1tVkVlMkNSd1E?oc=5",
-      "summary": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる Infoseek",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Infoseek",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T01:01:34+00:00",
-      "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
     }
   ]
 }
