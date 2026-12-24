@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:29:07.812220+00:00",
+  "updatedAt": "2026-12-24T10:24:48.642486+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,17 +11,17 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 96
+      "count": 94
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 14
+      "count": 13
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -46,6 +46,30 @@
   ],
   "articles": [
     {
+      "id": "7a42614470ba02e850a4",
+      "title": "茨城 つくば ひき逃げなどの疑いで逮捕の男性 不起訴 - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uS2xnQ3hsWTdxb2FLdmlRa3JZX0VWM0l3RTI0VVlwOWlUT1k1VmN1d2xHUmJvb0NBWkN0cWJ1M0tNM1pFTDZHUmxVY01ETTZodkFaRGNwYWxXVktrMHZV?oc=5",
+      "summary": "茨城 つくば ひき逃げなどの疑いで逮捕の男性 不起訴 NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T07:26:11+00:00",
+      "firstSeenAt": "2026-12-24T10:24:48.642486+00:00"
+    },
+    {
+      "id": "7f3c83d38b4843960e3e",
+      "title": "「泥だらけの道を通った」 筑波大病院50年 元院長振り返る | 社会 | ニュース一覧 - LuckyFM茨城放送",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jZm80dTJEbE0tRGZhalpDY1dscnpscjc5aTBfdTlOUzV0OWM0c1VxWkhaeWlEekVZeWtDdVpMd3V6UWIxZVJpUDZMai1IY3ZxMHl4OHdn?oc=5",
+      "summary": "「泥だらけの道を通った」 筑波大病院50年 元院長振り返る | 社会 | ニュース一覧 LuckyFM茨城放送",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "LuckyFM茨城放送",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T05:07:15+00:00",
+      "firstSeenAt": "2026-12-24T10:24:48.642486+00:00"
+    },
+    {
       "id": "a5f127023716574381c0",
       "title": "KDDIスマートモビリティ、つくば市の自動運転バスで路車協調の実証へ - LIGARE（リガーレ）",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRR2hHSGVHY2JneGVzdmR1bXh6QlBxMTZ6WEI4YkF6TnRPNGZNRDEzdW01ZHFxTDZMdVVUeXkxZ1ZWemg0Nnp0dnFUaG0?oc=5",
@@ -54,7 +78,7 @@
       "areas": [],
       "source": "LIGARE（リガーレ）",
       "sourceType": "news",
-      "publishedAt": "2026-12-23T23:32:46+00:00",
+      "publishedAt": "2026-12-23T23:33:03+00:00",
       "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
     },
     {
@@ -92,6 +116,30 @@
       "sourceType": "news",
       "publishedAt": "2026-12-23T20:43:32+00:00",
       "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
+    },
+    {
+      "id": "95238ea0024480cb6fed",
+      "title": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR2JvbXM5Q2p1TkJOVWZQOEJJZ2lBUDZFYVRXTmxlZm16a09CNlFrR0RSTkRtOE9GVzZNQ1dnYXprVHhHbTJTSk04ZktyZm5UNEw2UzJKaXJHRHhGWWpoTXVlY2Naa1FKVXMtSUNnaDZuenh3MTBrSXBBVE9EUEZWRzZMd3BLalZCTlVtZmt3?oc=5",
+      "summary": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T20:43:32+00:00",
+      "firstSeenAt": "2026-12-24T10:24:48.642486+00:00"
+    },
+    {
+      "id": "7459c6b3f354b0cd1f48",
+      "title": "「つくばは自分の古里」 宇宙飛行士・諏訪さん 市を表敬訪問 ／茨城 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10TGlxRXRCV2JycW9rSVBXN3NrU0JvQUNyeUpaLVFqS3l6XzhjSFN2QUZqRkVEZjM1SExQYldTZ0VNLW1SR0k1Y2JSdTd0TkEtWFNzVmpsU1BBeWY3b2Z3cVYyR0syLWxv?oc=5",
+      "summary": "「つくばは自分の古里」 宇宙飛行士・諏訪さん 市を表敬訪問 ／茨城 毎日新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "毎日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T20:00:39+00:00",
+      "firstSeenAt": "2026-12-24T10:24:48.642486+00:00"
     },
     {
       "id": "548d611d5aa4e8d742a1",
@@ -2370,18 +2418,6 @@
       "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
     },
     {
-      "id": "f5a07405e1e81eee8811",
-      "title": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbTd2d0JsQmtxUHVuSGxlSDJMaXktbFVBdmFtTXBGUjBGZWxEUjU3cS01VlV5NlljeTBYdG1IUWgxTVlDajRXM0dCYjk2VkluOEdtaUxaSVFlaW1HWUtJY3BOcm1qdXdBTk5FVVpwa0U3M1lnNWZmdlI0TG1UZjg?oc=5",
-      "summary": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市（朝日新聞） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-09T08:00:00+00:00",
-      "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
-    },
-    {
       "id": "8059f355519c621ccf2b",
       "title": "つくばDC計画 2、3棟目電力規模は計150メガワット 市、住民団体・事業者と3者協議会を設置方針 - 東京新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Mcl9tN0hSZzlOZkdELW1HUWRkeWhaUkxhLVdPVl9ERDdMWmtyUWFJaHY1WmE2SlZELTZQb1k2YzNWR2FhNlpoVms5SW9OX1k1Y284?oc=5",
@@ -2389,6 +2425,18 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
+    },
+    {
+      "id": "f5a07405e1e81eee8811",
+      "title": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbTd2d0JsQmtxUHVuSGxlSDJMaXktbFVBdmFtTXBGUjBGZWxEUjU3cS01VlV5NlljeTBYdG1IUWgxTVlDajRXM0dCYjk2VkluOEdtaUxaSVFlaW1HWUtJY3BOcm1qdXdBTk5FVVpwa0U3M1lnNWZmdlI0TG1UZjg?oc=5",
+      "summary": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市（朝日新聞） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
@@ -2672,18 +2720,6 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
-      "id": "55a02d5676e9f9d9cc24",
-      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
-      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
-    },
-    {
       "id": "131f973de6bd659fed6b",
       "title": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 - NEWSつくば",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUU9mOEFvN3VVV3l2RnE5TkhSTFVWT2M5bHlDNnpYcENHeFRyX0Q2ZVNfZHByTmlPbXdJc1QwNTFmU2NKSnpaMGlJQQ?oc=5",
@@ -2691,6 +2727,18 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
+    },
+    {
+      "id": "55a02d5676e9f9d9cc24",
+      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
+      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
@@ -5038,18 +5086,6 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
-      "id": "0f9b2e078733857b864e",
-      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
-      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
       "id": "b72261c1ef4ea011ca56",
       "title": "つくばのデータセンター計画で市民説明会 業者側が回答控える場面も - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SjJSdkhwQlBjYkpoOG1UNFk4T2VHUzZKUWRvNURacjVobFJnSl82WnRLd05rMjVxMmFGeE16VWdGeVBWaVRVYXBxdnJsN2RBUjdWeU5qa295Si1PRXZNeXpwdFhlNVE?oc=5",
@@ -5057,6 +5093,18 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
+    },
+    {
+      "id": "0f9b2e078733857b864e",
+      "title": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acnZydGtLcUFSWGpYelJLdEpyaFN1ZUZjV3RLbVJRMUhSY08ydVNWdmJiRktISXIxQk10enBMTTJ6YVJKcWQzNVJMU2docExkR0VPTVdmYjFWMGs4RzB5Qk9XVjhSeG1jTHcwdmpB?oc=5",
+      "summary": "【つくば市】嬉しい♪人気ラーメン店「喜元門」が北条にもオープンするみたいです！ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-11-26T08:00:00+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
@@ -6090,54 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-20T01:01:34+00:00",
       "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
-    },
-    {
-      "id": "f8dc476c4a35ca6d7776",
-      "title": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる - 株式会社共同通信社",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nN2pySmw0QTRBbmYwNW5CTWVKNWdVRTFFTV9ycmRsNWxtT0pzWkp0bUZCckxXWDRUblJGam81WF9GTlZTMkcwLWIyQWkzQnVqNkFzYmstOGl3anNf?oc=5",
-      "summary": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる 株式会社共同通信社",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "株式会社共同通信社",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T01:01:00+00:00",
-      "firstSeenAt": "2026-11-22T11:26:32.259471+00:00"
-    },
-    {
-      "id": "1bedaf01e3922731fced",
-      "title": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEJSUWQ1QV83MFZucm1jeXc2WF9PWWpyazV0NGtjUTVDWUcxSkFwNTJ5QXU4MDJXWExWLUtQblduUXpReDhwYTFTdllpMkJlaWYtbFU4cXd2c0pmZEFmejYzSHRBbm1NTkVLdjBoX21MeWxiS0h6bThiQmpRaG5EUzZvMGVQUk9CMUwwZlVieDAtVGR2M29UTUR0OGdQQnFITkF0TEpnejVNdkNISERDYUtvdXBKdWg0bldna0VZYVJvRjTSAXNBVV95cUxNcjVGUnpOa2lZdnd2VUw5dEVBbmhYazlLaVV2Q0dzbjdPSTVad2ZMYV9RQ0hhcDUzQUxZOWJIMHJfenJaQjJZb0Fsc1Bsb2xGV28zcGd0OGU2YXJnVXR1cEM2RUlhYi1aT2xrLWhKNXI0cWQ0?oc=5",
-      "summary": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる ｄメニューニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "ｄメニューニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T01:01:00+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "5cf6c9eeb91170cabf8a",
-      "title": "DV当事者の住所 つくば市が漏らす 相手方に郵送、転居費払う - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hZTVGbUhwUnlMMVlVOHYxOW9MeEZzVkdFeTJvMEU3VEQ1aF9yVUVDSHdNZlcwLXc0a2l5eTBjREFQSHB6a1dOXzQ0b0RZaEZqbnF4ZTVWS1V1NldNcWtmOVg3S2lIMENaR1hNTElmYlJydjjSAXhBVV95cUxQc2V1alA1S0VleVUwVnBrTnFTR2tkdVRYbEsxdHpLMjlteWc0UjRpLUstSUxwaFZ5MFJZZDd3TFdMaU1Ddk1kUG96Rm1CRzRvZEVYTmVDNkJJRDdLSk1wSEJVZmxVYVN5UUQ5bEJIS2N6WjlUQWtlWWY?oc=5",
-      "summary": "DV当事者の住所 つくば市が漏らす 相手方に郵送、転居費払う ｄメニューニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ｄメニューニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T23:27:00+00:00",
-      "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
-    },
-    {
-      "id": "11b77c2e090a540edced",
-      "title": "1985年・つくば科学万博の連節バス、あす復活 牛久市制40年記念イベント ひたち野うしく駅発着 - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JYjhsMldnamVLRm9USURmbzdncHFpVWFFSW5jeF9JYUJRcmJpeTRXTDF2S1JJZWZ2b3I2NmwzYmVZLVZOOV9Bdjd6NDVmcGJ2Q2s4?oc=5",
-      "summary": "1985年・つくば科学万博の連節バス、あす復活 牛久市制40年記念イベント ひたち野うしく駅発着 東京新聞",
-      "category": "交通・生活",
-      "areas": [],
-      "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-19T23:26:27+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     }
   ]
 }
