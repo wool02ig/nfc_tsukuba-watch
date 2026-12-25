@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T01:21:00.537991+00:00",
+  "updatedAt": "2026-12-25T10:34:57.177155+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,17 +11,17 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 95
+      "count": 93
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 13
+      "count": 11
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -36,7 +36,7 @@
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
@@ -45,6 +45,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "8b8b6143b314f9c40250",
+      "title": "血圧計2台を寄贈 筑波交流センターに設置 つくば山水亭 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8weVRIQnA3eFBfNXhZeDJYOW5BTEFjMmc5MlNQdHBTMG15eGJ0cWtuNzU4YU1aLWNZV19wY1Y3OF9hSXRsa0FtSnpnNA?oc=5",
+      "summary": "血圧計2台を寄贈 筑波交流センターに設置 つくば山水亭 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T05:30:26+00:00",
+      "firstSeenAt": "2026-12-25T10:34:57.177155+00:00"
+    },
+    {
+      "id": "ff3873d99887c491526f",
+      "title": "つくばエクスプレス（TX）延伸はどうなる？臨海地下鉄と一体整備は？まずは6両→8両化が進み、その後に延伸の動きか - 健美家",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Hd0RCZnVQeS1FQzNNR3A4eEJqR0M3blducms4LWt5ZVVNd2pJUHZFZWxkS2J0enRQVVNhZ3ZxZF9QLUl5cHhnNVA0WjJ3OHFQd09SeWNfano3Z0JIbWl4WkhDQi1GVXc?oc=5",
+      "summary": "つくばエクスプレス（TX）延伸はどうなる？臨海地下鉄と一体整備は？まずは6両→8両化が進み、その後に延伸の動きか 健美家",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "健美家",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T03:09:11+00:00",
+      "firstSeenAt": "2026-12-25T10:34:57.177155+00:00"
+    },
     {
       "id": "677a28b50b07c98f01c1",
       "title": "【つくば市】年末年始の営業時間は？ショッピングモールの休業日・短縮営業まとめ - 号外NET つくば市",
@@ -78,8 +102,20 @@
       "areas": [],
       "source": "Yahoo!ニュース",
       "sourceType": "news",
-      "publishedAt": "2026-12-24T22:01:03+00:00",
+      "publishedAt": "2026-12-24T21:59:00+00:00",
       "firstSeenAt": "2026-12-25T01:21:00.537991+00:00"
+    },
+    {
+      "id": "cf4794a3d0439f03c154",
+      "title": "【つくば市】12/25 最高7℃、冷え込み、朝から夕方は雨の予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTlEemhYRkFXSXRNazJRMV9uMElJcHo3cE5zbDR3MzN5dWxMUF9PUUtmLWhhd3M5VkRRVFpsajhmQURRX2NGdW5wXzFTTzR1TjBUdlZENFQ3U3FtM1NRN2xiVlF3dVE1aGMyOHZlT1pfdVRldzZFZlpHNVZGbGlsakhfYlpnVTdTQnFaRjBB?oc=5",
+      "summary": "【つくば市】12/25 最高7℃、冷え込み、朝から夕方は雨の予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T20:42:01+00:00",
+      "firstSeenAt": "2026-12-25T10:34:57.177155+00:00"
     },
     {
       "id": "77ae66c58a094d5979cd",
@@ -122,11 +158,11 @@
       "title": "茨城 つくば ひき逃げなどの疑いで逮捕の男性 不起訴 - NHKニュース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uS2xnQ3hsWTdxb2FLdmlRa3JZX0VWM0l3RTI0VVlwOWlUT1k1VmN1d2xHUmJvb0NBWkN0cWJ1M0tNM1pFTDZHUmxVY01ETTZodkFaRGNwYWxXVktrMHZV?oc=5",
       "summary": "茨城 つくば ひき逃げなどの疑いで逮捕の男性 不起訴 NHKニュース",
-      "category": "地域ニュース",
+      "category": "防災・安全",
       "areas": [],
       "source": "NHKニュース",
       "sourceType": "news",
-      "publishedAt": "2026-12-24T07:26:11+00:00",
+      "publishedAt": "2026-12-24T07:26:00+00:00",
       "firstSeenAt": "2026-12-24T10:24:48.642486+00:00"
     },
     {
@@ -6099,42 +6135,6 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "01fa20bb4c6cf1f53913",
-      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SUnExeE5kVkVZb1I1QldaX3UtRVprcmNQRWRNVkFsT2lXTjlaanA2OGJ6WDNjZ0k2WFFTXzRYMlZvdm8zSmVJYnc3Ri16MW4xWmZpVzRaZVBJbU10NmR1Q3NMMlRjQlU?oc=5",
-      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 [茨城県] 朝日新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
-    },
-    {
-      "id": "a9ad660b589e7a017e27",
-      "title": "つくば市内企業の海外進出 具体的な伴走支援が本格始動 | 社会 | ニュース一覧 - LuckyFM茨城放送",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QVHQyVEpacEZpRzd3X18tbFdGOUlDdG4wbmVRTEZEVGRqVGRDMFFWYjEyb3lnN3lHMWg3dnlSSlY5M3dzUjB3T2FwVFVDS3FXcmY1Y1JB?oc=5",
-      "summary": "つくば市内企業の海外進出 具体的な伴走支援が本格始動 | 社会 | ニュース一覧 LuckyFM茨城放送",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "LuckyFM茨城放送",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "43932ff2b8b8cbd12f75",
-      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTX2FrYVhfYmxfajg1V1hsUHBDTzFtZmRfSFhpX1A5STBBN0ZpV2FWZGp2RVN2MGM5QzJLTDdIMnJUd3ppT3lKV19lUWtxZm9PTzA4UkxGUzJnOXJKMVlVUWFFS1QzZEp0LUl4MHhuVUVGVkloUW9CV0ZEV3JUSWc?oc=5",
-      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市（朝日新聞） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-20T08:00:00+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
