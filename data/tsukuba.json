@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T20:39:51.083375+00:00",
+  "updatedAt": "2026-12-25T01:21:00.537991+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 93
+      "count": 95
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -46,6 +46,42 @@
   ],
   "articles": [
     {
+      "id": "677a28b50b07c98f01c1",
+      "title": "【つくば市】年末年始の営業時間は？ショッピングモールの休業日・短縮営業まとめ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5leWVTTzRXV29wX3JYOTlVVXpZMEJ4ZWZYUG1EZU92M3ZvVHVCYVhHSnhzcDl0dDV3ay0wSDNXMDVaZGFwaUpZNmRDYWExV0pqcTdORmh5aFhCQ3U4cnVxQ21XQnctRnZOUlZVVnBTSUZwYjRMa2kw?oc=5",
+      "summary": "【つくば市】年末年始の営業時間は？ショッピングモールの休業日・短縮営業まとめ 号外NET つくば市",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T22:38:16+00:00",
+      "firstSeenAt": "2026-12-25T01:21:00.537991+00:00"
+    },
+    {
+      "id": "00b517c0f100b3ea1b7d",
+      "title": "自動運転バスの「路車協調」実証、つくば市で2027年1月開始…路側カメラが自転車を先回り検知 - レスポンス（Response.jp）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Yd3pqbzdsUUNXNTVzLXM2a2ZXV3NNaXMwWjJuay1SZlNNZzNjNnExOGk1aXZjcFY3c0RMbzBHZHE3eXJFbEd6aURVeW1KMzk4ZGY2MUZMdVZIWjQxWTFj?oc=5",
+      "summary": "自動運転バスの「路車協調」実証、つくば市で2027年1月開始…路側カメラが自転車を先回り検知 レスポンス（Response.jp）",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "レスポンス（Response.jp）",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T22:30:03+00:00",
+      "firstSeenAt": "2026-12-25T01:21:00.537991+00:00"
+    },
+    {
+      "id": "8fb4fd8de3ccaaa4604b",
+      "title": "過去最多 7選手がプロへ 筑波大蹴球部（NEWSつくば） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwWHkwVHdmRDNNaElIOVlyLWNQRzl0YUxsOHFYNDlVSTZRb0xZUUxuVFBBYUczLXRrNjY4SGl6VXRPdmZELTYzY2VGRjhYT1o2blVEbHRZalBrUGIyMnpIR3ZqNVNFbnBWcjVQZEFRdl9jd0xXX2c0M3pPLUNTaUk?oc=5",
+      "summary": "過去最多 7選手がプロへ 筑波大蹴球部（NEWSつくば） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T22:01:03+00:00",
+      "firstSeenAt": "2026-12-25T01:21:00.537991+00:00"
+    },
+    {
       "id": "77ae66c58a094d5979cd",
       "title": "茨城 つくば ひき逃げなど疑いで逮捕の男性 不起訴 - NHKニュース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mVE8waG8taXJINE1RSVE2NmtRMmY5QzI4ZmdzZjVwQkw3Y1dTQUJlTm85S0VVb2RMc2ZrWlZRc19GU2M4ZE5HYjVSZjFac1Jyak5IZDh1eXYxWlZXQnNz?oc=5",
@@ -66,8 +102,20 @@
       "areas": [],
       "source": "NHKニュース",
       "sourceType": "news",
-      "publishedAt": "2026-12-24T10:27:06+00:00",
+      "publishedAt": "2026-12-24T10:27:00+00:00",
       "firstSeenAt": "2026-12-24T20:39:51.083375+00:00"
+    },
+    {
+      "id": "c12e75bf011b382f8adc",
+      "title": "茨城県警初の取り組み 筑波大や東大の教授らがアドバイザーに - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yX2NGZE1QVmNYdHA2Y2syUDVIYndHSDRiSll4R0ZFR0hqeURFNlJudDRVaWE2UzBBZm5fSTI4ME9nQl80eElLdDJJQzlLbmQ2MkR1dGRDYTA2Tmx5akt3?oc=5",
+      "summary": "茨城県警初の取り組み 筑波大や東大の教授らがアドバイザーに NHKニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NHKニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T07:43:00+00:00",
+      "firstSeenAt": "2026-12-25T01:21:00.537991+00:00"
     },
     {
       "id": "7a42614470ba02e850a4",
@@ -243,9 +291,9 @@
     },
     {
       "id": "aaaf931ccc7f7f1f9381",
-      "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 - 朝日新聞",
+      "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 [茨城県] - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MEs4M1g0SkRaRUFQTl9lZ0tYdFRxVUpoNDJCalk0dEZLRWZPVGswa2c1eW9DOFJsN3plU2RBNm0yZllkbU5VUG00dnZITXhJSVJiUGZEeVpuQ2hHbG9mdzAtZC1HYUk?oc=5",
-      "summary": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 朝日新聞",
+      "summary": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 [茨城県] 朝日新聞",
       "category": "交通・生活",
       "areas": [],
       "source": "朝日新聞",
@@ -432,6 +480,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-21T11:09:03+00:00",
       "firstSeenAt": "2026-12-21T22:38:25.355913+00:00"
+    },
+    {
+      "id": "938d894545e4190008c0",
+      "title": "KDDIスマートモビリティなど、つくば市の自動運転バスで路車協調実証 - 財経新聞",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RaVFpcF85cmFXdWlHZFBfUVJuWGhJS01jeGx3WENtUXhwczFmYy1FcnJ6RXBaZklncEc0VFRINHV2bmVhVEpGOS1JU1N2LXpMMHFNRm0tSndfY3lMWF85LVFjWdIBaEFVX3lxTE9ZaUtYdmt6WExtRHVlVmUwaGJjWUl0ZnVYUU40RXBIVjViN1FZNm4wRE1nX2lJTjBhNDZ4STZwT3dZUDlQa081WFdTVFMzazFjRkJZSlcwSnJWSWl6MjhCRWVGX01uaE90?oc=5",
+      "summary": "KDDIスマートモビリティなど、つくば市の自動運転バスで路車協調実証 財経新聞",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "財経新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-21T10:49:03+00:00",
+      "firstSeenAt": "2026-12-25T01:21:00.537991+00:00"
     },
     {
       "id": "3ae257e01b95b0896626",
@@ -6077,66 +6137,6 @@
       "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "9b5c633c2273848fe6a5",
-      "title": "「科学の芽」賞、小中高15件に 筑波大（時事通信） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9idUdmM1VUeWg1YUU0ZzNQYnFHT1B2aTVtemtkUnpRNnBCN0d6aU44Y0FwVlNhYkhQNkxDSkxleWozU2FBb0FldXFLTGNEbGxOb0NPVWU2LUhkbDltMXlYNFhCNkJ3Z3V0aWN1MUo3ekQyVVRMSXdMMXF5ekl2cFk?oc=5",
-      "summary": "「科学の芽」賞、小中高15件に 筑波大（時事通信） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T07:44:04+00:00",
-      "firstSeenAt": "2026-11-22T11:26:32.259471+00:00"
-    },
-    {
-      "id": "2cf276db5f5bd23dc99f",
-      "title": "「科学の芽」賞、小中高１５件に＝筑波大 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHVkV4aEgwUEJZTnkxRkhWRHJDLUtPUUVLcV9vbzNOSE1uc2N6VFNJX0RyTEgzelYwTkxtTUx5aVRBOHZsNUdGbnlZU21jeTFRZmVTZktpSndLNk04N0NjNl9XWmFBQdIBa0FVX3lxTE9oRnF6d2QxSllVWUFaYW5KdnB3VGY3T2lEWTVzWHNDRm1FNDc2Z3ZLUFh5azRIVFBqUlRRR3VUTHFHT2FkRmNpZUt3SE95ZDlJeDdkRnMyRWxPUzB6SExtSTk2Q1lPV3RYcWg4?oc=5",
-      "summary": "「科学の芽」賞、小中高１５件に＝筑波大 Infoseek",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Infoseek",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T07:43:27+00:00",
-      "firstSeenAt": "2026-11-21T11:03:32.995177+00:00"
-    },
-    {
-      "id": "f3e99460cb8ee77729a6",
-      "title": "「科学の芽」賞、小中高１５件に＝筑波大 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FR1MzY3lQV05hbWh0bHI2Y3JBcFBOVWJjV3pRNm1KUlhhOUp4cVNxTFg2cVpJWjFkVXV1UHp1WjdLQjZucFZ5T3U1VHQwNTU3WG5KTjFhcHFNNUlaLUZQeVI4N3FvZVJYNU9BSUdZeFdjVFdlLXF1RHpB0gF_QVVfeXFMTU9ycmo3QUJVQzlWRExjVHZUVjhrUDNvS3Z1bDFqSTNYUVlCQ01EY3hDQUdGR0FGblN5SEF2aHhtV29rS19yaWRZRnlKT0wtUEo4T3pvandPVjFGOUJ0b0dBV0huMGZhZURUSDdIWWVqWDFwSEVpZmI4VWhhdTI2UQ?oc=5",
-      "summary": "「科学の芽」賞、小中高１５件に＝筑波大 ｄメニューニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ｄメニューニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T07:43:00+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "00ec7c3f80bb8c4bf236",
-      "title": "認知症2学会合同大会 つくばで開催 新薬の登場と地域の支え合いが焦点に | 社会 | ニュース一覧 - LuckyFM茨城放送",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oMkZzUml3eWZYSWROdHp2a0dpMFRnd1BCV2dwaFhPX1hzaUZzcG14V3ZQWG10cVk0bDJpRkF6WlhIbGZUcTNHeTBqRmQwWFJZWEpDdVhn?oc=5",
-      "summary": "認知症2学会合同大会 つくばで開催 新薬の登場と地域の支え合いが焦点に | 社会 | ニュース一覧 LuckyFM茨城放送",
-      "category": "イベント",
-      "areas": [],
-      "source": "LuckyFM茨城放送",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T06:35:36+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "3b6f2bb3163edae7d89d",
-      "title": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる - 千葉テレビ放送株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSTBLX1V0QkZUOHFWaTdEaURqc3JMMjJBNW9sdGVKSGVvZmpmRVYxanZkYllvOXpiYVhUaGxwUlFhX18tMHpNcGkzQjBmWVB1b1dUX1plWFNlbk1EVEo4?oc=5",
-      "summary": "アートをまとった防災水栓―盛岡市の試み ヘラルボニー、品川区・つくば市・世田谷区へ広がる 千葉テレビ放送株式会社",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "千葉テレビ放送株式会社",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T01:42:30+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     }
   ]
