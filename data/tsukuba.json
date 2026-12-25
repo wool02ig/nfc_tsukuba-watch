@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T10:34:57.177155+00:00",
+  "updatedAt": "2026-12-25T20:34:12.644059+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 93
+      "count": 94
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -45,6 +45,18 @@
     }
   ],
   "articles": [
+    {
+      "id": "5850e7a6a778b3fc6794",
+      "title": "【12月27日オープン】つくば市上境「豚ストロンガー」｜特級鶏蕎麦龍介が手がける濃厚豚骨醤油ラーメン - ぐんぐるブログ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPcXdlaDlfdDNfODFaT3NmQmdLRUhnTWd0Rmw3d2dYWW5pbDhXLWdNQjFXYXJjMG1tOTlrTHpIVi1GNlBzbkY2aWtraTRUMG00RFI1c0F2bE9wbFpzdWVzSGxGRjE?oc=5",
+      "summary": "【12月27日オープン】つくば市上境「豚ストロンガー」｜特級鶏蕎麦龍介が手がける濃厚豚骨醤油ラーメン ぐんぐるブログ",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "ぐんぐるブログ",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T12:02:44+00:00",
+      "firstSeenAt": "2026-12-25T20:34:12.644059+00:00"
+    },
     {
       "id": "8b8b6143b314f9c40250",
       "title": "血圧計2台を寄贈 筑波交流センターに設置 つくば山水亭 - NEWSつくば",
@@ -214,18 +226,6 @@
       "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
     },
     {
-      "id": "2af90ebbe6b2b812aa84",
-      "title": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qM0tHV2xUMDNHZlZtMlB3UFZfVldNYXJmUjZaR2ZaSEdMZXR5bnpwWXc1dXNnbWVUOG9mUDNRQUM1VGNadURkYnJWaXdsbUwzRl9GMXBrbUNLZFZFWGtWSnpOalhfVDQ5clBYQmhNSkZmTFNweFE0cGpTU0Jlem8?oc=5",
-      "summary": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-23T20:43:32+00:00",
-      "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
-    },
-    {
       "id": "95238ea0024480cb6fed",
       "title": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR2JvbXM5Q2p1TkJOVWZQOEJJZ2lBUDZFYVRXTmxlZm16a09CNlFrR0RSTkRtOE9GVzZNQ1dnYXprVHhHbTJTSk04ZktyZm5UNEw2UzJKaXJHRHhGWWpoTXVlY2Naa1FKVXMtSUNnaDZuenh3MTBrSXBBVE9EUEZWRzZMd3BLalZCTlVtZmt3?oc=5",
@@ -236,6 +236,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-23T20:43:32+00:00",
       "firstSeenAt": "2026-12-24T10:24:48.642486+00:00"
+    },
+    {
+      "id": "2af90ebbe6b2b812aa84",
+      "title": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qM0tHV2xUMDNHZlZtMlB3UFZfVldNYXJmUjZaR2ZaSEdMZXR5bnpwWXc1dXNnbWVUOG9mUDNRQUM1VGNadURkYnJWaXdsbUwzRl9GMXBrbUNLZFZFWGtWSnpOalhfVDQ5clBYQmhNSkZmTFNweFE0cGpTU0Jlem8?oc=5",
+      "summary": "【つくば市】12/24 最高16℃、朝は雨、昼間は晴れる予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-23T20:43:32+00:00",
+      "firstSeenAt": "2026-12-24T01:29:07.812220+00:00"
     },
     {
       "id": "7459c6b3f354b0cd1f48",
@@ -6123,18 +6135,6 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "b697b3bd746638632453",
-      "title": "DV当事者の住所 つくば市が漏らす 相手方に郵送、転居費払う - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10UEhfMENQdm1aV2cxVHY4ZFhOVWNFSS02MTFIQVNYY3YzZlNvTjVZWGdvYWNWYmp5aVlxVDkwa2V3dHd2VVZ1Q1RkTFNISEg5WGkw?oc=5",
-      "summary": "DV当事者の住所 つくば市が漏らす 相手方に郵送、転居費払う 東京新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "東京新聞",
       "sourceType": "news",
       "publishedAt": "2026-11-20T08:00:00+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
