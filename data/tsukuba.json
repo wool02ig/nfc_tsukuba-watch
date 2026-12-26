@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:11:40.931135+00:00",
+  "updatedAt": "2026-12-26T10:00:18.896632+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,17 +11,17 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 94
+      "count": 98
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 12
+      "count": 13
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -142,6 +142,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-24T20:42:01+00:00",
       "firstSeenAt": "2026-12-25T10:34:57.177155+00:00"
+    },
+    {
+      "id": "df0e4e6d960e8a7b2a49",
+      "title": "土浦・つくばエリアのサイクリングおすすめ立ち寄り＆レンタルスポット7選（みちくさガイド） - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96cFFDSEwwclF4NTJua255ejB1VjJYaUtTNWwyLUFLT3A1ZUx3Wlh3MndMTDZ4SlcyYjVlS3hEY0t0NFVBNEJKVjljT0ZVbkVIVi1jSjFDQ2sxcy1RdWhFVVRxLWlaOWJmMmUtVnlTOFpoZUVLVlFF?oc=5",
+      "summary": "土浦・つくばエリアのサイクリングおすすめ立ち寄り＆レンタルスポット7選（みちくさガイド） ｄメニューニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "ｄメニューニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-24T15:00:00+00:00",
+      "firstSeenAt": "2026-12-26T10:00:18.896632+00:00"
     },
     {
       "id": "77ae66c58a094d5979cd",
@@ -340,18 +352,6 @@
       "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
     },
     {
-      "id": "b5e3a3654af9240a475b",
-      "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05eDRJbDY1Q3RTMDF4azFPNjlYNk4tRmw3YmtyM2N4RE93SU5YN2Z6SUxtME1EZTg4eTZjWjVsbkk1VFNNQUtydWE4LUxCTXpiWUZVbDBDM3NFT3lhNzZrTE5vTFJ6R1FFSnE4djR6bTdFX21zb21oNjR1NHBEeVU?oc=5",
-      "summary": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰（朝日新聞） Yahoo!ニュース",
-      "category": "交通・生活",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-22T21:00:00+00:00",
-      "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
-    },
-    {
       "id": "aaaf931ccc7f7f1f9381",
       "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰 [茨城県] - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MEs4M1g0SkRaRUFQTl9lZ0tYdFRxVUpoNDJCalk0dEZLRWZPVGswa2c1eW9DOFJsN3plU2RBNm0yZllkbU5VUG00dnZITXhJSVJiUGZEeVpuQ2hHbG9mdzAtZC1HYUk?oc=5",
@@ -359,6 +359,18 @@
       "category": "交通・生活",
       "areas": [],
       "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-22T21:00:00+00:00",
+      "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
+    },
+    {
+      "id": "b5e3a3654af9240a475b",
+      "title": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05eDRJbDY1Q3RTMDF4azFPNjlYNk4tRmw3YmtyM2N4RE93SU5YN2Z6SUxtME1EZTg4eTZjWjVsbkk1VFNNQUtydWE4LUxCTXpiWUZVbDBDM3NFT3lhNzZrTE5vTFJ6R1FFSnE4djR6bTdFX21zb21oNjR1NHBEeVU?oc=5",
+      "summary": "どんなバスでも自動運転車に 開発したつくば市の企業を茨城県が表彰（朝日新聞） Yahoo!ニュース",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-12-22T21:00:00+00:00",
       "firstSeenAt": "2026-12-23T01:24:40.323308+00:00"
@@ -1326,18 +1338,6 @@
       "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
     },
     {
-      "id": "c5f2caad9a5c289844fa",
-      "title": "茨城県つくば市の廃病院・旧横田医院で“謎解き×ホラー”体験型イベント『手紙 ― 10 年越しの真実 ―』を開催 - エンタメ特化型情報メディア スパイス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxOWg4dUxVSmg5SU5CVFpjdGwtczd2R1NzdnNoM1ZUcm9xbGpETWdIamctb01FLUEwVDNkOTZqSlRfZ3RMRFZjZUtPUUtjZjjSAVRBVV95cUxNQ3F6c2RudS1hU2pLUFdOSWwtbjFMd0JST25nZ3F6V0pNY3FURWdVNmRoVXhVT3BpNjRpYlBLUXpTSDNVUjFLUk9uNmNFXzItVjdZZWQ?oc=5",
-      "summary": "茨城県つくば市の廃病院・旧横田医院で“謎解き×ホラー”体験型イベント『手紙 ― 10 年越しの真実 ―』を開催 エンタメ特化型情報メディア スパイス",
-      "category": "イベント",
-      "areas": [],
-      "source": "エンタメ特化型情報メディア スパイス",
-      "sourceType": "news",
-      "publishedAt": "2026-12-15T09:00:00+00:00",
-      "firstSeenAt": "2026-12-16T09:30:13.612225+00:00"
-    },
-    {
       "id": "21a013f458d13d119cca",
       "title": "ペッコリ妄想移住ファイル 茨城県つくば市後編【ZIP!】 - TVer",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vVkY3RVEwMDh0cXhOTVc3ODBCUmtsWDhEcVdGandEcThGeVV3RS1EX1BteXU1UUlmU0swZ1RkRHI5OTBIME9GWEZ0RQ?oc=5",
@@ -1372,6 +1372,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-15T08:00:00+00:00",
       "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
+    },
+    {
+      "id": "c5f2caad9a5c289844fa",
+      "title": "茨城県つくば市の廃病院・旧横田医院で“謎解き×ホラー”体験型イベント『手紙 ― 10 年越しの真実 ―』を開催 - エンタメ特化型情報メディア スパイス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxOWg4dUxVSmg5SU5CVFpjdGwtczd2R1NzdnNoM1ZUcm9xbGpETWdIamctb01FLUEwVDNkOTZqSlRfZ3RMRFZjZUtPUUtjZjjSAVRBVV95cUxNQ3F6c2RudS1hU2pLUFdOSWwtbjFMd0JST25nZ3F6V0pNY3FURWdVNmRoVXhVT3BpNjRpYlBLUXpTSDNVUjFLUk9uNmNFXzItVjdZZWQ?oc=5",
+      "summary": "茨城県つくば市の廃病院・旧横田医院で“謎解き×ホラー”体験型イベント『手紙 ― 10 年越しの真実 ―』を開催 エンタメ特化型情報メディア スパイス",
+      "category": "イベント",
+      "areas": [],
+      "source": "エンタメ特化型情報メディア スパイス",
+      "sourceType": "news",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "firstSeenAt": "2026-12-16T09:30:13.612225+00:00"
     },
     {
       "id": "0c3b22b57bdfe9ded8f3",
@@ -2230,18 +2242,6 @@
       "firstSeenAt": "2026-12-12T02:29:49.083669+00:00"
     },
     {
-      "id": "d7bdaf15511a2724c619",
-      "title": "つくば経済新聞の年間PV1位 300年の伝統「石岡のおまつり」（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTFI1MGxmTk5MRGpqT0ZSdFhUVkZnRlJwTHpzOTl2dm9xNk8yR3o3UVFWMWVOQkdueUM4NjhHeGNBYmp0TTM2TjVINU83Snd6ejZpYXc2TktnckdVQk0wWW5nOHFIMTFPTi1QM3lOTkIwN1RDcjZEYUhxX1plYWs?oc=5",
-      "summary": "つくば経済新聞の年間PV1位 300年の伝統「石岡のおまつり」（みんなの経済新聞ネットワーク） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-11T11:00:00+00:00",
-      "firstSeenAt": "2026-12-12T02:29:49.083669+00:00"
-    },
-    {
       "id": "0ce9992bec9ff9ca54c5",
       "title": "県内最多10人立候補の激戦 つくば市 職員延べ300人超動員で通常業務と両立 | 政・経 | ニュース一覧 - LuckyFM茨城放送",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3SlppQTAteXpnMTZZV0lMSGM1MG93dVNlWWxnMFhMRGFNc3Y2b3B0ejZ6S2sxb2RuY2pobG15S0Y5LVFhVERiVVk0Wlp0azRTTnByNTlB?oc=5",
@@ -2261,6 +2261,18 @@
       "category": "イベント",
       "areas": [],
       "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "firstSeenAt": "2026-12-12T02:29:49.083669+00:00"
+    },
+    {
+      "id": "d7bdaf15511a2724c619",
+      "title": "つくば経済新聞の年間PV1位 300年の伝統「石岡のおまつり」（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTFI1MGxmTk5MRGpqT0ZSdFhUVkZnRlJwTHpzOTl2dm9xNk8yR3o3UVFWMWVOQkdueUM4NjhHeGNBYmp0TTM2TjVINU83Snd6ejZpYXc2TktnckdVQk0wWW5nOHFIMTFPTi1QM3lOTkIwN1RDcjZEYUhxX1plYWs?oc=5",
+      "summary": "つくば経済新聞の年間PV1位 300年の伝統「石岡のおまつり」（みんなの経済新聞ネットワーク） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-12-11T08:00:00+00:00",
       "firstSeenAt": "2026-12-12T02:29:49.083669+00:00"
@@ -2552,18 +2564,6 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
-      "id": "4a4a4f1bf1ae2a5f611f",
-      "title": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市 (朝日新聞) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmg2NkNpdzBaeG45WjhncG9vUmJEUHpGMXhUTnlEOHlfYjBrWE0xVldDQW1LSjVTemFRRXNfbVlPY3NrOUV3dlpkUUFROG5iRXNCUjRJTWx2aGh0MFlnV1hzLVN6M1QwTzlmVmNXYWZmMnhZLWlKLVg5bjF1bzJnTU4yVDNNMkNiS25hSWF3?oc=5",
-      "summary": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市 (朝日新聞) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-09T08:00:00+00:00",
-      "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
-    },
-    {
       "id": "8059f355519c621ccf2b",
       "title": "つくばDC計画 2、3棟目電力規模は計150メガワット 市、住民団体・事業者と3者協議会を設置方針 - 東京新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Mcl9tN0hSZzlOZkdELW1HUWRkeWhaUkxhLVdPVl9ERDdMWmtyUWFJaHY1WmE2SlZELTZQb1k2YzNWR2FhNlpoVms5SW9OX1k1Y284?oc=5",
@@ -2571,6 +2571,18 @@
       "category": "地域ニュース",
       "areas": [],
       "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
+    },
+    {
+      "id": "4a4a4f1bf1ae2a5f611f",
+      "title": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市 (朝日新聞) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmg2NkNpdzBaeG45WjhncG9vUmJEUHpGMXhUTnlEOHlfYjBrWE0xVldDQW1LSjVTemFRRXNfbVlPY3NrOUV3dlpkUUFROG5iRXNCUjRJTWx2aGh0MFlnV1hzLVN6M1QwTzlmVmNXYWZmMnhZLWlKLVg5bjF1bzJnTU4yVDNNMkNiS25hSWF3?oc=5",
+      "summary": "データセンター問題で住民、事業者、行政3者協議会設置へ つくば市 (朝日新聞) Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
@@ -2878,18 +2890,6 @@
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
     },
     {
-      "id": "55a02d5676e9f9d9cc24",
-      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
-      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
-    },
-    {
       "id": "a320b70b2cf6dbb01961",
       "title": "県議選・激戦区を行く：つくば市 「DC」党派内でも異論 市長は推進 「距離」の違い背景に ／茨城 - 毎日新聞",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5abFZ0aVFudk5MREM0SmszWXdqZjJva0o3YTZMbXpMamV6MHE2eU5wcDhrbVk4d04yNEc4TXlFUHJaTEZvUGpuWjB0Yi1wY04tOE1TM1g3SEhJUk1WRHl6el8wemdyUWQ3?oc=5",
@@ -2897,6 +2897,18 @@
       "category": "行政・市政",
       "areas": [],
       "source": "毎日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
+    },
+    {
+      "id": "55a02d5676e9f9d9cc24",
+      "title": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42cFAxT3hJS0ZrbW9hVENsT1pRb2ttYXBJb19kbUxMWG5QN0JNNzcydUpYbGxueF9PanlWYWczWkpGVkd3ZzllNFNpSHJ5cTdwZW84YVZxdUk1OWQ3SFNNdW9aSS16U3VOXzlBbE9tbHRVeXhZ?oc=5",
+      "summary": "【つくば市】とりせんつくば店跡地に動きがありました！2027年1月に着工予定です 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
@@ -4674,6 +4686,18 @@
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
     },
     {
+      "id": "11387d5c90649559fe2a",
+      "title": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeGxvU0VHazRjVTQxNGRFOXB2QXl6djBsc2Z4bEJveldiZFFIS0cxZ09laDluVkVkN0ZvNUc4UEYtc0J5dDNRYzMyWkRQcHdWYUFj?oc=5",
+      "summary": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス 東京新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-11-28T08:00:00+00:00",
+      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
+    },
+    {
       "id": "ed9e137348e6c99014be",
       "title": "【つくば市】嬉しすぎる…！魚べいが研究学園に帰ってきます♪ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WbnJWb0M0OExsaHc3UDZHOUxVb0wzY3Z3emVSeE05OHZrbVVybkZJaGNJb09GNlo5eHdhVlNhS3dyT0xMTkRHZl90NTBLekNGcS0xQ2dwT1JWMEI4RVozTXJOcnFwZmsyb2s2MWVoaXk?oc=5",
@@ -4686,18 +4710,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-28T08:00:00+00:00",
       "firstSeenAt": "2026-11-27T23:27:54.506498+00:00"
-    },
-    {
-      "id": "11387d5c90649559fe2a",
-      "title": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOeGxvU0VHazRjVTQxNGRFOXB2QXl6djBsc2Z4bEJveldiZFFIS0cxZ09laDluVkVkN0ZvNUc4UEYtc0J5dDNRYzMyWkRQcHdWYUFj?oc=5",
-      "summary": "つくば市、生活保護費 返還対象者308人分の情報を外部に漏えい 開示処理でミス 東京新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-28T08:00:00+00:00",
-      "firstSeenAt": "2026-11-28T11:46:32.979443+00:00"
     },
     {
       "id": "5a78f157369d1c52c72a",
@@ -4966,18 +4978,6 @@
       "firstSeenAt": "2026-11-26T23:51:33.772833+00:00"
     },
     {
-      "id": "f2811a6dca567412bec9",
-      "title": "茨城・つくば市、生活保護業務の不適切処理で管理職2人懲戒処分 県の監査に虚偽報告も - 産経ニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mR1pIQktHRW1IalJKMV84UmJCVzcxRjRnOE1wVF9MaHJwaGgtU2hxV2pRNXVneWRuX3c0STg0ZmJuODJqRVpwdFlSMUZmWFJ4WHUtRXYzUE9wbV9VYk9nNXlVVjF6S085bVY0VkpQcXBnX25Wa1E?oc=5",
-      "summary": "茨城・つくば市、生活保護業務の不適切処理で管理職2人懲戒処分 県の監査に虚偽報告も 産経ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "産経ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-27T08:00:00+00:00",
-      "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
-    },
-    {
       "id": "86aaaeb68fa42054b30a",
       "title": "未明の義務教育校に侵入 容疑で自称大学生の男逮捕 県警つくば署 (茨城新聞クロスアイ) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM21VcVNwXy1Lb0xDNENjdlR4cHJXZ2dRcHlaQ1E0UU5MRmdnWDRrQ0RTaXhpd2JvWXF6NGZsN1dWbVl2YVp0NVh1cFVQX19yYXpSY3h1RmdCSnRvdkNvUFViZE1FTW82N0Z2NWY1SGFmN29FMDZSY3pSYzRmc0FIT0hJMDV2Rl9mWnlBM21B?oc=5",
@@ -4988,6 +4988,18 @@
       "sourceType": "news",
       "publishedAt": "2026-11-27T08:00:00+00:00",
       "firstSeenAt": "2026-11-29T11:57:40.066137+00:00"
+    },
+    {
+      "id": "f2811a6dca567412bec9",
+      "title": "茨城・つくば市、生活保護業務の不適切処理で管理職2人懲戒処分 県の監査に虚偽報告も - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mR1pIQktHRW1IalJKMV84UmJCVzcxRjRnOE1wVF9MaHJwaGgtU2hxV2pRNXVneWRuX3c0STg0ZmJuODJqRVpwdFlSMUZmWFJ4WHUtRXYzUE9wbV9VYk9nNXlVVjF6S085bVY0VkpQcXBnX25Wa1E?oc=5",
+      "summary": "茨城・つくば市、生活保護業務の不適切処理で管理職2人懲戒処分 県の監査に虚偽報告も 産経ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "産経ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-11-27T08:00:00+00:00",
+      "firstSeenAt": "2026-11-27T12:22:51.674009+00:00"
     },
     {
       "id": "e9eb0975d44f064a1ad1",
@@ -6127,18 +6139,6 @@
       "source": "NHKニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-20T09:03:45+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "dd2da625bb7d9ce1a514",
-      "title": "鉛筆の芯の素材でAI救うか つくば発新興 世界初シート量産へ8.5億円調達 | 社会 | ニュース一覧 - LuckyFM茨城放送",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrM1hTWWJqY1JVTVA3OTFOYUxpcjlacEtNRUU0emdkMTRCWnBOaXh2VTZVTWZkNmFJRzlZSFlJU1lXcEtHd1Y3ZHRaZ0x6cnB1dC1VQXdR?oc=5",
-      "summary": "鉛筆の芯の素材でAI救うか つくば発新興 世界初シート量産へ8.5億円調達 | 社会 | ニュース一覧 LuckyFM茨城放送",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "LuckyFM茨城放送",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:35:51+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     }
   ]
