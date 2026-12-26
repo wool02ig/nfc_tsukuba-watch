@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:34:12.644059+00:00",
+  "updatedAt": "2026-12-26T01:11:40.931135+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -45,6 +45,20 @@
     }
   ],
   "articles": [
+    {
+      "id": "3bc304e840b34e764078",
+      "title": "【つくば市】「ミニゴルフ」をご存じですか？家族や友達と楽しめる屋内エンタメ施設が筑穂にオープンしたそうですよ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVSVZ0RUpiZUVSMDFsX2JtNTVUOEd6U05GVkM0Um1scFNmYW4xcjFLNWVFb1Q1YkhfQUFEdWVScDkyVEU4RTA2a3NhYVBiR1hhZmJlaHpQRVJJUGFkendUSDV0b0dSUmxMSll3aU13MFhPbzg?oc=5",
+      "summary": "【つくば市】「ミニゴルフ」をご存じですか？家族や友達と楽しめる屋内エンタメ施設が筑穂にオープンしたそうですよ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [
+        "大穂・豊里"
+      ],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T22:38:54+00:00",
+      "firstSeenAt": "2026-12-26T01:11:40.931135+00:00"
+    },
     {
       "id": "5850e7a6a778b3fc6794",
       "title": "【12月27日オープン】つくば市上境「豚ストロンガー」｜特級鶏蕎麦龍介が手がける濃厚豚骨醤油ラーメン - ぐんぐるブログ",
@@ -1288,18 +1302,6 @@
       "firstSeenAt": "2026-12-16T09:30:13.612225+00:00"
     },
     {
-      "id": "6ffc4bd8634b25a1f774",
-      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
-      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ 朝日新聞",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-15T10:00:00+00:00",
-      "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
-    },
-    {
       "id": "f783489c97858a5463a3",
       "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ [茨城県] [AIの時代] - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94LWY4dGlFTGI1bF9sbDZhNEFZenRGRjVFV05wQWZaVF9MUEdvVENNa0ZLSWNWZ2o3Z2gxUlVKMGFVOWVSNEZBXzZxbFhzNm1wSmU5djYxQVYzZ2E4SVBwbWRXUEprQ2c?oc=5",
@@ -1346,6 +1348,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-15T08:12:16+00:00",
       "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
+    },
+    {
+      "id": "6ffc4bd8634b25a1f774",
+      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
+      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ 朝日新聞",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
     },
     {
       "id": "a7a2fa705b670359e06a",
@@ -6125,18 +6139,6 @@
       "source": "LuckyFM茨城放送",
       "sourceType": "news",
       "publishedAt": "2026-11-20T08:35:51+00:00",
-      "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
-    },
-    {
-      "id": "64cf02e3f56af01958a7",
-      "title": "つくば市、DV被害者の住所を相手方に誤送付 転居費用87万円を公費負担（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5la3R3d1oxenE0ZWhmajM1ZTRBbVVaaDN3YXE0MmxPa0pVcTJoYkNyMDJNOHRCZTNZQ3BFTGx1YjgxNDktcTdHakd5TjEtLUVFS21ocjVvdTFNbmJEbEpORE13YW9CenJhM2d3OU9YclpRdlhkN2c1TXpZQWNsTms?oc=5",
-      "summary": "つくば市、DV被害者の住所を相手方に誤送付 転居費用87万円を公費負担（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
       "firstSeenAt": "2026-11-20T11:41:53.213236+00:00"
     }
   ]
