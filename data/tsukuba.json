@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:18:23.212810+00:00",
+  "updatedAt": "2026-12-27T19:48:40.690140+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 91
+      "count": 90
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -31,12 +31,12 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
@@ -784,7 +784,7 @@
       "areas": [],
       "source": "Yahoo!ニュース",
       "sourceType": "news",
-      "publishedAt": "2026-12-19T05:29:30+00:00",
+      "publishedAt": "2026-12-19T08:00:00+00:00",
       "firstSeenAt": "2026-12-19T09:15:03.673252+00:00"
     },
     {
@@ -1628,18 +1628,6 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
-      "id": "306273df5c70d1482eb9",
-      "title": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGtoNGwxRXMyQXVFSzdSU2lPTjlXSHNHRlZtZVM3VXJPZ1dPWm5uV3M0OVB6VmtzaE1fck1fRTV0dHBtN19TUFNXdlMxbXNMQm1uSkYyaXVUa3N2UFRJOWlDbzJwanlyWFktTXlDck5fOFBQQldtVE5xRmxZRHc?oc=5",
-      "summary": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
       "id": "2ec4f4fbb2b56c77ec4d",
       "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 47NEWS",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Oal9GdHVGNFNZZVc2WHVnVzA5Q2xTOTh0NUpIVHhMNm1aWlQ1VjZucVZJX21rOWxwbVJ3MU5meVFVQnFJLWlmX3NuQQ?oc=5",
@@ -1650,18 +1638,6 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
-      "id": "c6ec1181449ba8a31267",
-      "title": "茨城県議選、国民民主は勢力拡大ならず つくば市区で新人敗北、改選前と同数の4議席に（産経新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NRG9HOF9JTnk2NmYtMjZFN2JlbUlHRGEtMUhPNzB0WHBzZ3BTTnAtSHNCM1RxTGRkUDU2Y2NSLWVWMmZlMF9LZFBWR042U2FMbVpBN0prV1Y4ZGw2cmJXN2dwM1lOa2lxUXZ5bnR2dWZkS2FLZ182eDRXcjMtSlE?oc=5",
-      "summary": "茨城県議選、国民民主は勢力拡大ならず つくば市区で新人敗北、改選前と同数の4議席に（産経新聞） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "firstSeenAt": "2026-12-14T00:55:44.474902+00:00"
     },
     {
       "id": "4d849fddc613ca83d50a",
@@ -1698,6 +1674,30 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
+      "id": "306273df5c70d1482eb9",
+      "title": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FcGtoNGwxRXMyQXVFSzdSU2lPTjlXSHNHRlZtZVM3VXJPZ1dPWm5uV3M0OVB6VmtzaE1fck1fRTV0dHBtN19TUFNXdlMxbXNMQm1uSkYyaXVUa3N2UFRJOWlDbzJwanlyWFktTXlDck5fOFBQQldtVE5xRmxZRHc?oc=5",
+      "summary": "つくばで約640軒停電【まとめ】（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "防災・安全",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
+      "id": "c6ec1181449ba8a31267",
+      "title": "茨城県議選、国民民主は勢力拡大ならず つくば市区で新人敗北、改選前と同数の4議席に（産経新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NRG9HOF9JTnk2NmYtMjZFN2JlbUlHRGEtMUhPNzB0WHBzZ3BTTnAtSHNCM1RxTGRkUDU2Y2NSLWVWMmZlMF9LZFBWR042U2FMbVpBN0prV1Y4ZGw2cmJXN2dwM1lOa2lxUXZ5bnR2dWZkS2FLZ182eDRXcjMtSlE?oc=5",
+      "summary": "茨城県議選、国民民主は勢力拡大ならず つくば市区で新人敗北、改選前と同数の4議席に（産経新聞） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-14T00:55:44.474902+00:00"
     },
     {
       "id": "d01c51285fb46953246a",
