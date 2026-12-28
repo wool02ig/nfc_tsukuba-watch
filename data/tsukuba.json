@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:48:40.690140+00:00",
+  "updatedAt": "2026-12-28T01:06:32.843655+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 90
+      "count": 87
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -41,10 +41,34 @@
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
       "ok": true,
-      "count": 1
+      "count": 2
     }
   ],
   "articles": [
+    {
+      "id": "51ac0e9d9a548a378bec",
+      "title": "【つくば市】全国で話題の参加型コンサート！「0歳からの・はじめてのオーケストラ」が つくばカピオにて1月16日 (土)に開催されるそうです - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zR3dXUGhfUU9QMlBFc3FjNV9qMkdHaE1MLTZfaXRNX2UxSXFJRm1jM2llMGZmUHdaRWhPVWFfZFp0ZDFEQ2pmaFB1dWppQmhNZnlrdC01WTZqbjRfc0pfTmI5S0gyTlZNMHc?oc=5",
+      "summary": "【つくば市】全国で話題の参加型コンサート！「0歳からの・はじめてのオーケストラ」が つくばカピオにて1月16日 (土)に開催されるそうです 号外NET つくば市",
+      "category": "イベント",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-27T22:38:04+00:00",
+      "firstSeenAt": "2026-12-28T01:06:32.843655+00:00"
+    },
+    {
+      "id": "440008cb70c75d02693c",
+      "title": "【つくば市】12/28 最低気温-4℃、乾燥、朝から夜まで晴れる予想【朝版】 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mbGRfZHFnNHZDc0JDekY1eUs1V2ZyQjU3MkU3YXZBWWdLRWtoc21vRkxvQlV4eUdQeU9qbTdkelBNUzV6Q09JeFZTeTBLTXpzdEV3eDl4N0pZVWROa2luNXo1QzZNV2s3RGZBSUw1UHFTeU1QazRXZks5UUdPRGs?oc=5",
+      "summary": "【つくば市】12/28 最低気温-4℃、乾燥、朝から夜まで晴れる予想【朝版】 Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-27T20:57:21+00:00",
+      "firstSeenAt": "2026-12-28T01:06:32.843655+00:00"
+    },
     {
       "id": "10a35d1c1a584c519122",
       "title": "つくば市陣場複合施設 2027年2月上旬開業！テナントは？最新情報も！ - 出店ウォッチ",
@@ -924,18 +948,6 @@
       "firstSeenAt": "2026-12-18T19:45:41.771128+00:00"
     },
     {
-      "id": "3598e2a7a8cb1d0c2bde",
-      "title": "つくばデータセンター問題 市「三者協議会」 準備会を21日に開催へ | 政・経 | ニュース一覧 - LuckyFM茨城放送",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5janA0UVl4YXdQdDlqaUVjWl9vcUkzNWd2VG5ab25jQkwyRjdBMmZnQzVsTUtWZmxRSll4WjM2Rkp4c2pOYWJTa3pKMjBfWFAyaWw3aXRn?oc=5",
-      "summary": "つくばデータセンター問題 市「三者協議会」 準備会を21日に開催へ | 政・経 | ニュース一覧 LuckyFM茨城放送",
-      "category": "イベント",
-      "areas": [],
-      "source": "LuckyFM茨城放送",
-      "sourceType": "news",
-      "publishedAt": "2026-12-18T08:55:29+00:00",
-      "firstSeenAt": "2026-12-18T09:37:53.309538+00:00"
-    },
-    {
       "id": "358760d1dbc4853edec9",
       "title": "TX延伸のメリットまとめ 市長に報告書提出 土浦市議会特別委 - NEWSつくば",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jZWo4VmRlVXppTWJpdWhxYjhDdnFzOG1udVZSQ0pIaVNnMTBtTjRyZU92MTJUZ3hjeUE4SWd5bzNZcFZ4SnNKYzFmUQ?oc=5",
@@ -969,6 +981,18 @@
       "source": "LuckyFM茨城放送",
       "sourceType": "news",
       "publishedAt": "2026-12-18T08:20:43+00:00",
+      "firstSeenAt": "2026-12-18T09:37:53.309538+00:00"
+    },
+    {
+      "id": "3598e2a7a8cb1d0c2bde",
+      "title": "つくばデータセンター問題 市「三者協議会」 準備会を21日に開催へ | 政・経 | ニュース一覧 - LuckyFM茨城放送",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5janA0UVl4YXdQdDlqaUVjWl9vcUkzNWd2VG5ab25jQkwyRjdBMmZnQzVsTUtWZmxRSll4WjM2Rkp4c2pOYWJTa3pKMjBfWFAyaWw3aXRn?oc=5",
+      "summary": "つくばデータセンター問題 市「三者協議会」 準備会を21日に開催へ | 政・経 | ニュース一覧 LuckyFM茨城放送",
+      "category": "イベント",
+      "areas": [],
+      "source": "LuckyFM茨城放送",
+      "sourceType": "news",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
       "firstSeenAt": "2026-12-18T09:37:53.309538+00:00"
     },
     {
@@ -1376,18 +1400,6 @@
       "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
     },
     {
-      "id": "6ffc4bd8634b25a1f774",
-      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
-      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ 朝日新聞",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
-    },
-    {
       "id": "a7a2fa705b670359e06a",
       "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
@@ -1398,6 +1410,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-15T08:00:00+00:00",
       "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
+    },
+    {
+      "id": "6ffc4bd8634b25a1f774",
+      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
+      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ 朝日新聞",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
     },
     {
       "id": "c5f2caad9a5c289844fa",
@@ -6116,32 +6140,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-20T13:09:09+00:00",
       "firstSeenAt": "2026-11-20T22:14:52.988762+00:00"
-    },
-    {
-      "id": "5d1f8aef098223e53796",
-      "title": "株式会社サンヨーリアルティ エイブルネットワークつくば研究学園店 - CHINTAI",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Vc01IQ1pDNWtnTzlQZjBaa2NVdDVGZllWUVZvbHByX0NxVzdCWklsREVpT3ZZN2tVVDFmZ0JmN2JPYm5KSjBvRzVGR1dXRzFFZ3E2SmhtQVl4UQ?oc=5",
-      "summary": "株式会社サンヨーリアルティ エイブルネットワークつくば研究学園店 CHINTAI",
-      "category": "地域ニュース",
-      "areas": [
-        "研究学園"
-      ],
-      "source": "CHINTAI",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T12:44:58+00:00",
-      "firstSeenAt": "2026-12-11T07:37:26.541613+00:00"
-    },
-    {
-      "id": "bcd09360705d4a4cb76a",
-      "title": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 (朝日新聞) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWkh3Slh0LXA4TncwS2VvSnhtZ243T2RwYVhqSVczZjVNVnFQelJobzNvaE10Y0w0ZUduWUhvUThZenN1RjVRdjR0VjB5bkVPT2lLTnQtU0d1UnNjc2JZM0VDV3U2ZnpocERoS3VSSlI5VjFNdXVnc3BYaG1VWVFpdVUxaFlWamg5U1hhb0t3?oc=5",
-      "summary": "DV等支援対象者の住所、秘匿を怠り加害側に誤送付 茨城・つくば市 (朝日新聞) Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-20T11:22:39+00:00",
-      "firstSeenAt": "2026-11-22T01:20:38.470014+00:00"
     }
   ]
 }
