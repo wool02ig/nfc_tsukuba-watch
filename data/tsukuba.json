@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:12:26.918234+00:00",
+  "updatedAt": "2026-12-29T10:59:26.491337+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,17 +11,17 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 90
+      "count": 92
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 8
+      "count": 5
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -31,7 +31,7 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
@@ -46,6 +46,42 @@
   ],
   "articles": [
     {
+      "id": "554fcba2972990823256",
+      "title": "事業費、基本構想の2.9倍 陸上競技場着工へ つくば市 上郷高校跡地 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qV2xUVlR2VlFoeGphZmxBT2czbll3SFhjbDNSZzFKZ1FycEI0ZG90ZlZTeDlaLXk2cW05V2R1RnpqVVltWE1saGJXWQ?oc=5",
+      "summary": "事業費、基本構想の2.9倍 陸上競技場着工へ つくば市 上郷高校跡地 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-29T08:46:12+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
+    },
+    {
+      "id": "06c4daad6ac8cd40bf0e",
+      "title": "諏訪飛行士、つくば市訪問 - 福井新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14TjZFa2RueTNsYWNsbU9Hc25UOTd6c3RJR0ItcnRzT2NlbEJJeUFSdFRnTjBYVW1tY1RtdE40bmZJZmRmOW4wejA3Z1lnenpaaURzWXNFdnRYeGxfMTRXWm9UQXR5Zw?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 福井新聞社",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "福井新聞社",
+      "sourceType": "news",
+      "publishedAt": "2026-12-29T01:56:33+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
+    },
+    {
+      "id": "52f96d367355ca308dc5",
+      "title": "筑波高とサイエンス高の魅力―高校改革の芽（NEWSつくば） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03TnB0bjlIT0wtQUZvUWFFbEpHbjZkYlF4WUc3UDdWVk5nWTFjTmE2X2xzaTQzcU8tR3g1OGZCWmY0TjM0TlF2N3F0elhaTGJZdDNYUmF3U01FWWpsdE5zQWxFZ1ViSjF2ZnlXMGxkaWlFcGEwVnZqY2l5enEybkE?oc=5",
+      "summary": "筑波高とサイエンス高の魅力―高校改革の芽（NEWSつくば） Yahoo!ニュース",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T23:04:00+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
+    },
+    {
       "id": "6586f15ddd4c193c75d4",
       "title": "【茨城県】お正月はあみプレミアム・アウトレット！三が日に毎年恒例の「NEW YEAR SALE」開催＆福袋(Happy Bag)が販売されるそうですよ - 号外NET つくば市",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZjFfRGcwM25EUFFvMUtzUVFBT2RmampsMEhwNzJQWlhxSDRia3Z3dFZSZE9XRy00OGNfSC1LUzJsQzVuWnUzeVk1a2xITGJzS0FRQ2VBRC16MzFpUDlPaDQxZDR4eGNN?oc=5",
@@ -56,6 +92,30 @@
       "sourceType": "news",
       "publishedAt": "2026-12-28T22:38:20+00:00",
       "firstSeenAt": "2026-12-29T00:12:26.918234+00:00"
+    },
+    {
+      "id": "cd13bc940860ee78dfc5",
+      "title": "「つくば博」連節バス 1日限りの復活／下 輝く未来 次代につなぐ 40年の時を経て 思い出語り合う ／茨城 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjNGp3MVp2ejlQOURlbElQcjE5bW1LZFhuemNLUE1XVFpyWDRBcUhvSUs5bXpoek93Y2xfcHB3Qk9TSldtNjVKM0dpTWVZMVFuZkFxcGZsUVVvcktKX3NaRnNxbjRncjhq?oc=5",
+      "summary": "「つくば博」連節バス 1日限りの復活／下 輝く未来 次代につなぐ 40年の時を経て 思い出語り合う ／茨城 毎日新聞",
+      "category": "交通・生活",
+      "areas": [],
+      "source": "毎日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T20:00:43+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
+    },
+    {
+      "id": "89e6c7ef3e7cb0326d7f",
+      "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHV2xmemFES2kwWGxNeXRGZG54ekZ4U1pxSXdsUVJlUFJRM2dnTHhiMzZ6X1M5SVRPNk1SLW1tN3NrVjhHSG1NQWozVGhxR2wybFJuOXRyTi15OG0yV19reEVsNmhxNmIyX2s5V1VBcXluQQ?oc=5",
+      "summary": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば テレ朝NEWS",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "テレ朝NEWS",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T12:15:00+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
     },
     {
       "id": "762161e0a0e3c1f56911",
@@ -1484,18 +1544,6 @@
       "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
     },
     {
-      "id": "6ffc4bd8634b25a1f774",
-      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
-      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ 朝日新聞",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "朝日新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
-    },
-    {
       "id": "a7a2fa705b670359e06a",
       "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
@@ -1506,6 +1554,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-15T08:00:00+00:00",
       "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
+    },
+    {
+      "id": "6ffc4bd8634b25a1f774",
+      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
+      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ 朝日新聞",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "朝日新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
     },
     {
       "id": "c5f2caad9a5c289844fa",
@@ -1734,6 +1794,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:13:15+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
+      "id": "b4c1b05d01b5789462f6",
+      "title": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 - 四国新聞",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1Y4dk9ENEZ5R04zOXpSU1RWcWFjQklpTktJMGtJTW84Z3ZyQWZ6bER2YW1RSlBURl9rRW5DNE00VjAyVkdXWFZQSkc0UjE1TUh0RkRuWHNpZEdUR2pPdGtoTUJFSFpuVHMxMTBCLXJjdUhLXzhESk1SQ18yTUdta0gxdk9UcVl0YUZQcDlQZkRzWGpKeVdhZDZsWThWUnlMM1RQS0gyQXU2X0pR?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 四国新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "四国新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
     },
     {
       "id": "aa019421d90b6c2e39a0",
@@ -3012,6 +3084,20 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
+      "id": "b8e3376063ae987b0e9f",
+      "title": "「公害防止協定締結も検討」大穂のデータセンター問題でつくば市長 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00T0ZSbDFtdVhFekp0a1c0Q1Z3VTkwQVNtU3hZNnZ0ci0xYUZ3WVprcUEyLVV6VDgzWEwzejAzTzJDYWZEdy1jU1RUNA?oc=5",
+      "summary": "「公害防止協定締結も検討」大穂のデータセンター問題でつくば市長 NEWSつくば",
+      "category": "行政・市政",
+      "areas": [
+        "大穂・豊里"
+      ],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
+    },
+    {
       "id": "131f973de6bd659fed6b",
       "title": "データセンター 推進すべき？ 候補者10人にアンケート㊥【県議選つくば市区】 - NEWSつくば",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zUU9mOEFvN3VVV3l2RnE5TkhSTFVWT2M5bHlDNnpYcENHeFRyX0Q2ZVNfZHByTmlPbXdJc1QwNTFmU2NKSnpaMGlJQQ?oc=5",
@@ -3046,20 +3132,6 @@
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T04:24:12.560339+00:00"
-    },
-    {
-      "id": "b8e3376063ae987b0e9f",
-      "title": "「公害防止協定締結も検討」大穂のデータセンター問題でつくば市長 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00T0ZSbDFtdVhFekp0a1c0Q1Z3VTkwQVNtU3hZNnZ0ci0xYUZ3WVprcUEyLVV6VDgzWEwzejAzTzJDYWZEdy1jU1RUNA?oc=5",
-      "summary": "「公害防止協定締結も検討」大穂のデータセンター問題でつくば市長 NEWSつくば",
-      "category": "行政・市政",
-      "areas": [
-        "大穂・豊里"
-      ],
-      "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T07:27:36+00:00",
-      "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
       "id": "547db8aa34fb79ae6fda",
@@ -3114,6 +3186,18 @@
       "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
     },
     {
+      "id": "2ea4bb06dcb34725c9a6",
+      "title": "県立高校を新設すべき？ 候補者10人にアンケート㊤【県議選つくば市区】 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zcmtyZ3d5elg0eGFuZ0JwSGt5TlE2ZGZHNzQxWnYtYmNxYmxkVlNJSjRWMlBMeDJicU1ZWGtuMzgya0RYTVR0RU1Qbw?oc=5",
+      "summary": "県立高校を新設すべき？ 候補者10人にアンケート㊤【県議選つくば市区】 NEWSつくば",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
+    },
+    {
       "id": "59d424ba5b71b38da89f",
       "title": "20万有権者の選択は 県議選つくば市選挙区・中盤戦へ | 政・経 | ニュース一覧 - LuckyFM茨城放送",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6NEtXOHdHUzFGQVNYVTFzUERpcjJzLXNKR0h0cy1UMGRuX3VBWE4yazQzbHpMSnFYSUVZX2tNd1RFX1VYOXJtc1R2b3VDbVRHNHQ2Z253?oc=5",
@@ -3159,18 +3243,6 @@
       "source": "日本共産党",
       "sourceType": "news",
       "publishedAt": "2026-12-07T00:06:19+00:00",
-      "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
-    },
-    {
-      "id": "2ea4bb06dcb34725c9a6",
-      "title": "県立高校を新設すべき？ 候補者10人にアンケート㊤【県議選つくば市区】 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zcmtyZ3d5elg0eGFuZ0JwSGt5TlE2ZGZHNzQxWnYtYmNxYmxkVlNJSjRWMlBMeDJicU1ZWGtuMzgya0RYTVR0RU1Qbw?oc=5",
-      "summary": "県立高校を新設すべき？ 候補者10人にアンケート㊤【県議選つくば市区】 NEWSつくば",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-12-07T00:00:00+00:00",
       "firstSeenAt": "2026-12-07T13:28:43.819982+00:00"
     },
     {
@@ -6066,78 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-23T02:46:49+00:00",
       "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "4be8e6a3d6f45bdfd5ca",
-      "title": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団 - つくばサイエンスニュース",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uSjdHRnBSWVgzNmtNYnN4Vk52MTNnc1dYZlBiSmFORzVDTkw1VG1vZ3FZTlk5a1VjU0pLMWY2VTBUM3NNWWdPbGloeDU?oc=5",
-      "summary": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団 つくばサイエンスニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "つくばサイエンスニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T01:05:42+00:00",
-      "firstSeenAt": "2026-11-23T01:44:42.459998+00:00"
-    },
-    {
-      "id": "94b0a5301e0a3f1216a8",
-      "title": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 - 千葉テレビ放送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ia2RsMkp4RTFNdWpRcUh2Y3dUdFF0MDlxa1hHZUhUelpRT3hPZnh1eDdLTWs1QlBDOTRxazVSRXlCRjdRRDB6NVBWTjJPNXZBVHdsaUdjMWZFRDZ6NnRB?oc=5",
-      "summary": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 千葉テレビ放送",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "千葉テレビ放送",
-      "sourceType": "news",
-      "publishedAt": "2026-11-22T17:53:21+00:00",
-      "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
-    },
-    {
-      "id": "d35d44b18dacf3c592b3",
-      "title": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZSkRBTDh2NkxwaXhEQ2hvTEpLUzhIcHpOaEhQdU1ac2otS2RtZTFua1QzOG9CUF9TRk5xWldTNEk4VGMzTjNMMDVSS3cwV0FhLTAtNmVLNGFQLUJ3bnFCc2diREFVdWc2QTd4TVZB?oc=5",
-      "summary": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 Excite エキサイト",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Excite エキサイト",
-      "sourceType": "news",
-      "publishedAt": "2026-11-22T17:53:00+00:00",
-      "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
-    },
-    {
-      "id": "3b48fa23d6e37218f860",
-      "title": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vdnhISnFYX2c0eG9IWDdtZXlNZVc1STEySkZLZ3V5WjFvUDNNU0oxRHlFX1JxUndEN1dfN2dKaG9RNVp5ZEotR1RrVmJEd2xibzZlamVGR2UySDZlbUg4RW94M1ZFTzJnVy1EUXpvM293ZVVJUTlxc1MzdURrcHc?oc=5",
-      "summary": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-22T17:52:20+00:00",
-      "firstSeenAt": "2026-11-23T01:44:42.459998+00:00"
-    },
-    {
-      "id": "bfda9ebf2c0d91e8adec",
-      "title": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0ZqcklBTG9MdjFqcXZVWHJIXy1HMHhkSndnTWt6ODNLTUpVRFc4TVZlNGpRQ0d4c21ycXZ3emduNmtGQVFGRzZOZjdZTHFpcGFXRTdMOGhRT1VQNG1iOGhJT05TZjl5b0JqOXc4MlNyS0IxLVFYVFpZVUh4S2lyYUllQmNMaG4wWmI3QWd3?oc=5",
-      "summary": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-22T17:52:20+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "eac8a22ea7301564d6a6",
-      "title": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 - FNNプライムオンライン",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2Znd0cWRURV9kQUpoMWZTcHlraHBUeV9uY1I1V3ZHRUVEUlZJTzdOWGthTmtIbUNiVVExaWh6Qm03eUdqMU91Y251bEtrZw?oc=5",
-      "summary": "住宅と歯科医院の2棟全焼 火事に気づき消火活動を行った女性がやけど 命に別条なし 茨城・つくば市 FNNプライムオンライン",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "FNNプライムオンライン",
-      "sourceType": "news",
-      "publishedAt": "2026-11-22T17:48:00+00:00",
-      "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
     }
   ]
 }
