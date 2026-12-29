@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:32:15.322220+00:00",
+  "updatedAt": "2026-12-29T00:12:26.918234+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,17 +11,17 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 86
+      "count": 90
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 10
+      "count": 8
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
       "ok": true,
-      "count": 5
+      "count": 8
     },
     {
       "source": "ニュース検索：つくば市 イベント 祭り 週末",
@@ -46,6 +46,30 @@
   ],
   "articles": [
     {
+      "id": "6586f15ddd4c193c75d4",
+      "title": "【茨城県】お正月はあみプレミアム・アウトレット！三が日に毎年恒例の「NEW YEAR SALE」開催＆福袋(Happy Bag)が販売されるそうですよ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZjFfRGcwM25EUFFvMUtzUVFBT2RmampsMEhwNzJQWlhxSDRia3Z3dFZSZE9XRy00OGNfSC1LUzJsQzVuWnUzeVk1a2xITGJzS0FRQ2VBRC16MzFpUDlPaDQxZDR4eGNN?oc=5",
+      "summary": "【茨城県】お正月はあみプレミアム・アウトレット！三が日に毎年恒例の「NEW YEAR SALE」開催＆福袋(Happy Bag)が販売されるそうですよ 号外NET つくば市",
+      "category": "イベント",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T22:38:20+00:00",
+      "firstSeenAt": "2026-12-29T00:12:26.918234+00:00"
+    },
+    {
+      "id": "762161e0a0e3c1f56911",
+      "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば（テレビ朝日系（ANN）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RYlR0SU9qdXVkVGsyV2dLT20yZTBGTlRoTzZoSDZ0aGphQzhyNHEzc0hJem9SSWNRMkl4RXN5aVFnbHhyR19FN05yZDRPX0R1MGNYSDNhYl9IYmlyRndsM09uSlJsb2gyeGZUV3dHVHhGT1VpQlU2RnFPZVotRjA?oc=5",
+      "summary": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば（テレビ朝日系（ANN）） Yahoo!ニュース",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T12:15:00+00:00",
+      "firstSeenAt": "2026-12-29T00:12:26.918234+00:00"
+    },
+    {
       "id": "5dc7a28c9e96c1dd8a5b",
       "title": "ユードム、つくば市で個人番号利用事務系向け生成AIが稼働開始 ガバメントクラウド上で実現 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uREh0WjEtTnEzVUlqUi12QXlnY3pyT2ZtaThCOWZ4YkI5X0xlNEhIY1FMbUZiRHRYb3A5dG4xSzVHZVQxOXhYSDBDcGUxcHcxRVdpd3BvMXpfVE9sSmJHWHB3Qk8xeFE2RGNHV2s3NWhWOGZUMXpFQjZlTQ?oc=5",
@@ -56,6 +80,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-28T07:45:20+00:00",
       "firstSeenAt": "2026-12-28T11:32:15.322220+00:00"
+    },
+    {
+      "id": "0d9770ac026c15204baf",
+      "title": "ユードム、つくば市で個人番号利用事務系向け生成AIが稼働開始 ガバメントクラウド上で実現 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQVBlX1JNclJTajlaNkk1OXBDbUpiejhrd1VJRk5vaUgxYlZiTFJSYVhqSDI5NHh4Q0xzTS1hXzl0QXFsYWFFdFdqZHA1WFF5NVJ4RTNVdGFYNHVxWEdXbFF3bUR1cGlyMVMwd3JBZnJBZFFo?oc=5",
+      "summary": "ユードム、つくば市で個人番号利用事務系向け生成AIが稼働開始 ガバメントクラウド上で実現 Excite エキサイト",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "Excite エキサイト",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T04:15:00+00:00",
+      "firstSeenAt": "2026-12-29T00:12:26.918234+00:00"
     },
     {
       "id": "bc5d9305a1cc3ec40a74",
@@ -1126,7 +1162,7 @@
       "areas": [],
       "source": "日本経済新聞",
       "sourceType": "news",
-      "publishedAt": "2026-12-17T09:45:00+00:00",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
       "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
     },
     {
@@ -1448,18 +1484,6 @@
       "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
     },
     {
-      "id": "a7a2fa705b670359e06a",
-      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
-      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） Yahoo!ニュース",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
-    },
-    {
       "id": "6ffc4bd8634b25a1f774",
       "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
@@ -1470,6 +1494,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-15T08:00:00+00:00",
       "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
+    },
+    {
+      "id": "a7a2fa705b670359e06a",
+      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
+      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
     },
     {
       "id": "c5f2caad9a5c289844fa",
@@ -1700,6 +1736,18 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
+      "id": "aa019421d90b6c2e39a0",
+      "title": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbzAtQUJMN1hOUWRsbk1CS2p1c2hRZ211Wm15dnMxUGlJcTltc01uWTdwOERUWVZKVkpvV3lIbkJoSHJFUlEtaHVqeEZlQklBNkRwUExBR3l0c3JyM2tIUUliVnI0bmp5U1ZGS3BXQ1p3NnhHQnJBOTNJNUdsOUk?oc=5",
+      "summary": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "イベント",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
+    },
+    {
       "id": "2ec4f4fbb2b56c77ec4d",
       "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 47NEWS",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Oal9GdHVGNFNZZVc2WHVnVzA5Q2xTOTh0NUpIVHhMNm1aWlQ1VjZucVZJX21rOWxwbVJ3MU5meVFVQnFJLWlmX3NuQQ?oc=5",
@@ -1722,18 +1770,6 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
-      "id": "aa019421d90b6c2e39a0",
-      "title": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbzAtQUJMN1hOUWRsbk1CS2p1c2hRZ211Wm15dnMxUGlJcTltc01uWTdwOERUWVZKVkpvV3lIbkJoSHJFUlEtaHVqeEZlQklBNkRwUExBR3l0c3JyM2tIUUliVnI0bmp5U1ZGS3BXQ1p3NnhHQnJBOTNJNUdsOUk?oc=5",
-      "summary": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "イベント",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "firstSeenAt": "2026-12-13T09:06:40.113676+00:00"
     },
     {
       "id": "f9f21a26998cb9c0472c",
@@ -6102,44 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-22T17:48:00+00:00",
       "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
-    },
-    {
-      "id": "2539f396b6fb94c28c5f",
-      "title": "つくばマラソンが終わり、明日はイーアスつくば前の研究学園交差点 - 選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1feDdXRnNQdkczN3lNT3RJVmdsVGpHNHNpaDZSeC1JUU14d3NsOFliNjdmbExEVHZ4MlNtaXNlOEFCcEotWGR5VG9NWVlHV2k3c3BncU5DLUdNeDRFdnBz?oc=5",
-      "summary": "つくばマラソンが終わり、明日はイーアスつくば前の研究学園交差点 選挙ドットコム",
-      "category": "地域ニュース",
-      "areas": [
-        "研究学園"
-      ],
-      "source": "選挙ドットコム",
-      "sourceType": "news",
-      "publishedAt": "2026-11-22T14:21:54+00:00",
-      "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
-    },
-    {
-      "id": "56619cc90efa3207ef57",
-      "title": "【つくば市】旧小学校で楽しむ親子のハーモニー♪12月5日(土)親子ギター弾き語りユニット「JOKER」の弾き語りライブが「つくばアートスタジオたみやま」で開催されるそうですよ - 号外NET つくば市",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WbFhXUXN5cElNaFh0Q2E2X2l3aHNTUk9ja005VndJZExyNFhGbHR6MjBXTEVXTXd1SjJFdU44XzRyS2YzMEltVlBLX1J3c1NkaUIybjFHMzV1X01RQTRBYnI2cDktZW9pZ3V3?oc=5",
-      "summary": "【つくば市】旧小学校で楽しむ親子のハーモニー♪12月5日(土)親子ギター弾き語りユニット「JOKER」の弾き語りライブが「つくばアートスタジオたみやま」で開催されるそうですよ 号外NET つくば市",
-      "category": "イベント",
-      "areas": [],
-      "source": "号外NET つくば市",
-      "sourceType": "news",
-      "publishedAt": "2026-11-21T22:38:23+00:00",
-      "firstSeenAt": "2026-11-22T11:26:32.259471+00:00"
-    },
-    {
-      "id": "9791b770a94adb38f592",
-      "title": "つくば万博で活躍 連節バス、限定「復活」 「万博中央駅」を発着 牛久（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45QzFNam81dkFaSmIwY3FnTDEzb25EcWV3dlI4YXZHbXhiVlpJblc5VzVzeTBHQVhlQlhRVFh5ZHFFR2w3TWMyUFhRaE01cnBOSW9lbnNwTFFTaGVBci1DZXgwOUl0T1FaQjNMZTMwOW4tSDJoSVU5VGo2eFMycnc?oc=5",
-      "summary": "つくば万博で活躍 連節バス、限定「復活」 「万博中央駅」を発着 牛久（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "交通・生活",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-21T21:00:00+00:00",
-      "firstSeenAt": "2026-11-22T01:20:38.470014+00:00"
     }
   ]
 }
