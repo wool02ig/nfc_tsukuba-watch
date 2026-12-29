@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:59:26.491337+00:00",
+  "updatedAt": "2026-12-29T21:50:18.609872+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,12 +11,12 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 92
+      "count": 90
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -152,6 +152,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-28T04:15:00+00:00",
       "firstSeenAt": "2026-12-29T00:12:26.918234+00:00"
+    },
+    {
+      "id": "deade9473c4ad6247125",
+      "title": "ユードム、つくば市で個人番号利用事務系向け生成AIが稼働開始 ガバメントクラウド上で実現 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KU08zbzVlS1pnTjVibEdrQWxtRmdOTTBMR0RuQjU4V25JNzlxVF9hTGxPWW5tZEdMS2locHcxd3RwV3ozajVJcnI3bjBUT0RteExkckYwYlhVN3F5QkREM0tVSXd6SFM0SVRR?oc=5",
+      "summary": "ユードム、つくば市で個人番号利用事務系向け生成AIが稼働開始 ガバメントクラウド上で実現 PR TIMES",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "PR TIMES",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T04:00:02+00:00",
+      "firstSeenAt": "2026-12-29T21:50:18.609872+00:00"
     },
     {
       "id": "bc5d9305a1cc3ec40a74",
@@ -1544,18 +1556,6 @@
       "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
     },
     {
-      "id": "a7a2fa705b670359e06a",
-      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
-      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） Yahoo!ニュース",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
-    },
-    {
       "id": "6ffc4bd8634b25a1f774",
       "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbEVkc29FeGZEX1YtcGZfSEVjeEF2U1BJLUJsa1N3d19UZGVXQ2NjOVhYLUhlM0VPVXRoOFgtRlBoWHJYUkljMHFTU1V6Skxjb2EwMUFQTF9xYWIxeEEyZlM3SWg2SHdwR1RIU2t3?oc=5",
@@ -1566,6 +1566,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-15T08:00:00+00:00",
       "firstSeenAt": "2026-12-17T09:52:06.197253+00:00"
+    },
+    {
+      "id": "a7a2fa705b670359e06a",
+      "title": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyUXpRUEp6QU1jMlZPYzFXNFk4eEpnNklaVDJkbmU0YUF3SGxUWDFkTW1yZ1pmVm5IRFVyX2paRUhRR1ZyRjlCcmtEcjFSajkzNGJQbFYybjVISGliWU9JMjdVdmxvSUNRMmxTdUxBd1JrMFdFSjQ4OHFETFdQMDA?oc=5",
+      "summary": "大規模DC事業者公募を一時停止 茨城県つくば市、住民の声踏まえ（朝日新聞） Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "firstSeenAt": "2026-12-15T15:25:41.807420+00:00"
     },
     {
       "id": "c5f2caad9a5c289844fa",
@@ -1796,18 +1808,6 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
-      "id": "b4c1b05d01b5789462f6",
-      "title": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 - 四国新聞",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1Y4dk9ENEZ5R04zOXpSU1RWcWFjQklpTktJMGtJTW84Z3ZyQWZ6bER2YW1RSlBURl9rRW5DNE00VjAyVkdXWFZQSkc0UjE1TUh0RkRuWHNpZEdUR2pPdGtoTUJFSFpuVHMxMTBCLXJjdUhLXzhESk1SQ18yTUdta0gxdk9UcVl0YUZQcDlQZkRzWGpKeVdhZDZsWThWUnlMM1RQS0gyQXU2X0pR?oc=5",
-      "summary": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 四国新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "四国新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
-    },
-    {
       "id": "aa019421d90b6c2e39a0",
       "title": "つくば市 DC業者募集 一時停止 環境影響の声受け（茨城新聞クロスアイ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbzAtQUJMN1hOUWRsbk1CS2p1c2hRZ211Wm15dnMxUGlJcTltc01uWTdwOERUWVZKVkpvV3lIbkJoSHJFUlEtaHVqeEZlQklBNkRwUExBR3l0c3JyM2tIUUliVnI0bmp5U1ZGS3BXQ1p3NnhHQnJBOTNJNUdsOUk?oc=5",
@@ -1842,6 +1842,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
+      "id": "b4c1b05d01b5789462f6",
+      "title": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 - 四国新聞",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1Y4dk9ENEZ5R04zOXpSU1RWcWFjQklpTktJMGtJTW84Z3ZyQWZ6bER2YW1RSlBURl9rRW5DNE00VjAyVkdXWFZQSkc0UjE1TUh0RkRuWHNpZEdUR2pPdGtoTUJFSFpuVHMxMTBCLXJjdUhLXzhESk1SQ18yTUdta0gxdk9UcVl0YUZQcDlQZkRzWGpKeVdhZDZsWThWUnlMM1RQS0gyQXU2X0pR?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 四国新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "四国新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
     },
     {
       "id": "f9f21a26998cb9c0472c",
@@ -2768,6 +2780,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
+    },
+    {
+      "id": "9310f01297519b9e1d64",
+      "title": "茨城県つくば市へ企業版ふるさと納税を行いました - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VLTE1cm9PMHBzTEtMcXU5OVF3N2FGMGhQOF9RX3Q0amJER3RDS0NmaS1CNS1vTXJTZmhDenA5UWVFRGctLWhPaHVXdnJ4TEFlN0xmU3VqQnlUU3FYRTJIbWJuYTl1Z0FOYVd3?oc=5",
+      "summary": "茨城県つくば市へ企業版ふるさと納税を行いました PR TIMES",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "PR TIMES",
+      "sourceType": "news",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "firstSeenAt": "2026-12-29T21:50:18.609872+00:00"
     },
     {
       "id": "8059f355519c621ccf2b",
@@ -6114,30 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-23T05:15:36+00:00",
       "firstSeenAt": "2026-11-25T23:37:30.658029+00:00"
-    },
-    {
-      "id": "9c1ab773c16e45536125",
-      "title": "「スローランニング」で健康に 10分間でも効果、筑波大チーム（共同通信） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83akhTbEJ5bHBZaGhnQTlLanJqSlpScndiVWNVY0tfNlB6U2l2QzF6QmF3RHZ3VUJJNElUVHBMdlZtWEo0NUZQTEVCcHlkdGFIRGFVMHJQbFVBeTNyVmZDUnZpN2JuZzk4aDgycHIya0s1ZWs2SXpFWnRBbExtSk0?oc=5",
-      "summary": "「スローランニング」で健康に 10分間でも効果、筑波大チーム（共同通信） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T05:08:46+00:00",
-      "firstSeenAt": "2026-11-26T12:36:36.164606+00:00"
-    },
-    {
-      "id": "488284bbe3897abcfe4d",
-      "title": "「公害防止協定のように数値目標、常時モニタリング、緊急時規定を」歌川学さん【データセンターを議論しよう1】上 - NEWSつくば",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FeklKcWFrWVFKR3dSY2pLdU1pbHRCMUlKVnRLVFEtaFVCREh2Q3RiVHJpcmRhRXEtdmpqekNSU0N6cUZqLVdtbmRzQQ?oc=5",
-      "summary": "「公害防止協定のように数値目標、常時モニタリング、緊急時規定を」歌川学さん【データセンターを議論しよう1】上 NEWSつくば",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "NEWSつくば",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T02:46:49+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
     }
   ]
 }
