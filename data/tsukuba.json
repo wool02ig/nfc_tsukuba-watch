@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:46:23.108372+00:00",
+  "updatedAt": "2026-12-30T21:25:22.709615+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,12 +11,12 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 89
+      "count": 90
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -31,7 +31,7 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
@@ -46,10 +46,22 @@
   ],
   "articles": [
     {
+      "id": "75421b3d5ea75861acc1",
+      "title": "うつ症状、脳波で早期把握 筑波大チーム「風邪のときの体温計の役割」 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wMzBhZkR2Rk5Fd012czNPV1BLWXJraGptNndWMXdnNXpDYXZKVHVrTnRUODYwYU5LN2NFWHZRZ2Z5UkxSOEFpNVJqenk0endxdW5HcGhvTVhDdHY0cENkLU1YTW44VHEzRE5rTQ?oc=5",
+      "summary": "うつ症状、脳波で早期把握 筑波大チーム「風邪のときの体温計の役割」 日本経済新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "日本経済新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-30T08:53:45+00:00",
+      "firstSeenAt": "2026-12-30T21:25:22.709615+00:00"
+    },
+    {
       "id": "763aa519e98184472fa7",
-      "title": "完全個室のドライヘッドスパが、つくば市で開業一周年。“頭を休める時間”を日常の選択肢にする、二年目へ - PR TIMES",
+      "title": "完全個室のドライヘッドスパが、つくば市で開業一周年。初回限定価格キャンペーンを実施、“頭を休める時間”を日常の選択肢に - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82bGJyUG9mUEVVV0pYSlUyUUhBMDdGZ1V3SkdmUG9wZnd6RFhfWVY5MVhXdWNwWXIxOHlzakpTclpYXzFXeS01RzRBeGhpSllIcmNHUmpyWExhWUFfemJvNXBoT2xCV19vVDRV?oc=5",
-      "summary": "完全個室のドライヘッドスパが、つくば市で開業一周年。“頭を休める時間”を日常の選択肢にする、二年目へ PR TIMES",
+      "summary": "完全個室のドライヘッドスパが、つくば市で開業一周年。初回限定価格キャンペーンを実施、“頭を休める時間”を日常の選択肢に PR TIMES",
       "category": "地域ニュース",
       "areas": [],
       "source": "PR TIMES",
@@ -1880,6 +1892,30 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
+      "id": "2877c76a47f0f15a0793",
+      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wZXZ0ek53OWw0Skg3LXdBSC01N0hfYjBGT1RIbmhpeTNRRVR3NThpekc3d0dWbl9MLVBtN1ZiY1JKTzFTR0puRU5VMFU0dDh1ZF9FZnFlbmFualJpb0E?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 沖縄タイムス社",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "沖縄タイムス社",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
+      "id": "0afdb37675e310d428b0",
+      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース - 福井新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DeFJGMHUzRW9lbGozMGFtMjE1ZktHNElxTGpqck5oVnF6bktnSGxfenJaTUFKVEVvVGZvUWs1Q2ZiWlE2UE9KWkVYX3hJaElVMGpwZXpnRDQyQVRPb1E?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース 福井新聞社",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "福井新聞社",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
+    },
+    {
       "id": "4d849fddc613ca83d50a",
       "title": "諏訪飛行士、つくば市訪問 - 中国新聞デジタル",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbWl1Yk9hYUhQM1czelZkQm5kazdqVGw2Xzl6bENmYmRTaEQxWlJzZDdxZXBaTEd4YUFGT21QazQ2QjY3aElKa3ZBRXlqcFYxSjFXMGcxS3JUdw?oc=5",
@@ -2060,18 +2096,6 @@
       "firstSeenAt": "2026-12-19T00:30:31.974406+00:00"
     },
     {
-      "id": "0afdb37675e310d428b0",
-      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース - 福井新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DeFJGMHUzRW9lbGozMGFtMjE1ZktHNElxTGpqck5oVnF6bktnSGxfenJaTUFKVEVvVGZvUWs1Q2ZiWlE2UE9KWkVYX3hJaElVMGpwZXpnRDQyQVRPb1E?oc=5",
-      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 | 全国のニュース 福井新聞社",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "福井新聞社",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T02:31:07+00:00",
-      "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
-    },
-    {
       "id": "19e6beb706fb45dad24e",
       "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 新潟日報",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EV2lGSnJZLWx2TUJwNllxSjZVMzUweS01RG9YZWhWZjNBQml1Mzh0QmVyUkVlQWtvc0YtZ3BqQmlkdHJ2UXg5SWRSNU5sV2NiRU1lZl9TYUpRNFdKLWc?oc=5",
@@ -2117,18 +2141,6 @@
       "source": "日本海新聞",
       "sourceType": "news",
       "publishedAt": "2026-12-14T02:31:07+00:00",
-      "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
-    },
-    {
-      "id": "2877c76a47f0f15a0793",
-      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wZXZ0ek53OWw0Skg3LXdBSC01N0hfYjBGT1RIbmhpeTNRRVR3NThpekc3d0dWbl9MLVBtN1ZiY1JKTzFTR0puRU5VMFU0dDh1ZF9FZnFlbmFualJpb0E?oc=5",
-      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 沖縄タイムス社",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "沖縄タイムス社",
-      "sourceType": "news",
-      "publishedAt": "2026-12-14T02:31:03+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
@@ -6126,18 +6138,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-23T08:00:00+00:00",
       "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "f936ee0dce7f52a0a591",
-      "title": "「スローランニング」で健康に 10分間でも効果、筑波大チーム - 47NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QUGFjaDh3UVIxekpFcWlFbU4zTFRWSTRnX19Ic19iWmV1YzRxVDE1aGF2dEdyb2FvN0VRZjNZeF9qaTJVMWtibGxFSQ?oc=5",
-      "summary": "「スローランニング」で健康に 10分間でも効果、筑波大チーム 47NEWS",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "47NEWS",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T05:31:00+00:00",
-      "firstSeenAt": "2026-11-24T13:44:18.108317+00:00"
     }
   ]
 }
