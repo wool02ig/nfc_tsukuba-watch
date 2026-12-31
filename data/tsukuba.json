@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T21:25:22.709615+00:00",
+  "updatedAt": "2026-12-31T10:57:10.546427+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -31,20 +31,58 @@
     {
       "source": "ニュース検索：つくば市 交通 つくばエクスプレス 道路",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
       "ok": true,
-      "count": 0
+      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "fc53a2371bfae75a0a15",
+      "title": "茨城県つくば市にある、リサイクル技術の開発や廃製品の分析などを担う「SURE PROST」（産業技術総合研究所提供） - 都市鉱山、茨城に拠点集積 新技術開発で活用促進へ - 写真・画像(1/1) - 西日本新聞me",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IWklXNDB6akpxQTQtX25ZVnZab0UtX2NuNXdtemNxaW5NMDNzNW94SWZ0STh0TUltZlRKdFRvd1VBX3NTUEw4ZFFmSEFPQ2pLZjZqV3BZVQ?oc=5",
+      "summary": "茨城県つくば市にある、リサイクル技術の開発や廃製品の分析などを担う「SURE PROST」（産業技術総合研究所提供） - 都市鉱山、茨城に拠点集積 新技術開発で活用促進へ - 写真・画像(1/1) 西日本新聞me",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "西日本新聞me",
+      "sourceType": "news",
+      "publishedAt": "2026-12-31T07:05:29+00:00",
+      "firstSeenAt": "2026-12-31T10:57:10.546427+00:00"
+    },
+    {
+      "id": "e7cb3d80ac27bd245bc6",
+      "title": "〈雲の海を追う 筑波山観察記〉（9）季節の違い、鮮明に - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vNGlCTnk1b0JBUG5JcFhvalRVbnFhRThGZEJUNHlSbHFsb2RCZl94Q2Z2Ym82V1lxeThaY3NWUkN1NDNjRGtKd2hGRjdIR1ZhYW9j?oc=5",
+      "summary": "〈雲の海を追う 筑波山観察記〉（9）季節の違い、鮮明に 東京新聞",
+      "category": "地域ニュース",
+      "areas": [
+        "筑波山"
+      ],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-30T22:41:25+00:00",
+      "firstSeenAt": "2026-12-31T10:57:10.546427+00:00"
+    },
+    {
+      "id": "02467c93b958c21516b4",
+      "title": "【つくば市】2026年もご愛読感謝申し上げます。今年の「号外NETつくば市」アクセスランキングを発表いたします！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ETW1RS2p5QWVjMXZXOHgyVzQ4Tlp4WjJ5Q0xQSGw0OVlzbHJiazVNUXVQeW5yQVY2UjRsOGNYMWZKY2kySmdCRS01Z09ES2Q0TjNUWVhZX2x1UndvT1JBTQ?oc=5",
+      "summary": "【つくば市】2026年もご愛読感謝申し上げます。今年の「号外NETつくば市」アクセスランキングを発表いたします！ 号外NET つくば市",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-30T22:38:16+00:00",
+      "firstSeenAt": "2026-12-31T10:57:10.546427+00:00"
+    },
     {
       "id": "75421b3d5ea75861acc1",
       "title": "うつ症状、脳波で早期把握 筑波大チーム「風邪のときの体温計の役割」 - 日本経済新聞",
@@ -6101,42 +6139,6 @@
       "source": "日刊スポーツ",
       "sourceType": "news",
       "publishedAt": "2026-11-23T08:41:58+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "451856463cee78bc4191",
-      "title": "茨城：学園都市１万人疾走 つくばマラソンに熱い声援 ：地域ニュース - 読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GSXl4S0pqUGRBXzZubzZrbHp0eF9mblo1SEt2ZjFpRkt4UE02NTZKYnpEZmY5akpaSkRlR0JvMlB5Q1poRVo1clI5VEZVNTVfVV9yck9Wd2hURUx4X1g3ZGtVaTlHazlTc1lNVldLcnRwZzQ?oc=5",
-      "summary": "茨城：学園都市１万人疾走 つくばマラソンに熱い声援 ：地域ニュース 読売新聞",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "読売新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T08:00:00+00:00",
-      "firstSeenAt": "2026-11-22T21:03:55.168918+00:00"
-    },
-    {
-      "id": "92ab6f410d3b93aa17a6",
-      "title": "「スローランニング」で健康に １０分間でも効果、筑波大チーム - 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yX3NwdER2bjUxNjhXR1Q1SE81LVdUTFdVQ0VybjFXU0hUNmoxMXpMUm5feXN2UmJ1S0lzS3ZDaEhQbXd1NXFzVHRPMGlOcUZfdnZsQUt3dEZzdktJNmc?oc=5",
-      "summary": "「スローランニング」で健康に １０分間でも効果、筑波大チーム 沖縄タイムス社",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "沖縄タイムス社",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T08:00:00+00:00",
-      "firstSeenAt": "2026-12-18T09:37:53.309538+00:00"
-    },
-    {
-      "id": "4c07ce714fdac391535f",
-      "title": "つくばで約340軒停電【まとめ】（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pNVVkLUNuTjdwcEh2ZmNxSlpUYUxSZUIxSzN2cU56Q29hRnZJRzZyNFZ6d2JZZjN6STFCV21NY2J0bGZVY1ZueFloVTl0RzducXgxT3p0cFdBU3ZpLUpvX1JqZjQwSmZBWjVBbzBNbFBzRXZvOXdUYms5SHdQbUU?oc=5",
-      "summary": "つくばで約340軒停電【まとめ】（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "防災・安全",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T08:00:00+00:00",
       "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
     }
   ]
