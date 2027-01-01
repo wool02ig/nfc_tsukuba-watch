@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:24:30.379360+00:00",
+  "updatedAt": "2027-01-01T11:06:18.955331+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "ニュース検索：つくば市 ニュース",
       "ok": true,
-      "count": 88
+      "count": 87
     },
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
@@ -41,10 +41,34 @@
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
       "ok": true,
-      "count": 1
+      "count": 0
     }
   ],
   "articles": [
+    {
+      "id": "6a513b69e377b60788fe",
+      "title": "「知と驚きの殿堂150年 国立科学博物館」②筑波編 過去から学び未来を考える 知の成果「至宝」ずらり - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBORTN3djlGYXFfeS1yYndVMGRWMmdxQkNYc1NKMTlKUDl3RnpXS0lGRnlrS0JxQzl0c3gyUndWRFM1QmZhc0dKdTZFZw?oc=5",
+      "summary": "「知と驚きの殿堂150年 国立科学博物館」②筑波編 過去から学び未来を考える 知の成果「至宝」ずらり 47NEWS",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "47NEWS",
+      "sourceType": "news",
+      "publishedAt": "2027-01-01T07:21:47+00:00",
+      "firstSeenAt": "2027-01-01T11:06:18.955331+00:00"
+    },
+    {
+      "id": "f9941b48d884b213676a",
+      "title": "【つくば市】2027年つくばに何ができる？今年開店予定のお店をチェック！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ocFhUanFhNVpCNU1yMEZ3VE1EQkJCSU8wSndCcUU0aE1SbEQyWHAwN1czUUZQRXF0SXYxTlE1TGlCa0YwQzQwVUw5dFRHaDhOUk9vYVhVRTlFdHNTX3FFcVh3Yw?oc=5",
+      "summary": "【つくば市】2027年つくばに何ができる？今年開店予定のお店をチェック！ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2026-12-31T22:38:00+00:00",
+      "firstSeenAt": "2027-01-01T11:06:18.955331+00:00"
+    },
     {
       "id": "fc53a2371bfae75a0a15",
       "title": "茨城県つくば市にある、リサイクル技術の開発や廃製品の分析などを担う「SURE PROST」（産業技術総合研究所提供） - 都市鉱山、茨城に拠点集積 新技術開発で活用促進へ - 写真・画像(1/1) - 西日本新聞me",
@@ -70,6 +94,20 @@
       "sourceType": "news",
       "publishedAt": "2026-12-30T22:41:25+00:00",
       "firstSeenAt": "2026-12-31T10:57:10.546427+00:00"
+    },
+    {
+      "id": "ad044ea729ecaf2ca08f",
+      "title": "〈雲の海を追う 筑波山観察記〉（9）季節の違い、鮮明に - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PVmtDWDJIRUZneVFFRHMzY3VfVFBOWll5bzNkelhtdXlJNU9iX21EYUtKOW1TS0w1UFNnRVZNdUtOeko2UmMxX2dfWGhSdUh5VUVLa1puTTMxV3c2bWVKbmtBOFEydVVGUXk0NkVKZ1hCelnSAXhBVV95cUxNNHNGUHREMzNCWEhmZVZ2V21JVldUVExZcGxIRXJtT3Zsc1pnSE12TVV4M1N6dmQwV2JPeXI3elpwSnhDc1FPTEtXN3QyaW1obWFqbE1FNnZ4Wmx3NHpTVm44ZUdZRWl4UzI1LWZCSTlETTc5N3FydHk?oc=5",
+      "summary": "〈雲の海を追う 筑波山観察記〉（9）季節の違い、鮮明に ｄメニューニュース",
+      "category": "地域ニュース",
+      "areas": [
+        "筑波山"
+      ],
+      "source": "ｄメニューニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-30T22:41:00+00:00",
+      "firstSeenAt": "2027-01-01T11:06:18.955331+00:00"
     },
     {
       "id": "02467c93b958c21516b4",
@@ -202,6 +240,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-28T12:15:00+00:00",
       "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
+    },
+    {
+      "id": "9c2b5de3a5c6e7f0fd1e",
+      "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば – Quebee キュエビー - QAB 琉球朝日放送",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2RllmdHcwTHJhZjBRS3JjeklCMVdoeTR3ZlcydU5Yck8wZ0doOXpMeXBXaDBCMlQ1UUZReDBtdzVBNnQtS1M0czdJWjkyNmtRZ2tPNEMySE8?oc=5",
+      "summary": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば – Quebee キュエビー QAB 琉球朝日放送",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "QAB 琉球朝日放送",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T12:15:00+00:00",
+      "firstSeenAt": "2027-01-01T11:06:18.955331+00:00"
     },
     {
       "id": "762161e0a0e3c1f56911",
@@ -362,6 +412,20 @@
       "sourceType": "news",
       "publishedAt": "2026-12-25T12:02:44+00:00",
       "firstSeenAt": "2026-12-25T20:34:12.644059+00:00"
+    },
+    {
+      "id": "943795c64870f78602d2",
+      "title": "筑波山神社（つくば市） 令 和8年12月25日放送 - www.pref.ibaraki.jp",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNWdpT2Q3NEUwRnpUekx5cmdBX2MzSUlWZm1yVXN0c1JnaEs1U0V2c2k4SDNIazVvdS0xbTRKdXJ3NlhpOUQ2b1duZ2pWdjFsdkM3bjFKbGRJZS1XOFVLM2JqeGtNekVCTUVsSi1EdHdfQ3puZ1V0Q25QTkJyWTNuc1VUV1c?oc=5",
+      "summary": "筑波山神社（つくば市） 令 和8年12月25日放送 www.pref.ibaraki.jp",
+      "category": "地域ニュース",
+      "areas": [
+        "筑波山"
+      ],
+      "source": "www.pref.ibaraki.jp",
+      "sourceType": "news",
+      "publishedAt": "2026-12-25T08:00:00+00:00",
+      "firstSeenAt": "2027-01-01T11:06:18.955331+00:00"
     },
     {
       "id": "8b8b6143b314f9c40250",
@@ -1042,18 +1106,6 @@
       "firstSeenAt": "2026-12-19T23:52:36.978331+00:00"
     },
     {
-      "id": "dddf8eeba18511354bdb",
-      "title": "つくば市のDC事業者募集「事業を前に進めるため」一時停止 住民不安を受け条件など見直しへ - 東京新聞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OZE1ySHVUZHQ5WDM4N1ZpZTctbWgtSzlMOFNVWXIzYjF1bnotcXlHQkpIMVd1Tkd6U0YtM1JDeTRfOWVldlR5bkZaME5jN19ZOGZv?oc=5",
-      "summary": "つくば市のDC事業者募集「事業を前に進めるため」一時停止 住民不安を受け条件など見直しへ 東京新聞",
-      "category": "イベント",
-      "areas": [],
-      "source": "東京新聞",
-      "sourceType": "news",
-      "publishedAt": "2026-12-19T08:00:00+00:00",
-      "firstSeenAt": "2026-12-19T00:30:31.974406+00:00"
-    },
-    {
       "id": "5f223a01333d4f406f84",
       "title": "つくば市大穂のデータセンター建設 公開説明会求める請願を市議会が全会一致で採択 - 東京新聞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtZHBYQU1LaEhVbENiT0IwSVdDMmRmVmFfMFplaXhVNHlHU0RMdXoyVEo1dlhDcHdTMFpRLTdncl82Rjk0UkJjOFJ5R0ZBZ0xEZ1Fv?oc=5",
@@ -1066,6 +1118,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-19T08:00:00+00:00",
       "firstSeenAt": "2026-12-19T09:15:03.673252+00:00"
+    },
+    {
+      "id": "dddf8eeba18511354bdb",
+      "title": "つくば市のDC事業者募集「事業を前に進めるため」一時停止 住民不安を受け条件など見直しへ - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OZE1ySHVUZHQ5WDM4N1ZpZTctbWgtSzlMOFNVWXIzYjF1bnotcXlHQkpIMVd1Tkd6U0YtM1JDeTRfOWVldlR5bkZaME5jN19ZOGZv?oc=5",
+      "summary": "つくば市のDC事業者募集「事業を前に進めるため」一時停止 住民不安を受け条件など見直しへ 東京新聞",
+      "category": "イベント",
+      "areas": [],
+      "source": "東京新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-19T08:00:00+00:00",
+      "firstSeenAt": "2026-12-19T00:30:31.974406+00:00"
     },
     {
       "id": "b25add27eb4622abcb5d",
@@ -3170,18 +3234,6 @@
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
-      "id": "d0e2a98e70b106594875",
-      "title": "つくば市の巨大データセンター計画 市・事業者・住民による三者協議会を設立へ | 政・経 | ニュース一覧 - LuckyFM茨城放送",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU2kyWkZtNlpGaW5XX3l6cGdHaU1KQ3ZxTFItMHVqY2phWVBXVi1OTnNhMzk2Y3huaFNDbEE5a00tUHFrSnVsajJyalVQanp3MDBJT3RR?oc=5",
-      "summary": "つくば市の巨大データセンター計画 市・事業者・住民による三者協議会を設立へ | 政・経 | ニュース一覧 LuckyFM茨城放送",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "LuckyFM茨城放送",
-      "sourceType": "news",
-      "publishedAt": "2026-12-08T09:28:21+00:00",
-      "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
-    },
-    {
       "id": "79183224018389e9204f",
       "title": "ペッコリ妄想移住ファイル 茨城県つくば市前編【ZIP!】 - TVer",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03LUZJSnh3NEZxbHltUmk1Tm9RdURMR00xX29WLUFXOFY5STRnYTF0dDAyS18wU3MtRnZKdWlUVzJjeTdDYmx2c0dNOA?oc=5",
@@ -3206,6 +3258,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-08T08:00:00+00:00",
       "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
+    },
+    {
+      "id": "d0e2a98e70b106594875",
+      "title": "つくば市の巨大データセンター計画 市・事業者・住民による三者協議会を設立へ | 政・経 | ニュース一覧 - LuckyFM茨城放送",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU2kyWkZtNlpGaW5XX3l6cGdHaU1KQ3ZxTFItMHVqY2phWVBXVi1OTnNhMzk2Y3huaFNDbEE5a00tUHFrSnVsajJyalVQanp3MDBJT3RR?oc=5",
+      "summary": "つくば市の巨大データセンター計画 市・事業者・住民による三者協議会を設立へ | 政・経 | ニュース一覧 LuckyFM茨城放送",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "LuckyFM茨城放送",
+      "sourceType": "news",
+      "publishedAt": "2026-12-08T08:00:00+00:00",
+      "firstSeenAt": "2026-12-16T22:38:45.063615+00:00"
     },
     {
       "id": "131f973de6bd659fed6b",
@@ -6077,68 +6141,6 @@
       "source": "Yahoo!ニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-23T21:13:44+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "5888a023693522facbcb",
-      "title": "【つくば市】11/24 最高18℃、最低4℃、昼間は雨の可能性、やや風がある予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDBtYjRGTlJ5OF9XR2twbDF6UGtPdHVjQ3JVV0h2UEVhTVlGeUFPYjI3TFJ4cUQ3RUREVEhXSGxCTkVZQmYtYzhEamlwTl9xWDJndzJhU1dPUGcyS0dxX1I1cUhiUThheUdpUWtsNU1tYURXR2VMWlBxYm4tcHlKUDhNTGFEdE9mdTY5eEt3?oc=5",
-      "summary": "【つくば市】11/24 最高18℃、最低4℃、昼間は雨の可能性、やや風がある予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T20:43:55+00:00",
-      "firstSeenAt": "2026-11-24T13:44:18.108317+00:00"
-    },
-    {
-      "id": "7442607f3c562fa75154",
-      "title": "【サステナスクエア管理課】パートタイム会計年度任用職員募集（令和9年1月1日採用）",
-      "url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/seikatsukankyobusasutenasukueakanrika/gyomuannai/3/19338.html",
-      "summary": "",
-      "category": "イベント",
-      "areas": [],
-      "source": "つくば市公式",
-      "sourceType": "official",
-      "publishedAt": "2026-11-23T15:00:00+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "ac0d2009a3b1fc6abf1f",
-      "title": "イーアスつくば前の研究学園交差点での大辻立ち、櫻井祥子参議院議員 - 選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WWXBGakFjVVFvQVhHbGFJTmk1Q3FTY1VGaTE3YlczbW01cFpTcEtMZWR1RlIzX2dQa21iX1VIM210Y1pSTXFqakZvUU44ZGVYLWRoZkVTTklycTdfR1h3?oc=5",
-      "summary": "イーアスつくば前の研究学園交差点での大辻立ち、櫻井祥子参議院議員 選挙ドットコム",
-      "category": "地域ニュース",
-      "areas": [
-        "研究学園"
-      ],
-      "source": "選挙ドットコム",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T14:26:54+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "c71f423157acd75da12d",
-      "title": "連載:迫る県議選 選挙区情勢》(11) 牛久市 下妻市 つくばみらい市（茨城新聞クロスアイ - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fdVJOSXRDXzM2UlQwVU5mMDZBeGQwY3R6aGRWQnI1V3dESS1nUmdkai13cFVEX2VKakk1bm5UNTFIUldjeWsxdTNaSTR1VFFSa1ZySlc0c3N0NDZyN0RkdzVZWUxwei1EU2VwY0FacDNFbDU5Y1kwd2pPdHF2YTA?oc=5",
-      "summary": "連載:迫る県議選 選挙区情勢》(11) 牛久市 下妻市 つくばみらい市（茨城新聞クロスアイ Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T14:11:00+00:00",
-      "firstSeenAt": "2026-11-24T13:44:18.108317+00:00"
-    },
-    {
-      "id": "f6b9dd4365532c157547",
-      "title": "スローランニングで健康に 10分間でも効果、筑波大 - 日刊スポーツ",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJFTG9JeUw1ZVNvSnFJRWFYZTBpNmZQR3NBODB0WEtqV2xBdy1uOVdvQlpiUnUzc2ZfOW83ekxFQTVCUDNWMldQdW1ZY1ZTSEtHbW8zZTdOd2FaQVVhME4tNW9lVzZoTXYyMFZkb0J3LVBUTnRYY1lTY3hya0R5RWw1dlE1QTIwQ2MxWlV3?oc=5",
-      "summary": "スローランニングで健康に 10分間でも効果、筑波大 日刊スポーツ",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "日刊スポーツ",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T08:41:58+00:00",
       "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
     }
   ]
