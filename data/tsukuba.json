@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T11:06:18.955331+00:00",
+  "updatedAt": "2027-01-01T21:42:14.859908+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -36,7 +36,7 @@
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
@@ -56,6 +56,18 @@
       "sourceType": "news",
       "publishedAt": "2027-01-01T07:21:47+00:00",
       "firstSeenAt": "2027-01-01T11:06:18.955331+00:00"
+    },
+    {
+      "id": "a1c962372e1ae337ffd4",
+      "title": "築70年の土浦・公園ビルに若者らが新規出店 ギャラリー、古着店など - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VVdwaFl2YzRxaDBFM3hYMGxHSlRodHJhRGJldEt2NEoyT0NJTXFvRWdGZFJ3djFjbnRTdzZpRExtaUptNHN4R3FDaw?oc=5",
+      "summary": "築70年の土浦・公園ビルに若者らが新規出店 ギャラリー、古着店など NEWSつくば",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "NEWSつくば",
+      "sourceType": "news",
+      "publishedAt": "2027-01-01T01:00:00+00:00",
+      "firstSeenAt": "2027-01-01T21:42:14.859908+00:00"
     },
     {
       "id": "f9941b48d884b213676a",
@@ -230,6 +242,18 @@
       "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
     },
     {
+      "id": "762161e0a0e3c1f56911",
+      "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば（テレビ朝日系（ANN）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RYlR0SU9qdXVkVGsyV2dLT20yZTBGTlRoTzZoSDZ0aGphQzhyNHEzc0hJem9SSWNRMkl4RXN5aVFnbHhyR19FN05yZDRPX0R1MGNYSDNhYl9IYmlyRndsM09uSlJsb2gyeGZUV3dHVHhGT1VpQlU2RnFPZVotRjA?oc=5",
+      "summary": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば（テレビ朝日系（ANN）） Yahoo!ニュース",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-28T12:15:00+00:00",
+      "firstSeenAt": "2026-12-29T00:12:26.918234+00:00"
+    },
+    {
       "id": "89e6c7ef3e7cb0326d7f",
       "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば - テレ朝NEWS",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHV2xmemFES2kwWGxNeXRGZG54ekZ4U1pxSXdsUVJlUFJRM2dnTHhiMzZ6X1M5SVRPNk1SLW1tN3NrVjhHSG1NQWozVGhxR2wybFJuOXRyTi15OG0yV19reEVsNmhxNmIyX2s5V1VBcXluQQ?oc=5",
@@ -252,18 +276,6 @@
       "sourceType": "news",
       "publishedAt": "2026-12-28T12:15:00+00:00",
       "firstSeenAt": "2027-01-01T11:06:18.955331+00:00"
-    },
-    {
-      "id": "762161e0a0e3c1f56911",
-      "title": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RYlR0SU9qdXVkVGsyV2dLT20yZTBGTlRoTzZoSDZ0aGphQzhyNHEzc0hJem9SSWNRMkl4RXN5aVFnbHhyR19FN05yZDRPX0R1MGNYSDNhYl9IYmlyRndsM09uSlJsb2gyeGZUV3dHVHhGT1VpQlU2RnFPZVotRjA?oc=5",
-      "summary": "飲食店でノロウイルス集団食中毒 14人が症状訴える茨城・つくば（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "category": "店舗・グルメ",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-28T12:15:00+00:00",
-      "firstSeenAt": "2026-12-29T00:12:26.918234+00:00"
     },
     {
       "id": "5dc7a28c9e96c1dd8a5b",
@@ -6129,18 +6141,6 @@
       "source": "ニコニコニュース",
       "sourceType": "news",
       "publishedAt": "2026-11-24T01:21:17+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
-    },
-    {
-      "id": "d39496f37bea6b86afa9",
-      "title": "【つくば市】11/24 最高18℃、最低4℃、昼間は雨の可能性、やや風がある予想【朝版】 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LVHFQcFhwa0JQRktkWjVlWmNJRVR2UDJfd2ZPNC1CNWtJRXdFYndaVXFuYVMtc0d0Z2VGUGZkSjNrMUgxZjBMMHhpVGs2UlkydU53TXItdEJlWVZBaHB2cnJkUS1JY0tpRzd3aC1qT2pteXZYM1FUbVhiNjJ2V00?oc=5",
-      "summary": "【つくば市】11/24 最高18℃、最低4℃、昼間は雨の可能性、やや風がある予想【朝版】 Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-23T21:13:44+00:00",
       "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
     }
   ]
