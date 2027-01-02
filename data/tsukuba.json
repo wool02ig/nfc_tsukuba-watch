@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:42:14.859908+00:00",
+  "updatedAt": "2027-01-02T10:24:52.928318+00:00",
   "articleCount": 500,
   "sources": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "ニュース検索：つくば市 新店舗 開店 閉店",
       "ok": true,
-      "count": 6
+      "count": 8
     },
     {
       "source": "ニュース検索：つくば市 再開発 建設 商業施設",
@@ -36,7 +36,7 @@
     {
       "source": "ニュース検索：つくば市 防災 災害 警報",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "source": "ニュース検索：つくば市 研究学園 みどりの 万博記念公園 陣場",
@@ -45,6 +45,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "667d05a852d5f9217fdf",
+      "title": "つくばの活龍本店、吾妻小の児童が原価から考えた鯛塩ラーメンを販売 - とれまがニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tRGtJUVJZTHFaTDNTbVU5N2szTE5ZWFZJTlZCUEpjazBWRnZtdVJIUXpSSlpmckVFRGJWTjdXWXZwdVp3WXJwcDUxNFZIQTk1WkFEellsbkM0dF9nd09kMmZR?oc=5",
+      "summary": "つくばの活龍本店、吾妻小の児童が原価から考えた鯛塩ラーメンを販売 とれまがニュース",
+      "category": "店舗・グルメ",
+      "areas": [
+        "つくば駅周辺"
+      ],
+      "source": "とれまがニュース",
+      "sourceType": "news",
+      "publishedAt": "2027-01-02T03:02:08+00:00",
+      "firstSeenAt": "2027-01-02T10:24:52.928318+00:00"
+    },
+    {
+      "id": "98c51854198633f5eaf0",
+      "title": "【つくば市】昨年(2026年)年末に「豚ストロンガー」という気になるラーメンのお店がオープンしていました…！ - 号外NET つくば市",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RSFR1Y0ZDc3FxeU5VbkxXSVpOYUdWdFFIZ3E2QkFvcXo5RW9xRjNITmo0WFhSblVIYnNtMUJQTVFlakFCTGZXbWpvek9EWXF4NXRlZVdXNHNBN1VFNWxDN1hHUQ?oc=5",
+      "summary": "【つくば市】昨年(2026年)年末に「豚ストロンガー」という気になるラーメンのお店がオープンしていました…！ 号外NET つくば市",
+      "category": "店舗・グルメ",
+      "areas": [],
+      "source": "号外NET つくば市",
+      "sourceType": "news",
+      "publishedAt": "2027-01-01T22:38:33+00:00",
+      "firstSeenAt": "2027-01-02T10:24:52.928318+00:00"
+    },
     {
       "id": "6a513b69e377b60788fe",
       "title": "「知と驚きの殿堂150年 国立科学博物館」②筑波編 過去から学び未来を考える 知の成果「至宝」ずらり - 47NEWS",
@@ -1970,16 +1996,16 @@
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
     },
     {
-      "id": "b4c1b05d01b5789462f6",
-      "title": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 - 四国新聞",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1Y4dk9ENEZ5R04zOXpSU1RWcWFjQklpTktJMGtJTW84Z3ZyQWZ6bER2YW1RSlBURl9rRW5DNE00VjAyVkdXWFZQSkc0UjE1TUh0RkRuWHNpZEdUR2pPdGtoTUJFSFpuVHMxMTBCLXJjdUhLXzhESk1SQ18yTUdta0gxdk9UcVl0YUZQcDlQZkRzWGpKeVdhZDZsWThWUnlMM1RQS0gyQXU2X0pR?oc=5",
-      "summary": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 四国新聞",
+      "id": "27c740868c6e8469bc88",
+      "title": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 - 岩手日報",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TNEpRV3N0VjVFejZmLTBxTEZOZ29GbHFJYmtPdXE1aGFXZThrLTN5b0REdUtpNlFtRnhIcEd2TEszVUtjdTFPbTJ3azZpZ1JVU0lpeloyYWpLcmFpVzctRFlSZFZWTy1pcjZPekR1RlJmcElCblE?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問 「無重力状態にわくわく」 岩手日報",
       "category": "地域ニュース",
       "areas": [],
-      "source": "四国新聞",
+      "source": "岩手日報",
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:00:00+00:00",
-      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
+      "firstSeenAt": "2027-01-02T10:24:52.928318+00:00"
     },
     {
       "id": "aa019421d90b6c2e39a0",
@@ -2052,6 +2078,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "firstSeenAt": "2026-12-14T19:18:03.664913+00:00"
+    },
+    {
+      "id": "b4c1b05d01b5789462f6",
+      "title": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 - 四国新聞",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1Y4dk9ENEZ5R04zOXpSU1RWcWFjQklpTktJMGtJTW84Z3ZyQWZ6bER2YW1RSlBURl9rRW5DNE00VjAyVkdXWFZQSkc0UjE1TUh0RkRuWHNpZEdUR2pPdGtoTUJFSFpuVHMxMTBCLXJjdUhLXzhESk1SQ18yTUdta0gxdk9UcVl0YUZQcDlQZkRzWGpKeVdhZDZsWThWUnlMM1RQS0gyQXU2X0pR?oc=5",
+      "summary": "諏訪飛行士、つくば市訪問／「無重力状態にわくわく」 四国新聞",
+      "category": "地域ニュース",
+      "areas": [],
+      "source": "四国新聞",
+      "sourceType": "news",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "firstSeenAt": "2026-12-29T10:59:26.491337+00:00"
     },
     {
       "id": "f9f21a26998cb9c0472c",
@@ -2932,18 +2970,6 @@
       "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
     },
     {
-      "id": "23b99fc468a25bb96cfe",
-      "title": "つくば市予算編成 シーリング3割超 27年度の独自政策（茨城新聞クロスアイ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11LUNMWmUyYmgtVEJhU2xvZGhOdWYyWG5HYnFuVjVWclYtcEo1RXVDay0yZjBqaFRlZnphYUJ0eVdRSUJmWG5Bb2tjb2x4VzFFUXRBQU1nYXZzYVI5VGxWaDhJa252UHBrMnpKdk02LXctc1dnQnJyNFdyWFdRU2c?oc=5",
-      "summary": "つくば市予算編成 シーリング3割超 27年度の独自政策（茨城新聞クロスアイ） Yahoo!ニュース",
-      "category": "行政・市政",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-12-09T08:00:00+00:00",
-      "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
-    },
-    {
       "id": "5d9e7503aab86f84790f",
       "title": "住民団体、再び市議会に請願 今回は2件とも採択か つくば市に国内最大級のデータセンター - NEWSつくば",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDa2R3ek9jSU4yNWFqaHduWjJaeWs3eHZsUHZNZkttV3BXWVhCMW5yY01sNUFIVWk5eUY0LWw0TnZzTy1HRXdHeGRBNA?oc=5",
@@ -2954,6 +2980,18 @@
       "sourceType": "news",
       "publishedAt": "2026-12-09T08:00:00+00:00",
       "firstSeenAt": "2026-12-09T16:45:38.953108+00:00"
+    },
+    {
+      "id": "23b99fc468a25bb96cfe",
+      "title": "つくば市予算編成 シーリング3割超 27年度の独自政策（茨城新聞クロスアイ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11LUNMWmUyYmgtVEJhU2xvZGhOdWYyWG5HYnFuVjVWclYtcEo1RXVDay0yZjBqaFRlZnphYUJ0eVdRSUJmWG5Bb2tjb2x4VzFFUXRBQU1nYXZzYVI5VGxWaDhJa252UHBrMnpKdk02LXctc1dnQnJyNFdyWFdRU2c?oc=5",
+      "summary": "つくば市予算編成 シーリング3割超 27年度の独自政策（茨城新聞クロスアイ） Yahoo!ニュース",
+      "category": "行政・市政",
+      "areas": [],
+      "source": "Yahoo!ニュース",
+      "sourceType": "news",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "firstSeenAt": "2026-12-08T21:23:23.437519+00:00"
     },
     {
       "id": "8059f355519c621ccf2b",
@@ -6106,42 +6144,6 @@
       "sourceType": "news",
       "publishedAt": "2026-11-24T03:16:40+00:00",
       "firstSeenAt": "2026-11-24T13:44:18.108317+00:00"
-    },
-    {
-      "id": "3444c4aed50dd8008987",
-      "title": "秋色に染まるイチョウ並木、家族連れ憩う 茨城・つくばの洞峰公園（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUUdRZHJDRkZZcGpvQ1BBVHhEbXNTZzNIaHQ5VHo4ajhwTm1CaTJHeWJ5R1lMT1dnNnZsRHJyTWhFSm5sa1o0TUtvc2dQVl91NFhESHQtTFVKaTYwQVpJYjZkQUg2bTVrSS1JSklOYk5zNS1CZzFlTmFEVkFxeXM?oc=5",
-      "summary": "秋色に染まるイチョウ並木、家族連れ憩う 茨城・つくばの洞峰公園（朝日新聞） Yahoo!ニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "Yahoo!ニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-24T02:15:01+00:00",
-      "firstSeenAt": "2026-11-24T23:53:55.637760+00:00"
-    },
-    {
-      "id": "0c93842c2b5af6a9482a",
-      "title": "秋色に染まるイチョウ並木、家族連れ憩う 茨城・つくばの洞峰公園 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXNpYVk2bld2bGVzTW53ZGtTaXlha016VDY0MWp0Q3A4Tlg3MkN0TDU3QTExbE5PT0poRnlqSm40S0I2WTZRVFlsSkVnUmRBUUFteEhRUUwzdzN4YVFuWkt0Ykc0UDZmM1hNTUdMaHFWUC1SYkxjdzdNT1lsbUdYOTNSaUpVUXVobkhTZ3IzT3lYRGk3dG0xNNIBngFBVV95cUxQUWQtMm83NTdYdWhzZms2Y3UzXzdrd2xMcFN0Vkd1clZRaDV3UjdWVEtwYWIzcmc5ZUdiWk9OU2J1T19ueUw2U2ZIallmRnZtekFOcGxsYjdIbTlZanpsX3FtczVsY1FpQXkwUHJMWEt2d2Z0M3FJMlVsOV9IQVY0cmp3VXpzRGtSR0I2elZDc1FmZlJDMGdnM0RCaDByZw?oc=5",
-      "summary": "秋色に染まるイチョウ並木、家族連れ憩う 茨城・つくばの洞峰公園 ｄメニューニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ｄメニューニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-24T02:15:00+00:00",
-      "firstSeenAt": "2026-11-24T13:44:18.108317+00:00"
-    },
-    {
-      "id": "7f6ee8fc362330efafcb",
-      "title": "筑波大学発AeroFlex株式会社、小型ガスタービンの自立運転に成功 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TRTdkei04ZkZHWDVzc2tXbmc3eG5NS3MwS3lySmdKVlVtZ25Na08tTmx3b29WVVNQRVRfQ1JLd0pIV191Z3FNa2h0ZV9Pc1lqclYtYTZqWWpqTnlid0IwbGZnNkc4SGVQ?oc=5",
-      "summary": "筑波大学発AeroFlex株式会社、小型ガスタービンの自立運転に成功 ニコニコニュース",
-      "category": "地域ニュース",
-      "areas": [],
-      "source": "ニコニコニュース",
-      "sourceType": "news",
-      "publishedAt": "2026-11-24T01:21:17+00:00",
-      "firstSeenAt": "2026-11-24T02:12:59.652523+00:00"
     }
   ]
 }
